@@ -18,3 +18,4 @@ I searched through GitHub to find as many modpacks with configs on GitHub as I c
 * [Industria Arcanum](https://github.com/MentatMinions/IndustriaArcanum)
 * [Magic Theory 2](https://github.com/Shadows-of-Fire/Magic-Theory-2)
 * [There Will Be Blood](https://github.com/UndeadZeratul/ThereWillBeBlood)
+* [Wanderlust Reloaded](https://github.com/Yulife/Wanderlust-Reloaded)
