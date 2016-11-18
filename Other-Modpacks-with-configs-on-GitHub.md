@@ -1,7 +1,7 @@
 I searched through GitHub to find as many modpacks with configs on GitHub as I could. This could be a useful resource for pack devs like myself who have questions about detailed config customization, such as for EnderIO's recipe customization, custom dungeons from Roguelike Dungeons and Doomlike Dungeons, complex ore generation with CoFH World and CustomOreGen, and so on. I will not list modpacks here that do not put their configs on GitHub, even if that modpack does have a GitHub page. If a modpack is particularly notable for some reason, I'll point it out after the link.
 
 ## 1.10.2
-* [Alone in the Depths](https://github.com/Saytiras/AloneInTheDepths) - Uses orespawn for ore generation. No recipe tweaks, as far as I can tell.
+* [Alone in the Depths](https://github.com/Saytiras/AloneInTheDepths) - Uses orespawn for ore generation. No recipe tweaks, as far as I can tell. Covered by the GPLv2.0.
 * [All The Mods](https://github.com/whatthedrunk/allthemods) - Has a custom main menu.
 * [Darkmill](https://github.com/meelock/Darkmill-Modpack) - heavily edits recipes using CraftTweaker scripts. Also, the configs are covered by the MIT license.
 * [Heliophobia](https://github.com/midnights-straychild/heliophobia-1.10.2)
