@@ -4442,14 +4442,14 @@
 * \<immersiveengineering:jerrycan\>, Jerrycan
 * \<immersiveengineering:material\>, Treated Stick
 * \<immersiveengineering:metal\>, Copper Ingot
-* \<immersiveengineering\:metal\:1\>, Aluminum Ingot
-* \<immersiveengineering\:metal\:2\>, Lead Ingot
-* \<immersiveengineering\:metal\:3\>, Silver Ingot
-* \<immersiveengineering\:metal\:4\>, Nickel Ingot
-* \<immersiveengineering\:metal\:5\>, Uranium Ingot
-* \<immersiveengineering\:metal\:6\>, Constantan Ingot
-* \<immersiveengineering\:metal\:7\>, Electrum Ingot
-* \<immersiveengineering\:metal\:8\>, Steel Ingot
+* \<immersiveengineering:metal :1\>, Aluminum Ingot
+* \<immersiveengineering:metal :2\>, Lead Ingot
+* \<immersiveengineering:metal :3\>, Silver Ingot
+* \<immersiveengineering:metal :4\>, Nickel Ingot
+* \<immersiveengineering:metal :5\>, Uranium Ingot
+* \<immersiveengineering:metal :6\>, Constantan Ingot
+* \<immersiveengineering:metal :7\>, Electrum Ingot
+* \<immersiveengineering:metal :8\>, Steel Ingot
 * \<immersiveengineering:metalDecoration0\>, Copper Coil Block
 * \<immersiveengineering:metalDecoration1\>, Steel Fence
 * \<immersiveengineering:metalDecoration2\>, Steel Post
