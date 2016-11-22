@@ -3,6 +3,3 @@ Special roguelike dungeons can be found throughout the world. Some are inspired 
 * Botania
 * Abyssalcraft
 * Futurepack
-* Roots and Embers
-* Forestry and Immersive Engineering
-* Cyberware, Esteemed Innovation, and Immersive Engineering
