@@ -4900,6 +4900,12 @@
 * \<minecraft:stick\>, Stick
 * \<minecraft:sticky_piston\>, Sticky Piston
 * \<minecraft:stone\>, Stone
+* \<minecraft:stone:1\>, Granite
+* \<minecraft:stone:2\>, Polished Granite
+* \<minecraft:stone:3\>, Diorite
+* \<minecraft:stone:4\>, Polished Diorite
+* \<minecraft:stone:5\>, Andesite
+* \<minecraft:stone:6\>, Polished Andesite
 * \<minecraft:stone_axe\>, Stone Axe
 * \<minecraft:stone_brick_stairs\>, Stone Brick Stairs
 * \<minecraft:stone_button\>, Button
