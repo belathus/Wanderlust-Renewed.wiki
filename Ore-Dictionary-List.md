@@ -1010,7 +1010,7 @@ Ore entries for ore:ingotArdite :
 * tconstruct:ingots:1
 
 Ore entries for ore:blockArdite :
-* tconstruct:metal:1
+* tconstruct:metal :1
 
 Ore entries for ore:nuggetManyullyn :
 * tconstruct:nuggets:2
@@ -1019,7 +1019,7 @@ Ore entries for ore:ingotManyullyn :
 * tconstruct:ingots:2
 
 Ore entries for ore:blockManyullyn :
-* tconstruct:metal:2
+* tconstruct:metal :2
 
 Ore entries for ore:nuggetKnightslime :
 * tconstruct:nuggets:3
@@ -1028,7 +1028,7 @@ Ore entries for ore:ingotKnightslime :
 * tconstruct:ingots:3
 
 Ore entries for ore:blockKnightslime :
-* tconstruct:metal:3
+* tconstruct:metal :3
 
 Ore entries for ore:nuggetPigiron :
 * tconstruct:nuggets:4
@@ -1039,7 +1039,7 @@ Ore entries for ore:ingotPigiron :
 * primal:pigiron_ingot
 
 Ore entries for ore:blockPigiron :
-* tconstruct:metal:4
+* tconstruct:metal :4
 * primal:pigiron_block
 
 Ore entries for ore:nuggetAlubrass :
@@ -1049,7 +1049,7 @@ Ore entries for ore:ingotAlubrass :
 * tconstruct:ingots:5
 
 Ore entries for ore:blockAlubrass :
-* tconstruct:metal:5
+* tconstruct:metal :5
 
 Ore entries for ore:blockMetal :
 * minecraft:iron_block
@@ -1263,12 +1263,12 @@ Ore entries for ore:ingotCopper :
 * rockhounding_chemistry:miscItems:25
 
 Ore entries for ore:ingotAluminum :
-* immersiveengineering:metal:1
+* immersiveengineering:metal :1
 * libvulpes:productingot:9
 * fp:spaceship:13
 
 Ore entries for ore:ingotLead :
-* immersiveengineering:metal:2
+* immersiveengineering:metal :2
 * basemetals:lead_ingot
 * embers:ingotLead
 * primal:lead_ingot
@@ -1276,7 +1276,7 @@ Ore entries for ore:ingotLead :
 * rockhounding_chemistry:miscItems:27
 
 Ore entries for ore:ingotSilver :
-* immersiveengineering:metal:3
+* immersiveengineering:metal :3
 * basemetals:silver_ingot
 * embers:ingotSilver
 * primal:silver_ingot
@@ -1284,27 +1284,27 @@ Ore entries for ore:ingotSilver :
 * druidry:silveringot
 
 Ore entries for ore:ingotNickel :
-* immersiveengineering:metal:4
+* immersiveengineering:metal :4
 * basemetals:nickel_ingot
 
 Ore entries for ore:ingotUranium :
-* immersiveengineering:metal:5
+* immersiveengineering:metal :5
 
 Ore entries for ore:ingotConstantan :
-* immersiveengineering:metal:6
+* immersiveengineering:metal :6
 
 Ore entries for ore:ingotElectrum :
-* immersiveengineering:metal:7
+* immersiveengineering:metal :7
 * basemetals:electrum_ingot
 
 Ore entries for ore:ingotSteel :
-* immersiveengineering:metal:8
+* immersiveengineering:metal :8
 * libvulpes:productingot:6
 * basemetals:steel_ingot
 * railcraft:ingot
 
 Ore entries for ore:dustCopper :
-* immersiveengineering:metal:9
+* immersiveengineering:metal :9
 * libvulpes:productdust:4
 * basemetals:copper_powder
 * esteemedinnovation:smashed_ore:2
@@ -1313,51 +1313,51 @@ Ore entries for ore:dustCopper :
 * enderio:itemPowderIngot:3
 
 Ore entries for ore:dustAluminum :
-* immersiveengineering:metal:10
+* immersiveengineering:metal :10
 * libvulpes:productdust:9
 * esteemedinnovation:smashed_ore:8
 * rockhounding_chemistry:chemicalDusts:24
 
 Ore entries for ore:dustLead :
-* immersiveengineering:metal:11
+* immersiveengineering:metal :11
 * basemetals:lead_powder
 * esteemedinnovation:smashed_ore:7
 * primal:lead_dust
 * rockhounding_chemistry:chemicalDusts:19
 
 Ore entries for ore:dustSilver :
-* immersiveengineering:metal:12
+* immersiveengineering:metal :12
 * basemetals:silver_powder
 * esteemedinnovation:smashed_ore:6
 * primal:silver_dust
 * rockhounding_chemistry:chemicalDusts:23
 
 Ore entries for ore:dustNickel :
-* immersiveengineering:metal:13
+* immersiveengineering:metal :13
 * basemetals:nickel_powder
 * esteemedinnovation:smashed_ore:5
 * rockhounding_chemistry:chemicalDusts:26
 
 Ore entries for ore:dustUranium :
-* immersiveengineering:metal:14
+* immersiveengineering:metal :14
 * rockhounding_chemistry:chemicalDusts:43
 
 Ore entries for ore:dustConstantan :
-* immersiveengineering:metal:15
+* immersiveengineering:metal :15
 
 Ore entries for ore:dustElectrum :
-* immersiveengineering:metal:16
+* immersiveengineering:metal :16
 * basemetals:electrum_blend
 * basemetals:electrum_powder
 
 Ore entries for ore:dustSteel :
-* immersiveengineering:metal:17
+* immersiveengineering:metal :17
 * libvulpes:productdust:6
 * basemetals:steel_powder
 * basemetals:steel_blend
 
 Ore entries for ore:dustIron :
-* immersiveengineering:metal:18
+* immersiveengineering:metal :18
 * libvulpes:productdust:1
 * basemetals:iron_powder
 * enderio:itemPowderIngot:1
@@ -1366,7 +1366,7 @@ Ore entries for ore:dustIron :
 * bloodmagic:ItemComponent:19
 
 Ore entries for ore:dustGold :
-* immersiveengineering:metal:19
+* immersiveengineering:metal :19
 * libvulpes:productdust:2
 * basemetals:gold_powder
 * enderio:itemPowderIngot:2
@@ -1375,7 +1375,7 @@ Ore entries for ore:dustGold :
 * bloodmagic:ItemComponent:20
 
 Ore entries for ore:nuggetCopper :
-* immersiveengineering:metal:20
+* immersiveengineering:metal :20
 * libvulpes:productnugget:4
 * basemetals:copper_nugget
 * embers:nuggetCopper
@@ -1385,18 +1385,18 @@ Ore entries for ore:nuggetCopper :
 * railcraft:nugget:2
 
 Ore entries for ore:nuggetAluminum :
-* immersiveengineering:metal:21
+* immersiveengineering:metal :21
 * libvulpes:productnugget:9
 
 Ore entries for ore:nuggetLead :
-* immersiveengineering:metal:22
+* immersiveengineering:metal :22
 * basemetals:lead_nugget
 * embers:nuggetLead
 * primal:lead_nugget
 * railcraft:nugget:4
 
 Ore entries for ore:nuggetSilver :
-* immersiveengineering:metal:23
+* immersiveengineering:metal :23
 * basemetals:silver_nugget
 * embers:nuggetSilver
 * primal:silver_nugget
@@ -1404,27 +1404,27 @@ Ore entries for ore:nuggetSilver :
 * druidry:silvernugget
 
 Ore entries for ore:nuggetNickel :
-* immersiveengineering:metal:24
+* immersiveengineering:metal :24
 * basemetals:nickel_nugget
 
 Ore entries for ore:nuggetUranium :
-* immersiveengineering:metal:25
+* immersiveengineering:metal :25
 
 Ore entries for ore:nuggetConstantan :
-* immersiveengineering:metal:26
+* immersiveengineering:metal :26
 
 Ore entries for ore:nuggetElectrum :
-* immersiveengineering:metal:27
+* immersiveengineering:metal :27
 * basemetals:electrum_nugget
 
 Ore entries for ore:nuggetSteel :
-* immersiveengineering:metal:28
+* immersiveengineering:metal :28
 * libvulpes:productnugget:6
 * basemetals:steel_nugget
 * railcraft:nugget:1
 
 Ore entries for ore:nuggetIron :
-* immersiveengineering:metal:29
+* immersiveengineering:metal :29
 * basemetals:iron_nugget
 * embers:nuggetIron
 * esteemedinnovation:nugget:4
@@ -1432,34 +1432,34 @@ Ore entries for ore:nuggetIron :
 * rockhounding_chemistry:miscItems:2
 
 Ore entries for ore:plateCopper :
-* immersiveengineering:metal:30
+* immersiveengineering:metal :30
 * libvulpes:productplate:4
 * basemetals:copper_plate
 * embers:plateCopper
 
 Ore entries for ore:plateAluminum :
-* immersiveengineering:metal:31
+* immersiveengineering:metal :31
 * libvulpes:productplate:9
 
 Ore entries for ore:plateLead :
-* immersiveengineering:metal:32
+* immersiveengineering:metal :32
 * basemetals:lead_plate
 * embers:plateLead
 
 Ore entries for ore:plateConstantan :
-* immersiveengineering:metal:36
+* immersiveengineering:metal :36
 
 Ore entries for ore:plateElectrum :
-* immersiveengineering:metal:37
+* immersiveengineering:metal :37
 * basemetals:electrum_plate
 
 Ore entries for ore:plateSteel :
-* immersiveengineering:metal:38
+* immersiveengineering:metal :38
 * libvulpes:productplate:6
 * basemetals:steel_plate
 
 Ore entries for ore:plateIron :
-* immersiveengineering:metal:39
+* immersiveengineering:metal :39
 * libvulpes:productplate:1
 * basemetals:iron_plate
 * embers:plateIron
