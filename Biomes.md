@@ -1,4 +1,4 @@
-This list includes Biomes O' Plenty and AbyssalCraft biomes, and is not yet complete.
+This list includes Biomes O' Plenty and AbyssalCraft biomes, and is not yet complete. This information taken from [here](https://github.com/Glitchfiend/BiomesOPlenty/blob/2ae4127f3c33166ddeff8fa4d3c9d932903b03e2/src/main/java/biomesoplenty/common/init/ModBiomes.java).
 
 ## BEACH
 Gravel beach
