@@ -1,3 +1,18 @@
+* \<immersiveengineering:metal :1\>, Aluminum Ingot
+* \<immersiveengineering:metal :2\>, Lead Ingot
+* \<immersiveengineering:metal :3\>, Silver Ingot
+* \<immersiveengineering:metal :4\>, Nickel Ingot
+* \<immersiveengineering:metal :5\>, Uranium Ingot
+* \<immersiveengineering:metal :6\>, Constantan Ingot
+* \<immersiveengineering:metal :7\>, Electrum Ingot
+* \<immersiveengineering:metal :8\>, Steel Ingot
+* \<minecraft:stone:1\>, Granite
+* \<minecraft:stone:2\>, Polished Granite
+* \<minecraft:stone:3\>, Diorite
+* \<minecraft:stone:4\>, Polished Diorite
+* \<minecraft:stone:5\>, Andesite
+* \<minecraft:stone:6\>, Polished Andesite
+
 * \<abyssalcraft:aaxe\>, Abyssalnite Axe
 * \<abyssalcraft:aboots\>, Abyssalnite Boots
 * \<abyssalcraft:abyblock\>, Block of Abyssalnite
@@ -26,8 +41,20 @@
 * \<abyssalcraft:abypplate\>, Abyssal Stone Pressure Plate
 * \<abyssalcraft:abyslab1\>, Abyssal Stone Brick Slab
 * \<abyssalcraft:abyslab2\>, Abyssal Stone Brick Slab
+* \<abyssalcraft:abyssalcobblestone\>, Abyssal Cobblestone
+* \<abyssalcraft:abyssalcobblestoneslab1\>, Abyssal Cobblestone Slab
+* \<abyssalcraft:abyssalcobblestoneslab2\>, Abyssal Cobblestone Slab
+* \<abyssalcraft:abyssalcobblestonestairs\>, Abyssal Cobblestone Stairs
+* \<abyssalcraft:abyssalcobblestonewall\>, Abyssal Cobblestone Wall
+* \<abyssalcraft:abyssalnitecobblestone\>, Abyssalnite Cobblestone
+* \<abyssalcraft:abyssalnitecobblestoneslab1\>, Abyssalnite Cobblestone Slab
+* \<abyssalcraft:abyssalnitecobblestoneslab2\>, Abyssalnite Cobblestone Slab
+* \<abyssalcraft:abyssalnitecobblestonestairs\>, Abyssalnite Cobblestone Stairs
+* \<abyssalcraft:abyssalnitecobblestonewall\>, Abyssalnite Cobblestone Wall
 * \<abyssalcraft:abyssalniteu\>, Abyssalnite Upgrade Kit
 * \<abyssalcraft:abyssalnomicon\>, Abyssalnomicon
+* \<abyssalcraft:abyssalsand\>, Abyssal Sand
+* \<abyssalcraft:abyssalsandglass\>, Abyssal Sand Glass
 * \<abyssalcraft:abystairs\>, Abyssal Stone Brick Stairs
 * \<abyssalcraft:abystone\>, Abyssal Stone
 * \<abyssalcraft:abytinore\>, Abyssal Tin Ore
@@ -75,6 +102,11 @@
 * \<abyssalcraft:coin\>, Coin
 * \<abyssalcraft:copperingot\>, Copper Ingot
 * \<abyssalcraft:coralium\>, Coralium Gem
+* \<abyssalcraft:coraliumcobblestone\>, Coralium Cobblestone
+* \<abyssalcraft:coraliumcobblestoneslab1\>, Coralium Cobblestone Slab
+* \<abyssalcraft:coraliumcobblestoneslab2\>, Coralium Cobblestone Slab
+* \<abyssalcraft:coraliumcobblestonestairs\>, Coralium Cobblestone Stairs
+* \<abyssalcraft:coraliumcobblestonewall\>, Coralium Cobblestone Wall
 * \<abyssalcraft:coraliumfire\>, Coralium Fire
 * \<abyssalcraft:coraliumore\>, Coralium Ore
 * \<abyssalcraft:coraliumstone\>, Coralium Infused Stone
@@ -207,6 +239,7 @@
 * \<abyssalcraft:dreadiumu\>, Dreadium Upgrade Kit
 * \<abyssalcraft:dreadkatana\>, Dreadium Katana
 * \<abyssalcraft:dreadkey\>, Dread-plagued Gateway Key
+* \<abyssalcraft:dreadlandsdirt\>, Dreadlands Dirt
 * \<abyssalcraft:dreadleaves\>, Dreadlands Wood Leaves
 * \<abyssalcraft:dreadlog\>, Dreadlands Wood Log
 * \<abyssalcraft:dreadore\>, Dreaded Abyssalnite Ore
@@ -216,6 +249,11 @@
 * \<abyssalcraft:dreadsapling\>, Dreadlands Wood Sapling
 * \<abyssalcraft:dreadshard\>, Dreaded Shard of Abyssalnite
 * \<abyssalcraft:dreadstone\>, Dreadstone
+* \<abyssalcraft:dreadstonecobblestone\>, Dreadstone Cobblestone
+* \<abyssalcraft:dreadstonecobblestoneslab1\>, Dreadstone Cobblestone Slab
+* \<abyssalcraft:dreadstonecobblestoneslab2\>, Dreadstone Cobblestone Slab
+* \<abyssalcraft:dreadstonecobblestonestairs\>, Dreadstone Cobblestone Stairs
+* \<abyssalcraft:dreadstonecobblestonewall\>, Dreadstone Cobblestone Wall
 * \<abyssalcraft:drtfence\>, Dreadlands Wood Fence
 * \<abyssalcraft:dsbfence\>, Darkstone Brick Fence
 * \<abyssalcraft:dsbutton\>, Darkstone Button
@@ -267,6 +305,7 @@
 * \<abyssalcraft:fire\>, Fire
 * \<abyssalcraft:fishp\>, Fish on A Plate
 * \<abyssalcraft:friedegg\>, Fried Egg
+* \<abyssalcraft:fusedabyssalsand\>, Fused Abyssal Sand
 * \<abyssalcraft:gatekeeperessence\>, Essence of The Gatekeeper
 * \<abyssalcraft:gatekeeperminionspawner\>, Minion of The Gatekeeper Spawner Block
 * \<abyssalcraft:gatewaykey\>, Gateway Key
@@ -285,6 +324,7 @@
 * \<abyssalcraft:jzaharspawner\>, J'zahar Spawner Block
 * \<abyssalcraft:jzaharstatue\>, J'zahar Statue
 * \<abyssalcraft:lifecrystal\>, Life Crystal
+* \<abyssalcraft:luminousthistle\>, Luminous Thistle
 * \<abyssalcraft:materializer\>, Materializer
 * \<abyssalcraft:methane\>, Methane
 * \<abyssalcraft:monolithpillar\>, Monolith Stone Pillar
@@ -340,10 +380,261 @@
 * \<abyssalcraft:transmutationgem\>, Transmutation Gem
 * \<abyssalcraft:transmutator\>, Transmutator
 * \<abyssalcraft:transmutator_on\>, tile.transmutator_on.name
+* \<abyssalcraft:wastelandsthorn\>, Wasteland's Thorn
 * \<abyssalcraft:whead\>, Mr. Wilson's head
 * \<abyssalcraft:yogsothothcharm\>, Yog-Sothoth Charm
 * \<abyssalcraft:yogsothothcoin\>, Yog-Sothoth Engraved Coin
 * \<abyssalcraft:yogsothothstatue\>, Yog-Sothoth Statue
+* \<actuallyadditions:blockAtomicReconstructor\>, Atomic Reconstructor
+* \<actuallyadditions:blockBioReactor\>, Bio Reactor
+* \<actuallyadditions:blockBlackLotus\>, Black Lotus
+* \<actuallyadditions:blockBreaker\>, Auto-Breaker
+* \<actuallyadditions:blockCanola\>, Canola Plant
+* \<actuallyadditions:blockCanolaOil\>, Canola Oil
+* \<actuallyadditions:blockCanolaPress\>, Canola Press
+* \<actuallyadditions:blockChiseledQuartzSlab\>, Chiseled Black Quartz Slab
+* \<actuallyadditions:blockChiseledQuartzStair\>, Chiseled Black Quartz Stairs
+* \<actuallyadditions:blockChiseledQuartzWall\>, Chiseled Black Quartz Wall
+* \<actuallyadditions:blockCoalGenerator\>, Coal Generator
+* \<actuallyadditions:blockCoffee\>, Coffee Plant
+* \<actuallyadditions:blockCoffeeMachine\>, Coffee Maker
+* \<actuallyadditions:blockColoredLamp\>, White Lamp
+* \<actuallyadditions:blockColoredLampOn\>, White Lamp (On)
+* \<actuallyadditions:blockCompost\>, Compost
+* \<actuallyadditions:blockCrystal\>, Restonia Crystal Block
+* \<actuallyadditions:blockCrystalEmpowered\>, Empowered Restonia Crystal Block
+* \<actuallyadditions:blockCrystalOil\>, Crystallized Oil
+* \<actuallyadditions:blockDirectionalBreaker\>, Long-Range Breaker
+* \<actuallyadditions:blockDisplayStand\>, Display Stand
+* \<actuallyadditions:blockDistributorItem\>, Item Distributor
+* \<actuallyadditions:blockDropper\>, Automatic Precision Dropper
+* \<actuallyadditions:blockEmpoweredOil\>, Empowered Oil
+* \<actuallyadditions:blockEmpowerer\>, Empowerer
+* \<actuallyadditions:blockEnergizer\>, Energizer
+* \<actuallyadditions:blockEnervator\>, Enervator
+* \<actuallyadditions:blockFarmer\>, Farmer
+* \<actuallyadditions:blockFeeder\>, Automatic Feeder
+* \<actuallyadditions:blockFermentingBarrel\>, Fermenting Barrel
+* \<actuallyadditions:blockFireworkBox\>, Firework Box
+* \<actuallyadditions:blockFishingNet\>, Fishing Net
+* \<actuallyadditions:blockFlax\>, Flax Plant
+* \<actuallyadditions:blockFluidCollector\>, Fluid Collector
+* \<actuallyadditions:blockFluidPlacer\>, Fluid Placer
+* \<actuallyadditions:blockFurnaceDouble\>, Powered Furnace
+* \<actuallyadditions:blockFurnaceSolar\>, Solar Panel
+* \<actuallyadditions:blockGiantChest\>, Small Storage Crate
+* \<actuallyadditions:blockGiantChestLarge\>, Large Storage Crate
+* \<actuallyadditions:blockGiantChestMedium\>, Medium Storage Crate
+* \<actuallyadditions:blockGreenhouseGlass\>, Greenhouse Glass
+* \<actuallyadditions:blockGrinder\>, Crusher
+* \<actuallyadditions:blockGrinderDouble\>, Double Crusher
+* \<actuallyadditions:blockHeatCollector\>, Heat Collector
+* \<actuallyadditions:blockInputter\>, ESD (Express Sending Doughnut)
+* \<actuallyadditions:blockInputterAdvanced\>, Advanced ESD (Energetic Solo Dancer)
+* \<actuallyadditions:blockItemRepairer\>, Item Repairer
+* \<actuallyadditions:blockItemViewer\>, Item Interface
+* \<actuallyadditions:blockLampPowerer\>, Lamp Controller
+* \<actuallyadditions:blockLaserRelay\>, Energy Laser Relay
+* \<actuallyadditions:blockLaserRelayAdvanced\>, Advanced Energy Laser Relay
+* \<actuallyadditions:blockLaserRelayExtreme\>, Extreme Energy Laser Relay
+* \<actuallyadditions:blockLaserRelayFluids\>, Fluid Laser Relay
+* \<actuallyadditions:blockLaserRelayItem\>, Item Laser Relay
+* \<actuallyadditions:blockLaserRelayItemWhitelist\>, Advanced Item Laser Relay
+* \<actuallyadditions:blockLavaFactoryController\>, Lava Factory Controller
+* \<actuallyadditions:blockLeafGenerator\>, Leaf-Eating Generator
+* \<actuallyadditions:blockMiner\>, Vertical Digger
+* \<actuallyadditions:blockMisc\>, Pillar of Black Quartz
+* \<actuallyadditions:blockOil\>, Oil
+* \<actuallyadditions:blockOilGenerator\>, Oil Generator
+* \<actuallyadditions:blockPhantomBooster\>, Phantom Booster
+* \<actuallyadditions:blockPhantomBreaker\>, Phantom Breaker
+* \<actuallyadditions:blockPhantomEnergyface\>, Phantom Energyface
+* \<actuallyadditions:blockPhantomLiquiface\>, Phantom Liquiface
+* \<actuallyadditions:blockPhantomPlacer\>, Phantom Placer
+* \<actuallyadditions:blockPhantomRedstoneface\>, Phantom Redstoneface
+* \<actuallyadditions:blockPhantomface\>, Phantomface
+* \<actuallyadditions:blockPillarQuartzSlab\>, Black Quartz Pillar Slab
+* \<actuallyadditions:blockPillarQuartzStair\>, Black Quartz Pillar Stairs
+* \<actuallyadditions:blockPillarQuartzWall\>, Black Quartz Pillar Wall
+* \<actuallyadditions:blockPlacer\>, Auto-Placer
+* \<actuallyadditions:blockPlayerInterface\>, Player Interface
+* \<actuallyadditions:blockQuartzSlab\>, Black Quartz Slab
+* \<actuallyadditions:blockQuartzStair\>, Black Quartz Stairs
+* \<actuallyadditions:blockQuartzWall\>, Black Quartz Wall
+* \<actuallyadditions:blockRangedCollector\>, Ranged Collector
+* \<actuallyadditions:blockRice\>, Rice Plant
+* \<actuallyadditions:blockShockSuppressor\>, Shock Absorber
+* \<actuallyadditions:blockSmileyCloud\>, Smiley Cloud
+* \<actuallyadditions:blockTestifiBucksGreenFence\>, Ethetic Green Wall
+* \<actuallyadditions:blockTestifiBucksGreenSlab\>, Ethetic Green Slab
+* \<actuallyadditions:blockTestifiBucksGreenStairs\>, Ethetic Green Stairs
+* \<actuallyadditions:blockTestifiBucksGreenWall\>, Ethetic Green Block
+* \<actuallyadditions:blockTestifiBucksWhiteFence\>, Ethetic Quartz Wall
+* \<actuallyadditions:blockTestifiBucksWhiteSlab\>, Ethetic Quartz Slab
+* \<actuallyadditions:blockTestifiBucksWhiteStairs\>, Ethetic Quartz Stairs
+* \<actuallyadditions:blockTestifiBucksWhiteWall\>, Ethetic Quartz
+* \<actuallyadditions:blockTinyTorch\>, Tiny Torch
+* \<actuallyadditions:blockTreasureChest\>, Treasure Chest
+* \<actuallyadditions:blockWild\>, Wild Canola
+* \<actuallyadditions:blockXPSolidifier\>, Experience Solidifier
+* \<actuallyadditions:diamondPaxel\>, Diamond AIOT
+* \<actuallyadditions:emeraldPaxel\>, Emerald AIOT
+* \<actuallyadditions:goldPaxel\>, Golden AIOT
+* \<actuallyadditions:ironPaxel\>, Iron AIOT
+* \<actuallyadditions:itemAxeCrystalBlack\>, Void Crystal Axe
+* \<actuallyadditions:itemAxeCrystalBlue\>, Palis Crystal Axe
+* \<actuallyadditions:itemAxeCrystalGreen\>, Emeradic Crystal Axe
+* \<actuallyadditions:itemAxeCrystalLightBlue\>, Diamatine Crystal Axe
+* \<actuallyadditions:itemAxeCrystalRed\>, Restonia Crystal Axe
+* \<actuallyadditions:itemAxeCrystalWhite\>, Enori Crystal Axe
+* \<actuallyadditions:itemAxeEmerald\>, Emerald Axe
+* \<actuallyadditions:itemAxeObsidian\>, Obsidian Axe
+* \<actuallyadditions:itemAxeQuartz\>, Black Quartz Axe
+* \<actuallyadditions:itemBag\>, Traveler's Sack
+* \<actuallyadditions:itemBattery\>, Single Battery
+* \<actuallyadditions:itemBatteryDouble\>, Double Battery
+* \<actuallyadditions:itemBatteryQuadruple\>, Quadruple Battery
+* \<actuallyadditions:itemBatteryQuintuple\>, Quintuple Battery
+* \<actuallyadditions:itemBatteryTriple\>, Triple Battery
+* \<actuallyadditions:itemBooklet\>, Actually Additions Manual
+* \<actuallyadditions:itemBootsCrystalBlack\>, Void Crystal Boots
+* \<actuallyadditions:itemBootsCrystalBlue\>, Palis Crystal Boots
+* \<actuallyadditions:itemBootsCrystalGreen\>, Emeradic Crystal Boots
+* \<actuallyadditions:itemBootsCrystalLightBlue\>, Diamatine Crystal Boots
+* \<actuallyadditions:itemBootsCrystalRed\>, Restonia Crystal Boots
+* \<actuallyadditions:itemBootsCrystalWhite\>, Enori Crystal Boots
+* \<actuallyadditions:itemBootsEmerald\>, Emerald Boots
+* \<actuallyadditions:itemBootsObsidian\>, Obsidian Boots
+* \<actuallyadditions:itemBootsQuartz\>, Black Quartz Boots
+* \<actuallyadditions:itemCanolaSeed\>, Canola Seeds
+* \<actuallyadditions:itemChestCrystalBlack\>, Void Crystal Chestplate
+* \<actuallyadditions:itemChestCrystalBlue\>, Palis Crystal Chestplate
+* \<actuallyadditions:itemChestCrystalGreen\>, Emeradic Crystal Chest
+* \<actuallyadditions:itemChestCrystalLightBlue\>, Diamatine Crystal Chestplate
+* \<actuallyadditions:itemChestCrystalRed\>, Restonia Crystal Chestplate
+* \<actuallyadditions:itemChestCrystalWhite\>, Enori Crystal Chest
+* \<actuallyadditions:itemChestEmerald\>, Emerald Chestplate
+* \<actuallyadditions:itemChestObsidian\>, Obsidian Chestplate
+* \<actuallyadditions:itemChestQuartz\>, Black Quartz Chestplate
+* \<actuallyadditions:itemChestToCrateUpgrade\>, Chest To Storage Crate Upgrade
+* \<actuallyadditions:itemCoffee\>, Cup with Coffee
+* \<actuallyadditions:itemCoffeeBeans\>, Coffee Beans
+* \<actuallyadditions:itemCoffeeSeed\>, Coffee Seeds
+* \<actuallyadditions:itemColorLens\>, Lens of Color
+* \<actuallyadditions:itemCrafterOnAStick\>, Crafting Table On A Stick
+* \<actuallyadditions:itemCrateKeeper\>, Storage Crate Keeper
+* \<actuallyadditions:itemCrystal\>, Restonia Crystal
+* \<actuallyadditions:itemCrystalEmpowered\>, Empowered Restonia Crystal
+* \<actuallyadditions:itemDamageLens\>, Lens of Certain Death
+* \<actuallyadditions:itemDisenchantingLens\>, Lens of Disenchanting
+* \<actuallyadditions:itemDrill\>, Drill
+* \<actuallyadditions:itemDrillUpgradeBlockPlacing\>, Drill Block Placing Augment
+* \<actuallyadditions:itemDrillUpgradeFiveByFive\>, Drill Mining Augment II
+* \<actuallyadditions:itemDrillUpgradeFortune\>, Drill Fortune Augment I
+* \<actuallyadditions:itemDrillUpgradeFortuneII\>, Drill Fortune Augment II (Gives Fortune III!)
+* \<actuallyadditions:itemDrillUpgradeSilkTouch\>, Drill Silk Touch Augment
+* \<actuallyadditions:itemDrillUpgradeSpeed\>, Drill Speed Augment I
+* \<actuallyadditions:itemDrillUpgradeSpeedII\>, Drill Speed Augment II
+* \<actuallyadditions:itemDrillUpgradeSpeedIII\>, Drill Speed Augment III
+* \<actuallyadditions:itemDrillUpgradeThreeByThree\>, Drill Mining Augment I
+* \<actuallyadditions:itemDust\>, Crushed Iron
+* \<actuallyadditions:itemExplosionLens\>, Lens of Detonation
+* \<actuallyadditions:itemFertilizer\>, Fertilizer
+* \<actuallyadditions:itemFillingWand\>, Handheld Filler
+* \<actuallyadditions:itemFilter\>, Item Filter
+* \<actuallyadditions:itemFlaxSeed\>, Flax Seeds
+* \<actuallyadditions:itemFood\>, Cheese
+* \<actuallyadditions:itemGrowthRing\>, Ring of Growth
+* \<actuallyadditions:itemHairyBall\>, Ball of Fur
+* \<actuallyadditions:itemHelmCrystalBlack\>, Void Crystal Helmet
+* \<actuallyadditions:itemHelmCrystalBlue\>, Palis Crystal Helmet
+* \<actuallyadditions:itemHelmCrystalGreen\>, Emeradic Crystal Helmet
+* \<actuallyadditions:itemHelmCrystalLightBlue\>, Diamatine Crystal Helmet
+* \<actuallyadditions:itemHelmCrystalRed\>, Restonia Crystal Helmet
+* \<actuallyadditions:itemHelmCrystalWhite\>, Enori Crystal Helmet
+* \<actuallyadditions:itemHelmEmerald\>, Emerald Helmet
+* \<actuallyadditions:itemHelmObsidian\>, Obsidian Helmet
+* \<actuallyadditions:itemHelmQuartz\>, Black Quartz Helmet
+* \<actuallyadditions:itemHoeCrystalBlack\>, Void Crystal Hoe
+* \<actuallyadditions:itemHoeCrystalBlue\>, Palis Crystal Hoe
+* \<actuallyadditions:itemHoeCrystalGreen\>, Emeradic Crystal Hoe
+* \<actuallyadditions:itemHoeCrystalLightBlue\>, Diamatine Crystal Hoe
+* \<actuallyadditions:itemHoeCrystalRed\>, Restonia Crystal Hoe
+* \<actuallyadditions:itemHoeCrystalWhite\>, Enori Crystal Hoe
+* \<actuallyadditions:itemHoeEmerald\>, Emerald Hoe
+* \<actuallyadditions:itemHoeObsidian\>, Obsidian Hoe
+* \<actuallyadditions:itemHoeQuartz\>, Black Quartz Hoe
+* \<actuallyadditions:itemJam\>, CuBaRa-Jam
+* \<actuallyadditions:itemKnife\>, Knife
+* \<actuallyadditions:itemLaserWrench\>, Laser Wrench
+* \<actuallyadditions:itemLeafBlower\>, Leaf Blower
+* \<actuallyadditions:itemLeafBlowerAdvanced\>, Advanced Leaf Blower
+* \<actuallyadditions:itemMediumToLargeCrateUpgrade\>, Medium To Large Storage Crate Upgrade
+* \<actuallyadditions:itemMiningLens\>, Lens of the Miner
+* \<actuallyadditions:itemMisc\>, Paper Cone
+* \<actuallyadditions:itemMoreDamageLens\>, Lens of the Killer
+* \<actuallyadditions:itemPantsCrystalBlack\>, Void Crystal Pants
+* \<actuallyadditions:itemPantsCrystalBlue\>, Palis Crystal Pants
+* \<actuallyadditions:itemPantsCrystalGreen\>, Emeradic Crystal Pants
+* \<actuallyadditions:itemPantsCrystalLightBlue\>, Diamatine Crystal Pants
+* \<actuallyadditions:itemPantsCrystalRed\>, Restonia Crystal Pants
+* \<actuallyadditions:itemPantsCrystalWhite\>, Enori Crystal Pants
+* \<actuallyadditions:itemPantsEmerald\>, Emerald Pants
+* \<actuallyadditions:itemPantsObsidian\>, Obsidian Pants
+* \<actuallyadditions:itemPantsQuartz\>, Black Quartz Pants
+* \<actuallyadditions:itemPaxelCrystalBlack\>, Void Crystal AIOT
+* \<actuallyadditions:itemPaxelCrystalBlue\>, Palis Crystal AIOT
+* \<actuallyadditions:itemPaxelCrystalGreen\>, Emeradic Crystal AIOT
+* \<actuallyadditions:itemPaxelCrystalLightBlue\>, Diamatine Crystal AIOT
+* \<actuallyadditions:itemPaxelCrystalRed\>, Restonia Crystal AIOT
+* \<actuallyadditions:itemPaxelCrystalWhite\>, Enori Crystal AIOT
+* \<actuallyadditions:itemPhantomConnector\>, Phantom Connector
+* \<actuallyadditions:itemPickaxeCrystalBlack\>, Void Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeCrystalBlue\>, Palis Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeCrystalGreen\>, Emeradic Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeCrystalLightBlue\>, Diamatine Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeCrystalRed\>, Restonia Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeCrystalWhite\>, Enori Crystal Pickaxe
+* \<actuallyadditions:itemPickaxeEmerald\>, Emerald Pickaxe
+* \<actuallyadditions:itemPickaxeObsidian\>, Obsidian Pickaxe
+* \<actuallyadditions:itemPickaxeQuartz\>, Black Quartz Pickaxe
+* \<actuallyadditions:itemPlayerProbe\>, Player Probe
+* \<actuallyadditions:itemPotionRing\>, Ring of Speed
+* \<actuallyadditions:itemPotionRingAdvanced\>, Advanced Ring of Speed
+* \<actuallyadditions:itemResonantRice\>, Resonant Rice
+* \<actuallyadditions:itemRiceSeed\>, Rice Seeds
+* \<actuallyadditions:itemShovelCrystalBlack\>, Void Crystal Shovel
+* \<actuallyadditions:itemShovelCrystalBlue\>, Palis Crystal Shovel
+* \<actuallyadditions:itemShovelCrystalGreen\>, Emeradic Crystal Shovel
+* \<actuallyadditions:itemShovelCrystalLightBlue\>, Diamatine Crystal Shovel
+* \<actuallyadditions:itemShovelCrystalRed\>, Restonia Crystal Shovel
+* \<actuallyadditions:itemShovelCrystalWhite\>, Enori Crystal Shovel
+* \<actuallyadditions:itemShovelEmerald\>, Emerald Shovel
+* \<actuallyadditions:itemShovelObsidian\>, Obsidian Shovel
+* \<actuallyadditions:itemShovelQuartz\>, Black Quartz Shovel
+* \<actuallyadditions:itemSmallToMediumCrateUpgrade\>, Small To Medium Storage Crate Upgrade
+* \<actuallyadditions:itemSolidifiedExperience\>, Solidified Experience
+* \<actuallyadditions:itemSpawnerChanger\>, Spawner Changer
+* \<actuallyadditions:itemSuctionRing\>, Ring of Magnetizing
+* \<actuallyadditions:itemSwordCrystalBlack\>, Void Crystal Sword
+* \<actuallyadditions:itemSwordCrystalBlue\>, Palis Crystal Sword
+* \<actuallyadditions:itemSwordCrystalGreen\>, Emeradic Crystal Sword
+* \<actuallyadditions:itemSwordCrystalLightBlue\>, Diamatine Crystal Sword
+* \<actuallyadditions:itemSwordCrystalRed\>, Restonia Crystal Sword
+* \<actuallyadditions:itemSwordCrystalWhite\>, Enori Crystal Sword
+* \<actuallyadditions:itemSwordEmerald\>, Emerald Sword
+* \<actuallyadditions:itemSwordObsidian\>, Obsidian Sword
+* \<actuallyadditions:itemSwordQuartz\>, Black Quartz Sword
+* \<actuallyadditions:itemTeleStaff\>, Teleport Staff
+* \<actuallyadditions:itemVoidBag\>, Void Sack
+* \<actuallyadditions:itemWaterBowl\>, Bowl of Water
+* \<actuallyadditions:itemWaterRemovalRing\>, Ring of Liquid Banning
+* \<actuallyadditions:itemWingsOfTheBats\>, Wings Of The Bats
+* \<actuallyadditions:itemWorm\>, Worm
+* \<actuallyadditions:obsidianPaxel\>, Obsidian AIOT
+* \<actuallyadditions:quartzPaxel\>, Black Quartz AIOT
+* \<actuallyadditions:stonePaxel\>, Stone AIOT
+* \<actuallyadditions:woodenPaxel\>, Wooden AIOT
 * \<advancedrocketry:advRocketmotor\>, Advanced Rocket Engine
 * \<advancedrocketry:airlock_door\>, tile.smallAirlockDoor.name
 * \<advancedrocketry:alienLeaves\>, Lightwood Leaves
@@ -354,6 +645,7 @@
 * \<advancedrocketry:asteroidChip\>, Asteroid Chip
 * \<advancedrocketry:astroBed\>, tile.astroBed.name
 * \<advancedrocketry:atmAnalyser\>, Atmosphere Analyzer
+* \<advancedrocketry:basicLaserGun\>, Basic Laser Gun
 * \<advancedrocketry:biomeChanger\>, Biome Changer Remote
 * \<advancedrocketry:biomeScanner\>, Biome Scanner
 * \<advancedrocketry:blastBrick\>, HeatProof Brick
@@ -600,6 +892,15 @@
 * \<backpack:bound_leather\>, Bound Leather
 * \<backpack:stick\>, Stone Stick
 * \<backpack:tanned_leather\>, Tanned Leather
+* \<base:dust\>, error.base.null_part
+* \<base:gear\>, error.base.null_part
+* \<base:ingot\>, error.base.null_part
+* \<base:nugget\>, error.base.null_part
+* \<base:ore_adamantite\>, .base.Adamantite .base.base.part.ore
+* \<base:ore_arcanite\>, .base.Arcanite .base.base.part.ore
+* \<base:ore_ignitite\>, .base.Ignitite .base.base.part.ore
+* \<base:ore_titanite\>, .base.Titanite .base.base.part.ore
+* \<base:plate\>, error.base.null_part
 * \<basemetals:adamantine_axe\>, Adamantine Axe
 * \<basemetals:adamantine_bars\>, Adamantine Bars
 * \<basemetals:adamantine_block\>, Adamantine Block
@@ -991,7 +1292,7 @@
 * \<basemetals:zinc_plate\>, Zinc Plate
 * \<basemetals:zinc_powder\>, Powdered Zinc
 * \<basemetals:zinc_rod\>, Zinc Rod
-* \<baubles:Ring\>, Miner's Ring
+* \<baubles:Ring\>, item.Ring.0.name
 * \<biomesoplenty:ambrosia\>, Ambrosia
 * \<biomesoplenty:ash\>, Pile of Ashes
 * \<biomesoplenty:ash_block\>, Ash Block
@@ -1183,26 +1484,40 @@
 * \<bloodmagic:BlockBloodStoneBrick\>, Large Bloodstone Brick
 * \<bloodmagic:BlockBloodTank\>, Blood Tank
 * \<bloodmagic:BlockCrystal\>, Crystal Cluster
+* \<bloodmagic:BlockDemonBricks1\>, Raw Stone Bricks
+* \<bloodmagic:BlockDemonBricks2\>, Small Raw Stone Bricks
 * \<bloodmagic:BlockDemonCrucible\>, Demon Crucible
-* \<bloodmagic:BlockDemonCrystal\>, Demon Will Crystal Cluster
+* \<bloodmagic:BlockDemonCrystal\>, tile.BloodMagic.demonCrystaldefault.name
 * \<bloodmagic:BlockDemonCrystallizer\>, Demon Crystallizer
+* \<bloodmagic:BlockDemonExtra\>, Raw Stone
+* \<bloodmagic:BlockDemonLight\>, Raw Demon Eye
 * \<bloodmagic:BlockDemonPylon\>, Demon Pylon
 * \<bloodmagic:BlockDimensionalPortal\>, Dimensional Portal
 * \<bloodmagic:BlockIncenseAltar\>, Incense Altar
 * \<bloodmagic:BlockInputRoutingNode\>, Input Routing Node
+* \<bloodmagic:BlockInversionPillar\>, Raw Inversion Pillar
+* \<bloodmagic:BlockInversionPillarEnd\>, Raw Inversion Pillar Base
 * \<bloodmagic:BlockItemRoutingNode\>, Routing Node
 * \<bloodmagic:BlockLifeEssence\>, Life Essence
 * \<bloodmagic:BlockMasterRoutingNode\>, Master Routing Node
 * \<bloodmagic:BlockMimic\>, Ethereal Opaque Mimic Block
 * \<bloodmagic:BlockOutputRoutingNode\>, Output Routing Node
 * \<bloodmagic:BlockPath\>, Wooden Path
-* \<bloodmagic:BlockPedestal\>, tile.BloodMagic.pedestal.name
 * \<bloodmagic:BlockPhantom\>, Phantom Block
+* \<bloodmagic:BlockPillar1\>, Raw Stone Pillar
+* \<bloodmagic:BlockPillar2\>, Accented Raw Stone Pillar
+* \<bloodmagic:BlockPillarCap1\>, Raw Stone Pillar Cap
+* \<bloodmagic:BlockPillarCap2\>, Destructive Stone Pillar Cap
+* \<bloodmagic:BlockPillarCap3\>, Steadfast Stone Pillar Cap
 * \<bloodmagic:BlockRitualController\>, Master Ritual Stone
 * \<bloodmagic:BlockRitualStone\>, Ritual Stone
 * \<bloodmagic:BlockSoulForge\>, Hellfire Forge
 * \<bloodmagic:BlockSpectral\>, tile.BloodMagic.spectral.name
+* \<bloodmagic:BlockStairs1\>, Raw Stone Stairs
+* \<bloodmagic:BlockStairs2\>, Destructive Stone Stairs
+* \<bloodmagic:BlockStairs3\>, Steadfast Stone Stairs
 * \<bloodmagic:BlockTeleposer\>, Teleposer
+* \<bloodmagic:BlockWall1\>, Raw Stone Brick Wall
 * \<bloodmagic:ItemActivationCrystal\>, Weak Activation Crystal
 * \<bloodmagic:ItemAltarMaker\>, Altar Maker
 * \<bloodmagic:ItemArcaneAshes\>, Arcane Ashes
@@ -1247,11 +1562,14 @@
 * \<bloodmagic:ItemSentientSword\>, Sentient Sword
 * \<bloodmagic:ItemSigilAir\>, Air Sigil
 * \<bloodmagic:ItemSigilBloodLight\>, Sigil of the Blood Lamp
+* \<bloodmagic:ItemSigilBounce\>, Sigil of Elasticity
+* \<bloodmagic:ItemSigilClaw\>, Sigil of the Claw
 * \<bloodmagic:ItemSigilCompression\>, Sigil of Compression
 * \<bloodmagic:ItemSigilDivination\>, Divination Sigil
 * \<bloodmagic:ItemSigilElementalAffinity\>, Sigil of Elemental Affinity
 * \<bloodmagic:ItemSigilEnderSeverance\>, Sigil of Ender Severance
 * \<bloodmagic:ItemSigilFastMiner\>, Sigil of the Fast Miner
+* \<bloodmagic:ItemSigilFrost\>, Sigil of Winter's Breath
 * \<bloodmagic:ItemSigilGreenGrove\>, Sigil of the Green Grove
 * \<bloodmagic:ItemSigilHaste\>, Sigil of Haste
 * \<bloodmagic:ItemSigilHolding\>, Sigil of Holding
@@ -1676,6 +1994,25 @@
 * \<botanicaladdons:thunderSapling\>, Thunderous Oak Sapling
 * \<botanicaladdons:toolbelt\>, Traveller's Toolbelt
 * \<botanicaladdons:travelStone\>, Traveller's Flowstone
+* \<charsetaudio:tape\>, Tape
+* \<charsetaudio:tapeDrive\>, Tape Drive
+* \<charsetaudio:tapeMagnetic\>, Magnetic Tape
+* \<charsetaudio:tapeReel\>, Tape Reel
+* \<charsetdecoration:poster\>, Poster
+* \<charsetgates:gate\>, NAND Gate
+* \<charsetlib:icon\>, item.icon.name
+* \<charsetlib:wire\>, wire.null
+* \<charsetpipes:pipe\>, Pipe
+* \<charsetpipes:shifter\>, Shifter
+* \<charsetstorage:backpack\>, Backpack
+* \<charsetstorage:barrel\>, Oak Wood Barrel
+* \<charsetstorage:barrelCart\>, Barrel Cart
+* \<charsetstorage:key\>, Key
+* \<charsetstorage:lock\>, Lock
+* \<charsetstorage:masterKey\>, Master Key
+* \<charsettweaks:graphite\>, Graphite
+* \<charsettweaks:shard\>, Glass Shard
+* \<charsetwrench:wrench\>, Wrench
 * \<chisel:andesite\>, Andesite
 * \<chisel:andesite1\>, Andesite
 * \<chisel:antiblock\>, Antiblock
@@ -1891,6 +2228,17 @@
 * \<cyberware:surgery\>, Robosurgeon
 * \<cyberware:surgeryChamber\>, Surgery Chamber
 * \<cyberware:trenchcoat\>, Trenchcoat
+* \<davincisvessels:anchorPoint\>, Anchor Point
+* \<davincisvessels:balloon\>, Air Balloon
+* \<davincisvessels:buffer\>, Shore Buffer
+* \<davincisvessels:crate_wood\>, Wooden Crate
+* \<davincisvessels:engine\>, Steam Engine
+* \<davincisvessels:floater\>, Floater
+* \<davincisvessels:gauge\>, Measurement Gauges
+* \<davincisvessels:marker\>, Ship's Helm
+* \<davincisvessels:seat\>, Passenger Seat
+* \<davincisvessels:securedBed\>, Secured Bed
+* \<davincisvessels:stickyBuffer\>, Sticky Buffer
 * \<deepresonance:boots\>, Radiation Suit Boots (WIP)
 * \<deepresonance:chest\>, Radiation Suit Chestplate (WIP)
 * \<deepresonance:crystalizer\>, Crystalizer
@@ -1938,16 +2286,24 @@
 * \<druidry:cheesypotato\>, Cheesy Potato
 * \<druidry:chocolatecake\>, Chocolate Cake
 * \<druidry:cookie_fey\>, Feyberry Jam
-* \<druidry:cookie_ocelot\>, Commemorative Ocelot (Never Forget)
+* \<druidry:cookie_ghost\>, Ectoplasmic Jelly Filled
+* \<druidry:cookie_ocelot\>, Figgy Ocelot Roll
 * \<druidry:cookie_pig\>, Piggy Crunch
+* \<druidry:cookie_pumpkin\>, Pumpkin Spice
 * \<druidry:cookie_skye\>, Skykerdoodle
-* \<druidry:cookiedough\>, Cookie Dough
+* \<druidry:cookiedough\>, tile.CookieDough.name
 * \<druidry:flimsywattleslab_half\>, Flimsy Wattle Half Slab
-* \<druidry:flint_axe\>, Flint Hatchet
+* \<druidry:flint_axe\>, Simple Flint Hatchet
 * \<druidry:friedegg\>, Fried Egg
 * \<druidry:introbook\>, Druidry: Day One
 * \<druidry:marshmallow\>, Marshmallow
+* \<druidry:marshmallowherb\>, Mallow
 * \<druidry:marshmallowonastick\>, Marshmallow
+* \<druidry:marshmallowseeds\>, Mallow Seeds
+* \<druidry:mask_creeper_helmet\>, Creepy Mask
+* \<druidry:mask_enderman_helmet\>, Enderman Mask
+* \<druidry:mask_pig_helmet\>, Piggy Mask
+* \<druidry:mask_zombie_helmet\>, Zomble Man Mask
 * \<druidry:newdye\>, Black Dye
 * \<druidry:newflower\>, Black Skye Flower
 * \<druidry:newplanks\>, tile.NewPlanks.name
@@ -1959,13 +2315,15 @@
 * \<druidry:radiantgrass_off\>, Radiant Grass
 * \<druidry:radiantgrass_on\>, Radiant Grass
 * \<druidry:roastedmarshmallowonastick\>, Roasted Marshmallow
-* \<druidry:roastedseed\>, Roasted Seed
+* \<druidry:roastedseed\>, Roasted Seeds
+* \<druidry:samhainportal\>, Samhain Portal
 * \<druidry:silver_axe\>, Silver Axe
 * \<druidry:silver_hoe\>, Silver Hoe
 * \<druidry:silver_pickaxe\>, Silver Pickaxe
 * \<druidry:silver_shovel\>, Silver Shovel
 * \<druidry:silver_sword\>, Silver Sword
 * \<druidry:silverblock\>, Silver Block
+* \<druidry:silverdust\>, Silver Dust
 * \<druidry:silveringot\>, Silver Ingot
 * \<druidry:silvernugget\>, Silver Nugget
 * \<druidry:silverore\>, Silver Ore
@@ -2092,6 +2450,10 @@
 * \<dungeontactics:stone_hammer\>, Stone Hammer
 * \<dungeontactics:stone_knife\>, Stone Knife
 * \<dungeontactics:stone_sword\>, Stone Sword
+* \<dungeontactics:studded_boots\>, Studded Leather Boots
+* \<dungeontactics:studded_chestplate\>, Studded Leather Chestplate
+* \<dungeontactics:studded_helmet\>, Studded Leather Helmet
+* \<dungeontactics:studded_leggings\>, Studded Leather Leggings
 * \<dungeontactics:tin_hammer\>, Tin Hammer
 * \<dungeontactics:tin_knife\>, Tin Knife
 * \<dungeontactics:tin_sword\>, Tin Sword
@@ -2231,6 +2593,7 @@
 * \<embers:wallAshenStone\>, Ashen Stone Wall
 * \<embers:wallAshenTile\>, Ashen Tile Wall
 * \<embers:wallCaminiteBrick\>, Caminite Brick Wall
+* \<enchiridion:book\>, Create NEW Book
 * \<enderio:blockAlloySmelter\>, Alloy Smelter
 * \<enderio:blockAttractor\>, Attractor Obelisk
 * \<enderio:blockBuffer\>, Item Buffer
@@ -2242,6 +2605,7 @@
 * \<enderio:blockDarkIronBars\>, Dark Iron Bars
 * \<enderio:blockDarkSteelAnvil\>, Dark Steel Anvil
 * \<enderio:blockDarkSteelLadder\>, Dark Steel Ladder
+* \<enderio:blockDarkSteelTrapdoor\>, Dark Steel Trapdoor
 * \<enderio:blockDecoration1\>, Machine Chassis (decoration block)
 * \<enderio:blockDecoration2\>, Alloy Smelter (decoration block)
 * \<enderio:blockDialingDevice\>, Dialing Device
@@ -2262,25 +2626,30 @@
 * \<enderio:blockGauge\>, RF Gauge
 * \<enderio:blockIngotStorage\>, Electrical Steel Block
 * \<enderio:blockInhibitorObelisk\>, Inhibitor Obelisk
+* \<enderio:blockInventoryChest\>, Tiny Inventory System Storage
 * \<enderio:blockInventoryPanel\>, Inventory Panel
 * \<enderio:blockInventoryPanelSensor\>, Inventory Sensor
 * \<enderio:blockKillerJoe\>, Killer Joe
 * \<enderio:blockLightNode\>, tile.blockLightNode.name
 * \<enderio:blockPaintedCarpet\>, Painted Carpet
+* \<enderio:blockPaintedDarkSteelTrapdoor\>, Painted Dark Steel Trapdoor
 * \<enderio:blockPaintedFence\>, Painted Fence
 * \<enderio:blockPaintedFenceGate\>, Painted Gate
 * \<enderio:blockPaintedFusedQuartz\>, Fused Quartz
 * \<enderio:blockPaintedGlowstone\>, Painted Glowstone
 * \<enderio:blockPaintedGlowstoneSolid\>, Painted Glowstone
+* \<enderio:blockPaintedIronTrapdoor\>, Painted Iron Trapdoor
 * \<enderio:blockPaintedPressurePlate\>, Wooden Pressure Plate
 * \<enderio:blockPaintedRedstone\>, Painted Redstone
 * \<enderio:blockPaintedRedstoneSolid\>, Painted Redstone
 * \<enderio:blockPaintedSlab\>, Painted Slab
 * \<enderio:blockPaintedStair\>, Painted Stairs
+* \<enderio:blockPaintedStone\>, Painted Cobblestone
 * \<enderio:blockPaintedStoneFence\>, Painted Stone Fence
 * \<enderio:blockPaintedStoneSlab\>, Painted Stone Slab
 * \<enderio:blockPaintedStoneStair\>, Painted Stone Stairs
 * \<enderio:blockPaintedWall\>, Painted Wall
+* \<enderio:blockPaintedWoodenTrapdoor\>, Painted Wooden Trapdoor
 * \<enderio:blockPainter\>, Painting Machine
 * \<enderio:blockPowerMonitor\>, Power Monitor
 * \<enderio:blockPowerMonitorv2\>, Graphical Power Monitor
@@ -2344,6 +2713,7 @@
 * \<enderio:itemRemoteInvAccess\>, Inventory Panel Remote
 * \<enderio:itemRodOfReturn\>, Rod of Return
 * \<enderio:itemSoulVessel\>, Soul Vial
+* \<enderio:itemSpeciesItemFilter\>, Forestry Species Item Filter
 * \<enderio:itemTravelStaff\>, Staff of Traveling
 * \<enderio:itemXpTransfer\>, Experience Rod
 * \<enderio:itemYetaWrench\>, Yeta Wrench
@@ -2362,6 +2732,8 @@
 * \<enderzoo:owlEgg\>, Owl Egg
 * \<enderzoo:spawnEgg\>, Spawn Enderminy
 * \<enderzoo:witheringDust\>, Withering Dust
+* \<engineersworkshop:blockTable\>, Workshop Table
+* \<engineersworkshop:upgrade\>, Blank Upgrade
 * \<esteemedinnovation:anchor_heels\>, Anchor Heels
 * \<esteemedinnovation:astrolabe\>, Astrolabe
 * \<esteemedinnovation:backhoe\>, Backhoe
@@ -2421,7 +2793,8 @@
 * \<esteemedinnovation:gilded_iron_axe\>, Gilded Iron Axe
 * \<esteemedinnovation:gilded_iron_boots\>, Gilded Iron Boots
 * \<esteemedinnovation:gilded_iron_chestplate\>, Gilded Iron Chestplate
-* \<esteemedinnovation:gilded_iron_helmet\>, Gilded Iron Helmet
+* \<este
+emedinnovation:gilded_iron_helmet\>, Gilded Iron Helmet
 * \<esteemedinnovation:gilded_iron_hoe\>, Gilded Iron Hoe
 * \<esteemedinnovation:gilded_iron_leggings\>, Gilded Iron Leggings
 * \<esteemedinnovation:gilded_iron_pickaxe\>, Gilded Iron Pickaxe
@@ -2457,6 +2830,7 @@
 * \<esteemedinnovation:piton_deployer\>, Piton Deployer
 * \<esteemedinnovation:plate\>, Thin Copper Plate
 * \<esteemedinnovation:plate_mold\>, Plate Mold
+* \<esteemedinnovation:plonker\>, Plonker
 * \<esteemedinnovation:power_fist\>, Power Fist
 * \<esteemedinnovation:precise_cutting_head\>, Precise Cutting Head
 * \<esteemedinnovation:pressure_converter\>, Pressure Converter
@@ -2473,6 +2847,7 @@
 * \<esteemedinnovation:rotary_blades\>, Rotary Blades
 * \<esteemedinnovation:run_assist\>, Modular Accelerator
 * \<esteemedinnovation:rupture_disc\>, Rupture Disc
+* \<esteemedinnovation:saw\>, Buzzsaw
 * \<esteemedinnovation:sifter\>, Sifter
 * \<esteemedinnovation:smashed_ore\>, Smashed Iron Ore
 * \<esteemedinnovation:smasher\>, Rock Smasher
@@ -2629,6 +3004,8 @@
 * \<extrautils2:CompressedSand\>, Compressed Sand
 * \<extrautils2:Contract\>, Contract
 * \<extrautils2:Crafter\>, Mechanical Crafter
+* \<extrautils2:CreativeChest\>, Creative Chest
+* \<extrautils2:CreativeEnergy\>, Creative Energy Source
 * \<extrautils2:CursedEarth\>, Cursed Earth
 * \<extrautils2:DecorativeGlass\>, Thickened Glass
 * \<extrautils2:DecorativeSolid\>, Border Stone
@@ -2653,7 +3030,9 @@
 * \<extrautils2:Klein\>, Klein Flask
 * \<extrautils2:LawSword\>, Law Sword
 * \<extrautils2:Machine\>, Machine Block
+* \<extrautils2:MagicApple\>, Magical Apple
 * \<extrautils2:Miner\>, Mechanical Miner
+* \<extrautils2:MiniChest\>, Mini Chest
 * \<extrautils2:PassiveGenerator\>, Solar Panel
 * \<extrautils2:PlayerChest\>, Player Chest
 * \<extrautils2:PowerBattery\>, Wireless RF Battery
@@ -2662,18 +3041,22 @@
 * \<extrautils2:PowerTransmitter\>, Wireless RF Transmitter
 * \<extrautils2:Quarry\>, Quantum Quarry
 * \<extrautils2:QuarryProxy\>, Quantum Quarry Actuator
+* \<extrautils2:RainbowGenerator\>, Rainbow Generator!
 * \<extrautils2:RedOrchid\>, Red Orchid
 * \<extrautils2:RedstoneClock\>, Redstone Clock
 * \<extrautils2:RedstoneLantern\>, Redstone Lantern
 * \<extrautils2:Resonator\>, Resonator
 * \<extrautils2:Scanner\>, Scanner
 * \<extrautils2:Screen\>, Screen
+* \<extrautils2:SimpleDecorative\>, Block of Enchanted Metal
 * \<extrautils2:SoundMuffler\>, Sound Muffler
 * \<extrautils2:Spotlight\>, Spotlight
 * \<extrautils2:SunCrystal\>, Sun Crystal
 * \<extrautils2:SuperMobSpawner\>, Resturbed Mob Spawner
 * \<extrautils2:Teleporter\>, Overworld Portal
 * \<extrautils2:TrashCan\>, Trash Can
+* \<extrautils2:TrashCanEnergy\>, Trash Can (Energy)
+* \<extrautils2:TrashCanFluid\>, Trash Can (Fluid)
 * \<extrautils2:User\>, Mechanical User
 * \<extrautils2:WateringCan\>, Watering Can
 * \<extrautils2:Wrench\>, Wrench
@@ -2689,25 +3072,6 @@
 * \<extrautils2:spike_iron\>, Iron Spikes
 * \<extrautils2:spike_stone\>, Stone Spikes
 * \<extrautils2:spike_wood\>, Wooden Spikes
-* \<fel:cured_leather_hide\>, Cured Leather Hide
-* \<fel:fel_boots\>, Felsteel Boots
-* \<fel:fel_bow\>, Fel Bow
-* \<fel:fel_chestplate\>, Felsteel Chestplate
-* \<fel:fel_deposit\>, Fel Deposit
-* \<fel:fel_essence\>, Fel Essence
-* \<fel:fel_helmet\>, Felsteel Helmet
-* \<fel:fel_leggings\>, Felsteel Leggings
-* \<fel:fel_ore\>, Fel Ore
-* \<fel:fel_stone\>, Fel Vein
-* \<fel:felsteel\>, Felsteel Bar
-* \<fel:felsteel_axe\>, Felsteel Axe
-* \<fel:felsteel_block\>, Felsteel Block
-* \<fel:felsteel_hide\>, Felsteel Hide
-* \<fel:felsteel_hoe\>, Felsteel Hoe
-* \<fel:felsteel_multitool\>, Felsteel Multitool
-* \<fel:felsteel_pickaxe\>, Felsteel Pickaxe
-* \<fel:felsteel_shovel\>, Felsteel Shovel
-* \<fel:felsteel_sword\>, Felsteel Sword
 * \<fishing:itemFishmeal\>, Fishmeal
 * \<fishing:itemNet\>, Fishing net
 * \<forestry:adventurerBag\>, Adventuring Backpack
@@ -2964,8 +3328,10 @@
 * \<forestry:fluid.bio.ethanol\>, Ethanol
 * \<forestry:fluid.biomass\>, Biomass
 * \<forestry:fluid.for.honey\>, Honey
+* \<forestry:fluid.glass\>, Liquid Glass
 * \<forestry:fluid.ice\>, Crushed Ice
 * \<forestry:fluid.juice\>, Fruit Juice
+* \<forestry:fluid.milk\>, Milk
 * \<forestry:fluid.seed.oil\>, Seed Oil
 * \<forestry:fluid.short.mead\>, Short Mead
 * \<forestry:foresterBag\>, Foresting Backpack
@@ -3172,6 +3538,7 @@
 * \<forestry:wrench\>, Wrench
 * \<forge:bucketFilled\>, Bucket
 * \<fp:ItemErze\>, Tin Ingot
+* \<fp:ItemFood\>, Mendelberry
 * \<fp:LargeBattery\>, Large Battery
 * \<fp:NeonBattery\>, Neon Battery
 * \<fp:NormalBattery\>, Normal Battery
@@ -3183,17 +3550,17 @@
 * \<fp:aiFlash4\>, Isotope Flashdrive
 * \<fp:aiFlash5\>, Qubit Flashdrive
 * \<fp:airBrush\>, Air Brush
-* \<fp:antenne\>, Aerial
+* \<fp:antenne\>, Antenna Base
 * \<fp:assembly_table\>, Assembly Table
 * \<fp:baterie_box\>, Battery Box
 * \<fp:beam\>, Teleporter (Up/Down)
 * \<fp:block_breaker\>, Block Breaker
 * \<fp:block_placer\>, Block Placer
-* \<fp:block_with_hole\>, tile.blockWithHole.name
+* \<fp:block_with_hole\>, Work in progress -- Feature is currently locked!
 * \<fp:board_computer\>, Board Computer
 * \<fp:brennstoff_generator\>, Generator
 * \<fp:chip\>, Logic Chipset
-* \<fp:claime\>, Claim Transmitter
+* \<fp:claime\>, Zone Transmitter
 * \<fp:color_gitter\>, White Colored Grid Block
 * \<fp:color_gitter_pane\>, White Colored Grid
 * \<fp:color_gitter_stair0\>, White Colored Grid Stairs
@@ -3244,7 +3611,7 @@
 * \<fp:color_plasma_on\>, White Plasma Lamp
 * \<fp:composite_axe\>, Composite Axe
 * \<fp:composite_door\>, item.composite_door.name
-* \<fp:composite_hoe\>, Composit Hoe
+* \<fp:composite_hoe\>, Composite Hoe
 * \<fp:composite_pickaxe\>, Composite Pickaxe
 * \<fp:composite_spade\>, Composite Spade
 * \<fp:core\>, Standard Core
@@ -3262,7 +3629,7 @@
 * \<fp:erz_blocke\>, Tin Block
 * \<fp:erze\>, Tin Ore
 * \<fp:escenner\>, E-Scanner
-* \<fp:extern_cooler\>, Extern Cooler
+* \<fp:extern_cooler\>, External Cooler
 * \<fp:external_core\>, Quantum Core
 * \<fp:fish_block\>, Fish Block
 * \<fp:flash_server\>, Flash Server
@@ -3270,7 +3637,6 @@
 * \<fp:ftl_drive\>, FTL Block
 * \<fp:fuelcell\>, Fueltank
 * \<fp:gleiter\>, Paraglider
-* \<fp:glowmelo\>, Glowmelo
 * \<fp:gravel\>, Menelaus Gravel
 * \<fp:grenade\>, Empty Grenade
 * \<fp:grenade_launcher\>, Grenade Launcher
@@ -3278,33 +3644,34 @@
 * \<fp:hook\>, Grappling Slime
 * \<fp:ind_neon_furn\>, Industrial Neon Furnace
 * \<fp:industrie_ofen\>, Industrial Furnace
-* \<fp:ion_collector\>, Ionen Collector
-* \<fp:lackTank0\>, White Lack Tank
-* \<fp:lackTank1\>, Orange Lack Tank
-* \<fp:lackTank10\>, Purple Lack Tank
-* \<fp:lackTank11\>, Blue Lack Tank
-* \<fp:lackTank12\>, Brown Lack Tank
-* \<fp:lackTank13\>, Green Lack Tank
-* \<fp:lackTank14\>, Red Lack Tank
-* \<fp:lackTank15\>, Black Lack Tank
-* \<fp:lackTank2\>, Magenta Lack Tank
-* \<fp:lackTank3\>, Light Blue Lack Tank
-* \<fp:lackTank4\>, Yellow Lack Tank
-* \<fp:lackTank5\>, Lime Lack Tank
-* \<fp:lackTank6\>, Pink Lack Tank
-* \<fp:lackTank7\>, Gray Lack Tank
-* \<fp:lackTank8\>, Light Gray Lack Tank
-* \<fp:lackTank9\>, Cyan Lack Tank
+* \<fp:ion_collector\>, Ion Collector
+* \<fp:lackTank0\>, White Colored Tank
+* \<fp:lackTank1\>, Orange Colored Tank
+* \<fp:lackTank10\>, Purple Colored Tank
+* \<fp:lackTank11\>, Blue Colored Tank
+* \<fp:lackTank12\>, Brown Colored Tank
+* \<fp:lackTank13\>, Green Colored Tank
+* \<fp:lackTank14\>, Red Colored Tank
+* \<fp:lackTank15\>, Black Colored Tank
+* \<fp:lackTank2\>, Magenta Colored Tank
+* \<fp:lackTank3\>, Light Blue Colored Tank
+* \<fp:lackTank4\>, Yellow Colored Tank
+* \<fp:lackTank5\>, Lime Colored Tank
+* \<fp:lackTank6\>, Pink Colored Tank
+* \<fp:lackTank7\>, Gray Colored Tank
+* \<fp:lackTank8\>, Light Gray Colored Tank
+* \<fp:lackTank9\>, Cyan Colored Tank
 * \<fp:laserBow\>, Laser Bow
-* \<fp:laser_riffle\>, Laser Riffle
+* \<fp:laser_riffle\>, Laser Rifle
 * \<fp:laser_transmitter\>, Laser Transmitter
 * \<fp:leaves\>, Leaves
 * \<fp:logisticEditor\>, Logistics Editor (Energy)
 * \<fp:magnet\>, Magnetite Block
-* \<fp:magnet_boots\>, Magnetit Boots
-* \<fp:magnet_chestplate\>, Magnetit Chestplate
-* \<fp:magnet_helmet\>, Magnetit Helmet
-* \<fp:magnet_leggings\>, Magnetit Leggings
+* \<fp:magnet_boots\>, Magnetite Boots
+* \<fp:magnet_chestplate\>, Magnetite Chestplate
+* \<fp:magnet_helmet\>, Magnetite Helmet
+* \<fp:magnet_leggings\>, Magnetite Leggings
+* \<fp:mendel_seed\>, Mendelberry Seed
 * \<fp:metal_fence\>, Metal Fence
 * \<fp:metal_gitter_block\>, Grid Block
 * \<fp:metal_gitter_pane\>, Grid
@@ -3342,7 +3709,7 @@
 * \<fp:research_blueprint\>, Research Blueprint
 * \<fp:sand\>, Menelaus Sand
 * \<fp:sapling\>, Menelaus Sapling
-* \<fp:sauerstofftank\>, Oxigen Tank
+* \<fp:sauerstofftank\>, Oxygen Tank
 * \<fp:scanner_block\>, Scanner
 * \<fp:scrench\>, Scrench
 * \<fp:solarpanel\>, Solar Panel
@@ -3401,17 +3768,31 @@
 * \<gendustry:protein\>, Protein
 * \<goetia:abyssalBlade\>, Abyssal Blade
 * \<goetia:altar\>, Casting Altar
+* \<goetia:angelCandle\>, Angel Candlestick
+* \<goetia:angelCandleStand\>, Angel Candle
+* \<goetia:blockAngelLostNote\>, tile.blockAngelLostNote.name
+* \<goetia:blockDemonLostNote\>, tile.blockDemonLostNote.name
+* \<goetia:bloodKnife\>, Blood Knife
+* \<goetia:bottleHolyWater\>, Holy Water Bottle
+* \<goetia:candle\>, Candle
+* \<goetia:candleStand\>, tile.candleStand.name
 * \<goetia:demonCandle\>, Demon Candlestick
 * \<goetia:demonCandleStand\>, Demon Candle
 * \<goetia:demonHide\>, Demon Hide
 * \<goetia:demonHorn\>, Demon Horn
 * \<goetia:demonHornSpear\>, Demon Horn Spear
 * \<goetia:demonicChalk\>, Demonic Chalk
+* \<goetia:emptyBowl\>, Bowl
+* \<goetia:fullBowl\>, tile.fullBowl.name
+* \<goetia:holyCross\>, Holy Cross
 * \<goetia:impTallow\>, Imp Tallow
-* \<goetia:lostNotes\>, Lost Scroll
+* \<goetia:liquidBottle\>, Blood Bottle
+* \<goetia:lostAngelNotes\>, Lost Scroll
+* \<goetia:lostDemonNotes\>, Lost Scroll
 * \<goetia:soulFocus\>, Soul Focus
 * \<goetia:spellIcon\>, item.spellIcon.name
 * \<goetia:symbolIcon\>, item.symbolIcon.name
+* \<goetia:tallow\>, Tallow
 * \<grapplemod:enderhook\>, Ender Grappling Hook
 * \<grapplemod:grapplinghook\>, Grappling Hook
 * \<grapplemod:hookshot\>, Motorized Grappling Hook
@@ -3421,13 +3802,6 @@
 * \<grapplemod:multihook\>, Dual Motorized Grappling Hooks
 * \<grapplemod:repeller\>, Magnetic Forcefield
 * \<guideapi:ItemGuideBook\>, guide.BloodMagic.display
-* \<hardcorequesting:bags\>, Reward Bag
-* \<hardcorequesting:hearts\>, Quarter of a heart
-* \<hardcorequesting:hqmInvalidItem\>, Invalid Item
-* \<hardcorequesting:item_barrel\>, Quest Delivery System
-* \<hardcorequesting:quest_book\>, Quest Book
-* \<hardcorequesting:quest_portal\>, Quest Gate System
-* \<hardcorequesting:quest_tracker\>, Quest Tracking System
 * \<harvestcraft:almondItem\>, Almond
 * \<harvestcraft:almond_sapling\>, Almond Sapling
 * \<harvestcraft:almondbutterItem\>, Almond Butter
@@ -4442,14 +4816,6 @@
 * \<immersiveengineering:jerrycan\>, Jerrycan
 * \<immersiveengineering:material\>, Treated Stick
 * \<immersiveengineering:metal\>, Copper Ingot
-* \<immersiveengineering:metal :1\>, Aluminum Ingot
-* \<immersiveengineering:metal :2\>, Lead Ingot
-* \<immersiveengineering:metal :3\>, Silver Ingot
-* \<immersiveengineering:metal :4\>, Nickel Ingot
-* \<immersiveengineering:metal :5\>, Uranium Ingot
-* \<immersiveengineering:metal :6\>, Constantan Ingot
-* \<immersiveengineering:metal :7\>, Electrum Ingot
-* \<immersiveengineering:metal :8\>, Steel Ingot
 * \<immersiveengineering:metalDecoration0\>, Copper Coil Block
 * \<immersiveengineering:metalDecoration1\>, Steel Fence
 * \<immersiveengineering:metalDecoration2\>, Steel Post
@@ -4882,7 +5248,7 @@
 * \<minecraft:sapling\>, Oak Sapling
 * \<minecraft:sea_lantern\>, Sea Lantern
 * \<minecraft:shears\>, Shears
-* \<minecraft:shield\>, Shield
+* \<minecraft:shield\>, Buckler
 * \<minecraft:sign\>, Sign
 * \<minecraft:skull\>, Skeleton Skull
 * \<minecraft:slime\>, Slime Block
@@ -4908,12 +5274,6 @@
 * \<minecraft:stick\>, Stick
 * \<minecraft:sticky_piston\>, Sticky Piston
 * \<minecraft:stone\>, Stone
-* \<minecraft:stone:1\>, Granite
-* \<minecraft:stone:2\>, Polished Granite
-* \<minecraft:stone:3\>, Diorite
-* \<minecraft:stone:4\>, Polished Diorite
-* \<minecraft:stone:5\>, Andesite
-* \<minecraft:stone:6\>, Polished Andesite
 * \<minecraft:stone_axe\>, Stone Axe
 * \<minecraft:stone_brick_stairs\>, Stone Brick Stairs
 * \<minecraft:stone_button\>, Button
@@ -4960,14 +5320,12 @@
 * \<modularutilities:blast_glass\>, Blast Glass
 * \<modularutilities:bloodbound_ring\>, Bloodbound Ring
 * \<modularutilities:concrete\>, Concrete
-* \<modularutilities:concrete_fluid\>, Wet Concrete
 * \<modularutilities:deflection_belt\>, Deflection Belt
 * \<modularutilities:elder_sea_lantern\>, Elder Sea Lantern
 * \<modularutilities:ender_glove\>, Ender Glove
 * \<modularutilities:ender_pocket\>, Ender Pocket
 * \<modularutilities:ender_proxy\>, Ender Crate
 * \<modularutilities:feathers\>, Block of Feathers
-* \<modularutilities:filler_fluid\>, Liquid Dirt
 * \<modularutilities:fire_charm\>, Fire Charm
 * \<modularutilities:fused_quartz\>, Fused Quartz
 * \<modularutilities:goldpetal\>, Golden Petal
@@ -4977,7 +5335,6 @@
 * \<modularutilities:leaf_cover_opaque\>, Opaque Oak Leaf Cover
 * \<modularutilities:machete\>, Machete
 * \<modularutilities:magmagold\>, Magmagold
-* \<modularutilities:poison\>, Poison
 * \<modularutilities:redstone_sand\>, Redstone Sand
 * \<modularutilities:smooth_glowstone\>, Smooth Glowstone
 * \<modularutilities:soul_glass\>, Soul Glass
@@ -4985,7 +5342,6 @@
 * \<modularutilities:stone_decor\>, Clinker Brick
 * \<modularutilities:swiss_army_knife\>, Swiss Army Knife
 * \<modularutilities:turf\>, Turf
-* \<modularutilities:wither\>, Wither
 * \<morebees:CombDirt\>, Dirty Comb
 * \<morebees:CombRock\>, Rocky Comb
 * \<morebees:CombSlime\>, Slimey Comb
@@ -4996,7 +5352,7 @@
 * \<morebees:frameMutating\>, Mutating Frame
 * \<morebees:frameSweet\>, Sweet Frame
 * \<morebees:hive\>, Rock Hive
-* \<morebees:nether_starFragment\>, item.morebees.nether_starFragment.name
+* \<morebees:nether_starFragment\>, Nether Star Fragment
 * \<natura:blaze_hopper\>, Blaze Hopper
 * \<natura:clouds\>, Cloud
 * \<natura:colored_grass\>, Topiary Grass
@@ -5102,14 +5458,42 @@
 * \<nethermetals:nether_zirconium_ore\>, Nether Zirconium Ore
 * \<nex:enoki_cap\>, Enoki Cap
 * \<nex:enoki_stem\>, Enoki Stem
+* \<nex:frost\>, Frost
+* \<nex:fungal_roots\>, Fungal Roots Top
 * \<nex:mycelium\>, Mycelium
 * \<nex:netherrack\>, Biotic Netherrack
 * \<nex:quartz_ore\>, Biotic Quartz Ore
+* \<nex:rime\>, Rime Gem
+* \<nex:rime_block\>, Rime Block
+* \<nex:rime_ice\>, Rime Ice
+* \<nex:rime_ore\>, Rime Ore
+* \<nex:thorn_bush\>, Thorn Bush Top
 * \<persistentbits:chunk_loader\>, Chunk Loader
+* \<primal:arrow_quartz\>, Quartz Arrow
+* \<primal:arrow_torch_nether\>, Netherrack Torch Arrow
+* \<primal:arrow_torch_wood\>, Wooden Torch Arrow
 * \<primal:ash\>, Ash
+* \<primal:ash_bin_acacia\>, Acacia Ash Bin
+* \<primal:ash_bin_bigoak\>, Dark Oak Ash Bin
+* \<primal:ash_bin_birch\>, Birch Ash Bin
+* \<primal:ash_bin_ironwood\>, Ironwood Ash Bin
+* \<primal:ash_bin_jungle\>, Jungle Wood Ash Bin
+* \<primal:ash_bin_netherpalm\>, Corypha Pachyptila Ash Bin
+* \<primal:ash_bin_oak\>, Oak Ash Bin
+* \<primal:ash_bin_spruce\>, Spruce Ash Bin
 * \<primal:ash_block\>, Ash Pile
 * \<primal:ash_layer\>, Ash Layer
 * \<primal:ash_stabilized\>, Ash Stabilized
+* \<primal:bark_acacia\>, Acacia Bark
+* \<primal:bark_bigoak\>, Dark Oak Bark
+* \<primal:bark_birch\>, Birch Bark
+* \<primal:bark_ironwood\>, Ironwood Bark
+* \<primal:bark_jungle\>, Jungle Wood Bark
+* \<primal:bark_netherpalm\>, Corypha Pachyptila Plate
+* \<primal:bark_oak\>, Oak Bark
+* \<primal:bark_spruce\>, Spruce Bark
+* \<primal:bone_knapp\>, Flaked Bone
+* \<primal:bone_point\>, Flaked Bone Point
 * \<primal:brass_block\>, Brass Block
 * \<primal:brass_dust\>, Brass Dust
 * \<primal:brass_ingot\>, Brass Ingot
@@ -5118,23 +5502,12 @@
 * \<primal:bronze_dust\>, Bronze Dust
 * \<primal:bronze_ingot\>, Bronze Ingot
 * \<primal:bronze_nugget\>, Bronze Nugget
-* \<primal:carbonate_brick\>, Carbonate Brick
-* \<primal:carbonate_brick_stairs\>, Carbonate Brick Stairs
-* \<primal:carbonate_brick_wall\>, Carbonate Brick Wall
-* \<primal:carbonate_ferro_brick\>, Carbonate Brick
-* \<primal:carbonate_ferro_brick_stairs\>, Carbonate Brick Stairs
-* \<primal:carbonate_ferro_brick_wall\>, Carbonate Brick Wall
-* \<primal:carbonate_ferro_flag\>, Carbonate Flagstone
-* \<primal:carbonate_ferro_flag_stairs\>, Carbonate Flagstone Stairs
-* \<primal:carbonate_ferro_flag_wall\>, Carbonate Flagstone Wall
-* \<primal:carbonate_ferro_slack\>, Ferro Carbonate Slack
-* \<primal:carbonate_ferro_stone\>, Carbonate Stone
-* \<primal:carbonate_flag\>, Carbonate Flagstone
-* \<primal:carbonate_flag_stairs\>, Carbonate Flagstone Stairs
-* \<primal:carbonate_flag_wall\>, Carbonate Flagstone Wall
-* \<primal:carbonate_slack\>, Carbonate Slack
-* \<primal:carbonate_stone\>, Carbonate Stone
+* \<primal:carbonate_brick\>, Limestone Brick
+* \<primal:carbonate_flag\>, Limestone Flagstone
+* \<primal:carbonate_slack\>, Limestone Slack
+* \<primal:carbonate_stone\>, Limestone Stone
 * \<primal:cheese_white\>, Cow Cheese
+* \<primal:chum\>, Chum
 * \<primal:cinisclay\>, Ciniscotta Unfired
 * \<primal:cinisclay_block\>, Cinis Clay
 * \<primal:cinisclay_clump\>, Cinis Clay Clump
@@ -5144,21 +5517,86 @@
 * \<primal:copper_dust\>, Copper Dust
 * \<primal:copper_ingot\>, Copper Ingot
 * \<primal:copper_nugget\>, Copper Nugget
+* \<primal:copper_saw\>, Copper Handsaw
 * \<primal:corn_bread\>, Corn Bread
 * \<primal:corn_cob\>, Corn Cob
 * \<primal:corn_ground\>, Ground Corn
 * \<primal:corn_seeds\>, Corn Seeds
 * \<primal:corn_stalk\>, Corn Stalk
+* \<primal:diamond_knapp\>, Flaked Diamond
+* \<primal:diamond_point\>, Flaked Diamond Point
+* \<primal:diamond_saw\>, Diamond Handsaw
 * \<primal:dirt_brick\>, Packed Dirt Brick
-* \<primal:dirt_stairs\>, Dirt Stairs
-* \<primal:earthwax_block\>, Earth Wax
+* \<primal:drain_carbonate_brick\>, Limestone Brick Drain
+* \<primal:drain_carbonate_flag\>, Smooth Limestone Drain
+* \<primal:drain_endbrick\>, End Brick Drain
+* \<primal:drain_endstone\>, End Stone Drain
+* \<primal:drain_ferro_brick\>, Ferrocalcite Brick Drain
+* \<primal:drain_ferro_flag\>, Ferrocalcite Flagstone Drain
+* \<primal:drain_mud\>, Dried Mud Drain
+* \<primal:drain_netherbrick\>, Nether Brick Drain
+* \<primal:drain_netherrack\>, Netherrack Drain
+* \<primal:drain_netherstone\>, Netherstone Drain
+* \<primal:drain_stone\>, Stone Drain
+* \<primal:drain_stonebrick\>, Stonebrick Drain
+* \<primal:drain_stonebrick_mossy\>, Mossy Stonebrick Drain
+* \<primal:drain_thatch\>, Thatch Drain
+* \<primal:drying_rack_acacia\>, Acacia Drying Rack
+* \<primal:drying_rack_bigoak\>, Dark Oak Drying Rack
+* \<primal:drying_rack_birch\>, Birch Drying Rack
+* \<primal:drying_rack_ironwood\>, Ironwood Drying Rack
+* \<primal:drying_rack_jungle\>, Jungle Wood Drying Rack
+* \<primal:drying_rack_netherpalm\>, Corypha Pachyptila Drying Rack
+* \<primal:drying_rack_oak\>, Oak Drying Rack
+* \<primal:drying_rack_spruce\>, Spruce Drying Rack
+* \<primal:earthwax_block\>, Paraffin Earth Wax
 * \<primal:earthwax_clump\>, Earthwax Clump
+* \<primal:emerald_knapp\>, Flaked Emerald
+* \<primal:emerald_point\>, Flaked Emerald Point
+* \<primal:emerald_saw\>, Emerald Handsaw
+* \<primal:fence_ironwood\>, Ironwood Fence
+* \<primal:fence_netherpalm\>, Corypha Pachyptila Fence
+* \<primal:ferro_brick\>, Ferrocalcite Brick
+* \<primal:ferro_flag\>, Ferrocalcite Flagstone
+* \<primal:ferro_slack\>, Ferrous Lime Slack
+* \<primal:ferro_stone\>, Ferrocalcite Stone
 * \<primal:fire_bow\>, Fire Bow
+* \<primal:fish_clown_cured\>, Cured Clownfish
+* \<primal:fish_clown_dried\>, Dried Clownfish
+* \<primal:fish_clown_rotten\>, Rotten Clownfish
+* \<primal:fish_clown_salted\>, Salted Clownfish
+* \<primal:fish_cod_cured\>, Cured Cod
+* \<primal:fish_cod_dried\>, Dried Cod
+* \<primal:fish_cod_rotten\>, Rotten Cod
+* \<primal:fish_cod_salted\>, Salted Cod
+* \<primal:fish_lava_worm_cured\>, Cured Lava Worm
+* \<primal:fish_lava_worm_dried\>, Dried Lava Worm
+* \<primal:fish_lava_worm_raw\>, Raw Lava Worm
+* \<primal:fish_lava_worm_rotten\>, Rotten Lava Worm
+* \<primal:fish_lava_worm_salted\>, Salted Lava Worm
+* \<primal:fish_puffer_cured\>, Cured Pufferfish
+* \<primal:fish_puffer_dried\>, Dried Pufferfish
+* \<primal:fish_puffer_rotten\>, Rotten Pufferfish
+* \<primal:fish_puffer_salted\>, Salted Pufferfish
+* \<primal:fish_salmon_cured\>, Cured Salmon
+* \<primal:fish_salmon_dried\>, Dried Salmon
+* \<primal:fish_salmon_rotten\>, Rotten Salmon
+* \<primal:fish_salmon_salted\>, Salted Salmon
+* \<primal:fish_trap_acacia\>, Acacia Fish Trap
+* \<primal:fish_trap_bigoak\>, Dark Oak Fish Trap
+* \<primal:fish_trap_birch\>, Birch Fish Trap
+* \<primal:fish_trap_ironwood\>, Ironwood Fish Trap
+* \<primal:fish_trap_jungle\>, Jungle Wood Fish Trap
+* \<primal:fish_trap_netherpalm\>, Corypha Pachyptila Fish Trap
+* \<primal:fish_trap_oak\>, Oak Fish Trap
+* \<primal:fish_trap_spruce\>, Spruce Fish Trap
 * \<primal:flint_axe\>, Flint Axe
 * \<primal:flint_hatchet\>, Flint Hatchet
 * \<primal:flint_hoe\>, Flint Hoe
-* \<primal:flint_knapp\>, Knapped Flint
+* \<primal:flint_knapp\>, Flaked Flint
 * \<primal:flint_pickaxe\>, Flint Pickaxe
+* \<primal:flint_point\>, Flaked Flint Point
+* \<primal:flint_saw\>, Flint Hand Saw
 * \<primal:flint_shears\>, Flint Shears
 * \<primal:flint_shovel\>, Flint Shovel
 * \<primal:flint_workblade\>, Flint Work Blade
@@ -5166,19 +5604,54 @@
 * \<primal:fluid.steam\>, Steam
 * \<primal:fluid.water_condensation\>, Water Condensation
 * \<primal:golden_stick\>, Golden Stick
+* \<primal:grate_acacia\>, Acacia Wood Brick Grate
+* \<primal:grate_bigoak\>, Dark Oak Wood Grate
+* \<primal:grate_birch\>, Birch Wood Grate
+* \<primal:grate_carbonate_brick\>, Limestone Brick Grate
+* \<primal:grate_carbonate_flag\>, Smooth Limestone Grate
+* \<primal:grate_endbrick\>, End Brick Grate
+* \<primal:grate_endstone\>, End Stone Grate
+* \<primal:grate_ferro_brick\>, Ferrocalcite Brick Grate
+* \<primal:grate_ferro_flag\>, Ferrocalcite Flagstone Grate
+* \<primal:grate_ironwood\>, Ironwood Grate
+* \<primal:grate_jungle\>, Jungle Wood Grate
+* \<primal:grate_mud\>, Dried Mud Grate
+* \<primal:grate_netherbrick\>, Nether Brick Grate
+* \<primal:grate_netherpalm\>, Corypha Pachyptila Grate
+* \<primal:grate_netherrack\>, Netherrack Grate
+* \<primal:grate_netherstone\>, Netherstone Grate
+* \<primal:grate_oak\>, Oak Wood Grate
+* \<primal:grate_sandstone\>, Sandstone Grate
+* \<primal:grate_soulstone\>, Soulstone Grate
+* \<primal:grate_spruce\>, Spruce Wood Grate
+* \<primal:grate_stonebrick\>, Stonebrick Grate
+* \<primal:grate_stonebrick_mossy\>, Mossy Stonebrick Grate
+* \<primal:grate_thatch\>, Thatch Grate
+* \<primal:grated_gravel\>, Grated Gravel
 * \<primal:horse_meat_cooked\>, Cooked Horse Meat
+* \<primal:horse_meat_dried\>, Dried Horse Meat
 * \<primal:horse_meat_raw\>, Raw Horse Meat
+* \<primal:horse_meat_rotten\>, Rotten Horse Meat
 * \<primal:ignis_fatuus\>, Ignis Fatuus
+* \<primal:iron_bar\>, Iron Bar
 * \<primal:iron_clippers\>, Iron Clippers
+* \<primal:iron_gallagher\>, Iron Gallagher
 * \<primal:iron_mesh\>, Iron Mesh
-* \<primal:iron_pins\>, Iron Pins
+* \<primal:iron_nugget\>, Iron Nugget
+* \<primal:iron_pin\>, Iron Pin
 * \<primal:iron_plate\>, Iron Plate
 * \<primal:iron_ring\>, Iron Ring
 * \<primal:iron_saw\>, Iron Hand Saw
 * \<primal:iron_sheet\>, Iron Sheet
 * \<primal:iron_strands\>, Iron Strands
+* \<primal:iron_workblade\>, Iron Work Blade
+* \<primal:ironwood_leaves\>, Ironwood Leaves
+* \<primal:ironwood_log\>, Ironwood Log
+* \<primal:ironwood_plank\>, Ironwood Plank
+* \<primal:ironwood_stick\>, Ironwood Stick
 * \<primal:jackolantern\>, Jack o'Lantern
 * \<primal:lantern_empty\>, Lantern
+* \<primal:lantern_ignis\>, Lantern Ignis Torch
 * \<primal:lantern_nether\>, Lantern Netherrack Torch
 * \<primal:lantern_redstone\>, Lantern Redstone Torch
 * \<primal:lantern_torch\>, Lantern Wooden Torch
@@ -5193,31 +5666,46 @@
 * \<primal:lever_wood\>, Lever
 * \<primal:loam_block\>, Loam
 * \<primal:mortar\>, Mortar
+* \<primal:muck\>, Muck
 * \<primal:mud_block_dry\>, Dried Mud Block
-* \<primal:mud_block_slab\>, Dried Mud Slab
 * \<primal:mud_block_wet\>, Soft Mud Block
 * \<primal:mud_brick_dry\>, Dried Mud Brick
 * \<primal:mud_brick_wet\>, Soft Mud Brick
 * \<primal:mud_clump\>, Mud Clump
-* \<primal:mud_stairs\>, Mud Stairs
 * \<primal:nether_cloth\>, Plant Cloth
 * \<primal:nether_cordage\>, Plant Twine
 * \<primal:nether_fiber\>, Plant Fiber
 * \<primal:nether_gallagher\>, Nether Stone Gallagher
-* \<primal:nether_palm_log\>, Corypha Pachyptila Segment
-* \<primal:nether_palm_pins\>, Corypha Pachyptila Pins
-* \<primal:nether_palm_plank\>, Corypha Pachyptila Plank
-* \<primal:nether_palm_slab\>, Corypha Pachyptila Slab
-* \<primal:nether_palm_stairs\>, Corypha Pachyptila Stairs
-* \<primal:nether_palm_stick\>, Corypha Pachyptila Stick
 * \<primal:nether_tinder\>, Tinder Bundle
-* \<primal:netherrack_stairs\>, Netherrack Stairs
+* \<primal:nether_wool\>, Ovis Atre Wool
+* \<primal:netherpalm_log\>, Corypha Pachyptila Segment
+* \<primal:netherpalm_pin\>, Corypha Pachyptila Pin
+* \<primal:netherpalm_plank\>, Corypha Pachyptila Plank
+* \<primal:netherpalm_stick\>, Corypha Pachyptila Stick
 * \<primal:netherstone\>, Dense Netherrack Stone
+* \<primal:netherwax_block\>, Calcified Paraffin
+* \<primal:netherwax_clump\>, Calcified Paraffin Clump
+* \<primal:obsidian_knapp\>, Flaked Obsidian
+* \<primal:obsidian_lens\>, Obsidian Lens
+* \<primal:obsidian_point\>, Flaked Obsidian Point
+* \<primal:obsidian_shard\>, Obsidian Shard
+* \<primal:opal_knapp\>, Flaked Opal
+* \<primal:opal_point\>, Flaked Opal Point
 * \<primal:ore_iron\>, tile.primal:ore_iron.name
+* \<primal:ovis_meat_cooked\>, Cooked Atre Mutton
+* \<primal:ovis_meat_dried\>, Dried Atre Mutton
+* \<primal:ovis_meat_raw\>, Raw Atre Mutton
+* \<primal:ovis_meat_rotten\>, Rotten Atre Mutton
 * \<primal:pigiron_block\>, Pig Iron Block
 * \<primal:pigiron_dust\>, Pig Iron Dust
 * \<primal:pigiron_ingot\>, Pig Iron Ingot
 * \<primal:pigiron_nugget\>, Pig Iron Nugget
+* \<primal:pigman_meat_cooked\>, Cooked Pigman Meat
+* \<primal:pigman_meat_cured\>, Cured Pigman Meat
+* \<primal:pigman_meat_dried\>, Dried Pigman Meat
+* \<primal:pigman_meat_raw\>, Raw Pigman Meat
+* \<primal:pigman_meat_rotten\>, Rotten Pigman Meat
+* \<primal:pigman_meat_salted\>, Salted Pigman Meat
 * \<primal:plant_cloth\>, Plant Cloth
 * \<primal:plant_cordage\>, Plant Twine
 * \<primal:plant_fiber\>, Plant Fiber
@@ -5225,14 +5713,20 @@
 * \<primal:pressplate_dirt\>, Dirt Pressure Plate
 * \<primal:pressplate_glass\>, Glass Pressure Plate
 * \<primal:pressplate_grass\>, Grass Pressure Plate
-* \<primal:pressplate_nether_palm\>, Corypha Pachyptila Pressure Plate
+* \<primal:pressplate_ironwood\>, Ironwood Pressure Plate
+* \<primal:pressplate_netherpalm\>, Corypha Pachyptila Pressure Plate
 * \<primal:pressplate_netherrack\>, Netherrack Pressure Plate
+* \<primal:pressplate_soulglass\>, Soul Glass Pressure Plate
+* \<primal:pressplate_thatch\>, Thatch Pressure Plate
 * \<primal:quartz_axe\>, Quartz Axe
+* \<primal:quartz_clippers\>, Quartz Clippers
 * \<primal:quartz_gallagher\>, Quartz Gallagher
 * \<primal:quartz_hatchet\>, Quartz Hatchet
 * \<primal:quartz_hoe\>, Quartz Hoe
-* \<primal:quartz_knapp\>, Knapped Quartz
+* \<primal:quartz_knapp\>, Flaked Quartz
 * \<primal:quartz_pickaxe\>, Quartz Pickaxe
+* \<primal:quartz_point\>, Flaked Quartz Point
+* \<primal:quartz_saw\>, Quartz Saw
 * \<primal:quartz_shears\>, Quartz Shears
 * \<primal:quartz_shovel\>, Quartz Shovel
 * \<primal:quartz_workblade\>, Quartz Work Blade
@@ -5252,22 +5746,80 @@
 * \<primal:salt_void_block\>, Void Salt Ore
 * \<primal:salt_void_dust\>, Void Salt
 * \<primal:sharp_bone\>, Sharp Bone
+* \<primal:shelf_half_acacia\>, Acacia Half Shelf
+* \<primal:shelf_half_bigoak\>, Dark Oak Half Shelf
+* \<primal:shelf_half_birch\>, Birch Half Shelf
+* \<primal:shelf_half_end\>, Endstone Half Shelf
+* \<primal:shelf_half_ironwood\>, Ironwood Half Shelf
+* \<primal:shelf_half_jungle\>, Jungle Half Shelf
+* \<primal:shelf_half_mud\>, Dried Mud Half Shelf
+* \<primal:shelf_half_netherpalm\>, Corypha Pachyptila Half Shelf
+* \<primal:shelf_half_netherrack\>, Netherrack Half Shelf
+* \<primal:shelf_half_netherstone\>, Netherstone Half Shelf
+* \<primal:shelf_half_oak\>, Oak Half Shelf
+* \<primal:shelf_half_sandstone\>, Sandstone Half Shelf
+* \<primal:shelf_half_spruce\>, Spruce Half Shelf
 * \<primal:silk_cordage\>, Silk Cordage
 * \<primal:silk_cordage_coiled\>, Coil of Silk Cordage
 * \<primal:silver_block\>, Silver Block
 * \<primal:silver_dust\>, Silver Dust
 * \<primal:silver_ingot\>, Silver Ingot
 * \<primal:silver_nugget\>, Silver Nugget
+* \<primal:slab_carbonate_brick\>, Limestone Brick Slab
+* \<primal:slab_carbonate_flag\>, Smooth limestone Slab
+* \<primal:slab_endbrick\>, End Brick Slab
+* \<primal:slab_endstone\>, End Stone Slab
+* \<primal:slab_ferro_brick\>, Ferrocalcite Brick Slab
+* \<primal:slab_ferro_flag\>, Ferrocalcite Flagstone Slab
+* \<primal:slab_glass\>, Glass Slab
+* \<primal:slab_ironwood\>, Ironwood Slab
+* \<primal:slab_mud\>, Dried Mud Slab
+* \<primal:slab_netherpalm\>, Corypha Pachyptila Slab
+* \<primal:slab_netherrack\>, Netherrack Slab
+* \<primal:slab_netherstone\>, Netherstone Slab
+* \<primal:slab_soulglass\>, Soul Glass Slab
+* \<primal:slab_soulstone\>, Soulstone Slab
+* \<primal:slab_stonebrick_mossy\>, Mossy Stonebrick Slab
 * \<primal:slat_acacia\>, Acacia Slats
 * \<primal:slat_bigoak\>, Dark Oak Slats
 * \<primal:slat_birch\>, Birch Slats
+* \<primal:slat_iron\>, Iron Slats
+* \<primal:slat_ironwood\>, Ironwood Slats
 * \<primal:slat_jungle\>, Jungle Slats
 * \<primal:slat_netherpalm\>, Corypha Pachyptila Slats
 * \<primal:slat_oak\>, Oak Slats
 * \<primal:slat_spruce\>, Spruce Slats
+* \<primal:soulglass\>, Soul Glass
+* \<primal:soulstone_chiseled\>, Chiseled Soulstone
+* \<primal:soulstone_flagstone\>, Flagstone Soulstone
+* \<primal:soulstone_normal\>, Soulstone
+* \<primal:soulstone_smooth\>, Smooth Soulstone
+* \<primal:spawn_egg_canis\>, Spawn Steppe Wolf
+* \<primal:stairs_carbonate_brick\>, Limestone Brick Stairs
+* \<primal:stairs_carbonate_flag\>, Limestone Flagstone Stairs
+* \<primal:stairs_cobblestone_mossy\>, Mossy Cobblestone Stairs
+* \<primal:stairs_dirt\>, Dirt Stairs
+* \<primal:stairs_ferro_brick\>, Ferrocalcite Brick Stairs
+* \<primal:stairs_ferro_flag\>, Ferrocalcite Flagstone Stairs
+* \<primal:stairs_grass\>, Grass Stairs
+* \<primal:stairs_ironwood\>, Ironwood Stairs
+* \<primal:stairs_mud\>, Mud Stairs
+* \<primal:stairs_netherpalm\>, Corypha Pachyptila Stairs
+* \<primal:stairs_netherrack\>, Netherrack Stairs
+* \<primal:stairs_soulstone\>, Soulstone Stairs
+* \<primal:stairs_stonebrick_mossy\>, Mossy Stonebrick Stairs
 * \<primal:stone_basin\>, Stone Basin
 * \<primal:stone_gallagher\>, Stone Gallagher
+* \<primal:storage_crate\>, tile.primal:storage_crate.name
 * \<primal:strangle_weed\>, Strangle Weed
+* \<primal:stripped_log_acacia\>, Acacia Stripped Log
+* \<primal:stripped_log_bigoak\>, Dark Oak Stripped Log
+* \<primal:stripped_log_birch\>, Birch Stripped Log
+* \<primal:stripped_log_ironwood\>, Ironwood Stripped Log
+* \<primal:stripped_log_jungle\>, Jungle Stripped Log
+* \<primal:stripped_log_netherpalm\>, Corypha Pachyptila Stripped Segment
+* \<primal:stripped_log_oak\>, Oak Stripped Log
+* \<primal:stripped_log_spruce\>, Spruce Stripped Log
 * \<primal:suet\>, Suet
 * \<primal:terraclay\>, Terracotta Unfired
 * \<primal:terraclay_block\>, Terra Clay
@@ -5278,6 +5830,31 @@
 * \<primal:thatch_wet\>, Wet Thatch
 * \<primal:thatching_dry\>, Dry Thatching
 * \<primal:thatching_wet\>, Fresh Thatching
+* \<primal:thin_slab_acacia\>, Acacia Thin Slab
+* \<primal:thin_slab_bigoak\>, Dark Oak Thin Slab
+* \<primal:thin_slab_birch\>, Birch Thin Slab
+* \<primal:thin_slab_carbonate_brick\>, Limestone Brick Thin Slab
+* \<primal:thin_slab_carbonate_flag\>, Smooth Limestone Thin Slab
+* \<primal:thin_slab_endbrick\>, End Brick Thin Slab
+* \<primal:thin_slab_endstone\>, End Stone Thin Slab
+* \<primal:thin_slab_ferro_brick\>, Ferrocalcite Brick Thin Slab
+* \<primal:thin_slab_ferro_flag\>, Ferrocalcite Flagstone Thin Slab
+* \<primal:thin_slab_glass\>, Glass Thin Slab
+* \<primal:thin_slab_ironwood\>, Ironwood Thin Slab
+* \<primal:thin_slab_jungle\>, Jungle Wood Thin Slab
+* \<primal:thin_slab_mud\>, Dried Mud Thin Slab
+* \<primal:thin_slab_netherbrick\>, Nether Brick Thin Slab
+* \<primal:thin_slab_netherpalm\>, Corypha Pachyptila Thin Slab
+* \<primal:thin_slab_netherrack\>, Netherrack Thin Slab
+* \<primal:thin_slab_netherstone\>, Netherstone Thin Slab
+* \<primal:thin_slab_oak\>, Oak Wood Thin Slab
+* \<primal:thin_slab_sandstone\>, Sandstone Thin Slab
+* \<primal:thin_slab_soulglass\>, Soul Glass Thin Slab
+* \<primal:thin_slab_soulstone\>, Soulstone Thin Slab
+* \<primal:thin_slab_spruce\>, Spruce Wood Thin Slab
+* \<primal:thin_slab_stonebrick\>, Stonebrick Thin Slab
+* \<primal:thin_slab_stonebrick_mossy\>, Mossy Stonebrick Thin Slab
+* \<primal:thin_slab_thatch\>, Thatch Thin Slab
 * \<primal:tin_block\>, Tin Block
 * \<primal:tin_dust\>, Tin Dust
 * \<primal:tin_ingot\>, Tin Ingot
@@ -5290,8 +5867,20 @@
 * \<primal:vanadium_dust\>, Vanadium Dust
 * \<primal:vanadium_ingot\>, Vanadium Ingot
 * \<primal:vanadium_nugget\>, Vanadium Nugget
+* \<primal:wall_carbonate_brick\>, Limestone Brick Wall
+* \<primal:wall_carbonate_flag\>, Limestone Flagstone Wall
+* \<primal:wall_ferro_brick\>, Ferrocalcite Brick Wall
+* \<primal:wall_ferro_flag\>, Ferrocalcite Flagstone Wall
+* \<primal:wall_netherrack\>, Netherrack Wall
+* \<primal:wall_netherstone\>, Netherstone Wall
 * \<primal:wheat_ground\>, Ground Wheat
-* \<primal:wood_pins\>, Wood Pins
+* \<primal:wolf_ash\>, Wolf Ash
+* \<primal:wolf_meat_cooked\>, Cooked Wolf Meat
+* \<primal:wolf_meat_dried\>, Dried Wolf Meat
+* \<primal:wolf_meat_raw\>, Raw Wolf Meat
+* \<primal:wolf_meat_rotten\>, Rotten Wolf Meat
+* \<primal:wolf_pelt\>, Wolf Pelt
+* \<primal:wood_pin\>, Wood Pin
 * \<primal:wootz_block\>, Wootz Steel Block
 * \<primal:wootz_dust\>, Wootz Steel Dust
 * \<primal:wootz_ingot\>, Wootz Steel Ingot
@@ -5303,15 +5892,17 @@
 * \<primal:worktable_birch\>, Birch Work Table
 * \<primal:worktable_birch_log\>, Birch Log Work Table
 * \<primal:worktable_endstone\>, End Stone Work Table
+* \<primal:worktable_ironwood\>, Ironwood Worktable
+* \<primal:worktable_ironwood_log\>, Ironwood Log Worktable
 * \<primal:worktable_jungle\>, Jungle Work Table
 * \<primal:worktable_jungle_log\>, Jungle Log Work Table
 * \<primal:worktable_mud\>, Dried Mud Work Table
 * \<primal:worktable_mud_slab\>, Dried Mud Work Table Slab
-* \<primal:worktable_netherpalm\>, Corypha Pachyptila Slab
+* \<primal:worktable_netherpalm\>, Corypha Pachyptila Worktable
 * \<primal:worktable_netherstone\>, Netherstone Work Table
 * \<primal:worktable_oak\>, Oak Work Table
 * \<primal:worktable_oak_log\>, Oak Work Log Table
-* \<primal:worktable_sandstone\>, Sandstone Log Work Table
+* \<primal:worktable_sandstone\>, Sandstone Work Table
 * \<primal:worktable_spruce\>, Spruce Work Table
 * \<primal:worktable_spruce_log\>, Spruce Log Work Table
 * \<primal:zinc_block\>, Zinc Block
@@ -5375,6 +5966,7 @@
 * \<quark:hardened_clay_tiles\>, Hardened Clay Tiles
 * \<quark:hardened_clay_tiles_slab\>, Hardened Clay Tiles Slab
 * \<quark:hardened_clay_tiles_stairs\>, Hardened Clay Tiles Stairs
+* \<quark:iron_ladder\>, Iron Ladder
 * \<quark:iron_plate\>, Iron Plate
 * \<quark:iron_plate_slab\>, Iron Plate Slab
 * \<quark:iron_plate_stairs\>, Iron Plate Stairs
@@ -5428,6 +6020,13 @@
 * \<quark:snow_bricks_stairs\>, Snow Brick Stairs
 * \<quark:snow_bricks_wall\>, Snow Brick Wall
 * \<quark:soul_bead\>, Soul Bead
+* \<quark:soul_sandstone\>, Soul Sandstone
+* \<quark:soul_sandstone_bricks_slab\>, Soul Sandstone Brick Slab
+* \<quark:soul_sandstone_bricks_stairs\>, Soul Sandstone Brick Stairs
+* \<quark:soul_sandstone_slab\>, Soul Sandstone Slab
+* \<quark:soul_sandstone_smooth_slab\>, Polished Soul Sandstone Slab
+* \<quark:soul_sandstone_stairs\>, Soul Sandstone Stairs
+* \<quark:soul_sandstone_wall\>, Soul Sandstone Wall
 * \<quark:spruce_trapdoor\>, Spruce Trapdoor
 * \<quark:stained_clay_tiles\>, White Hardened Clay Tiles
 * \<quark:stained_clay_tiles_black_slab\>, Black Hardened Clay Tiles Slab
@@ -5491,6 +6090,7 @@
 * \<quark:thatch\>, Thatch
 * \<quark:thatch_slab\>, Thatch Slab
 * \<quark:thatch_stairs\>, Thatch Stairs
+* \<quark:vertical_planks\>, Vertical Oak Wood Planks
 * \<quark:witch_hat\>, Witch Hat
 * \<quark:world_stone_bricks\>, Granite Bricks
 * \<railcraft:anvil\>, Steel Anvil
@@ -5597,12 +6197,54 @@
 * \<reccomplex:inventory_generation_single_tag\>, Single Item Generation Tag
 * \<reccomplex:inventory_generation_tag\>, Inventory Generation Tag
 * \<reccomplex:maze_generator\>, Maze Generator
-* \<reccomplex:spawn_script\>, Spawn Script Block
+* \<reccomplex:spawn_script\>, Script Block
 * \<reccomplex:structure_generator\>, Structure Generator
 * \<reccomplex:weighted_command_block\>, tile.spawn_command.name
 * \<refinedrelocation:sortingChest\>, Sorting Chest
 * \<refinedrelocation:sortingUpgrade\>, Sorting Upgrade
 * \<refinedrelocation:sorting_iron_chest\>, Sorting Iron Chest
+* \<refinedstorage:cable\>, Cable
+* \<refinedstorage:constructor\>, Constructor
+* \<refinedstorage:controller\>, Controller
+* \<refinedstorage:core\>, Construction Core
+* \<refinedstorage:crafter\>, Crafter
+* \<refinedstorage:crafting_monitor\>, Crafting Monitor
+* \<refinedstorage:destructor\>, Destructor
+* \<refinedstorage:detector\>, Detector
+* \<refinedstorage:disk_drive\>, Disk Drive
+* \<refinedstorage:disk_manipulator\>, Disk Manipulator
+* \<refinedstorage:exporter\>, Exporter
+* \<refinedstorage:external_storage\>, External Storage
+* \<refinedstorage:fluid_interface\>, Fluid Interface
+* \<refinedstorage:fluid_storage\>, 64k Fluid Storage Block
+* \<refinedstorage:fluid_storage_disk\>, 64k Fluid Storage Disk
+* \<refinedstorage:fluid_storage_part\>, 64k Fluid Storage Part
+* \<refinedstorage:grid\>, Grid
+* \<refinedstorage:grid_filter\>, Grid Filter
+* \<refinedstorage:importer\>, Importer
+* \<refinedstorage:interface\>, Interface
+* \<refinedstorage:machine_casing\>, Machine Casing
+* \<refinedstorage:network_card\>, Network Card
+* \<refinedstorage:network_receiver\>, Network Receiver
+* \<refinedstorage:network_transmitter\>, Network Transmitter
+* \<refinedstorage:pattern\>, Pattern
+* \<refinedstorage:processing_pattern_encoder\>, Processing Pattern Encoder
+* \<refinedstorage:processor\>, Printed Basic Processor
+* \<refinedstorage:quartz_enriched_iron\>, Quartz Enriched Iron
+* \<refinedstorage:reader\>, Reader
+* \<refinedstorage:relay\>, Relay
+* \<refinedstorage:silicon\>, Silicon
+* \<refinedstorage:solderer\>, Solderer
+* \<refinedstorage:storage\>, 1k Storage Block
+* \<refinedstorage:storage_disk\>, 1k Storage Disk
+* \<refinedstorage:storage_housing\>, Storage Housing
+* \<refinedstorage:storage_part\>, 1k Storage Part
+* \<refinedstorage:upgrade\>, Upgrade
+* \<refinedstorage:wireless_crafting_monitor\>, Wireless Crafting Monitor
+* \<refinedstorage:wireless_grid\>, Wireless Grid
+* \<refinedstorage:wireless_transmitter\>, Wireless Transmitter
+* \<refinedstorage:wrench\>, Wrench
+* \<refinedstorage:writer\>, Writer
 * \<rftools:advanced_charged_porter\>, Advanced Charged Porter
 * \<rftools:blindness_module\>, Blindness Module
 * \<rftools:block_protector\>, Block Protector
@@ -5760,16 +6402,19 @@
 * \<rockhounding_chemistry:borateShards\>, Borax Shard
 * \<rockhounding_chemistry:carbonateShards\>, Ankerite Shard
 * \<rockhounding_chemistry:chemBook\>, Chemistry Book
+* \<rockhounding_chemistry:chemFlask\>, Flask
 * \<rockhounding_chemistry:chemicalDusts\>, Cerium Dust
 * \<rockhounding_chemistry:chemicalExtractor\>, Chemical Extractor
-* \<rockhounding_chemistry:chemicalItems\>, Chemical Tank
+* \<rockhounding_chemistry:chemicalItems\>, Sodium Polyacrylate
 * \<rockhounding_chemistry:crawlerAssembler\>, Mine Crawler Assembler
 * \<rockhounding_chemistry:cubeCrossbow\>, CuBe Crossbow
 * \<rockhounding_chemistry:cylinder\>, Graduated Cylinder
 * \<rockhounding_chemistry:dekatron\>, Dekatron
+* \<rockhounding_chemistry:fluid.acrylic_acid\>, Polyacrylic Acid
+* \<rockhounding_chemistry:fluid.chloromethane\>, Chloromethane
 * \<rockhounding_chemistry:fluid.hydrochloric_acid\>, Hydrochloric Acid
-* \<rockhounding_chemistry:fluid.hydrofluoric
-_acid\>, Hydrofluoric Acid
+* \<rockhounding_chemistry:fluid.hydrofluoric_acid\>, Hydrofluoric Acid
+* \<rockhounding_chemistry:fluid.silicone\>, Silicone
 * \<rockhounding_chemistry:fluid.sulfuric_acid\>, Sulfuric Acid
 * \<rockhounding_chemistry:fluid.syngas\>, Syngas
 * \<rockhounding_chemistry:gear\>, Crushing Gear
@@ -5799,12 +6444,16 @@ _acid\>, Hydrofluoric Acid
 * \<rockhounding_chemistry:scalBat\>, Compound Bat
 * \<rockhounding_chemistry:scalBow\>, Long Range Bow
 * \<rockhounding_chemistry:silicateShards\>, Axinite Shard
+* \<rockhounding_chemistry:siliconeCartridge\>, Silicone Cartridge
 * \<rockhounding_chemistry:sulfateShards\>, Alunite Shard
 * \<rockhounding_chemistry:sulfideShards\>, Abramovite Shard
 * \<rockhounding_chemistry:testTube\>, Test Tube
+* \<rockhounding_oretiers:bloomery\>, Bloomery
 * \<rockhounding_oretiers:coalBlocks\>, Anthracite Coal Block
 * \<rockhounding_oretiers:coalOres\>, Anthracite Coal Ore
 * \<rockhounding_oretiers:coalRefiner\>, Basic Coal Refiner
+* \<rockhounding_oretiers:fluid.bloom\>, Molten Bloom
+* \<rockhounding_oretiers:forgeHammer\>, Forge Hammer
 * \<rockhounding_oretiers:ironOres\>, Magnetite Ore
 * \<rockhounding_oretiers:peatDrier\>, Peat Drying Pallet
 * \<rockhounding_oretiers:seamFire\>, Smouldering Coal Deposit
@@ -5839,12 +6488,17 @@ _acid\>, Hydrofluoric Acid
 * \<roots:druidRobesHead\>, Sylvan Hood
 * \<roots:druidRobesLegs\>, Sylvan Tunic
 * \<roots:dustPetal\>, Petal Dust
+* \<roots:glowSand\>, tile.glowSand.name
 * \<roots:greaterSpriteIcon\>, item.greaterSpriteIcon.name
 * \<roots:growthSalve\>, Growth Powder
 * \<roots:healingPoultice\>, Healing Poultice
 * \<roots:imbuer\>, Imbuer
 * \<roots:infernalStem\>, Infernal Bulb
 * \<roots:jungleTreeBark\>, Jungle Bark
+* \<roots:leafyGrass\>, tile.leafyGrass.name
+* \<roots:leavesAzurepine\>, tile.leavesAzurepine.name
+* \<roots:leavesElderpine\>, tile.leavesElderpine.name
+* \<roots:leavesWildwood\>, tile.leavesWildwood.name
 * \<roots:livingAxe\>, Living Axe
 * \<roots:livingHoe\>, Living Hoe
 * \<roots:livingPickaxe\>, Living Pickaxe
@@ -5855,8 +6509,11 @@ _acid\>, Hydrofluoric Acid
 * \<roots:logWildwoodSymbolGlowing\>, Glowing Wildwood Symbol
 * \<roots:manaResearchIcon\>, item.manaResearchIcon.name
 * \<roots:mortar\>, Mortar
+* \<roots:needleGrass\>, tile.needleGrass.name
 * \<roots:oakTreeBark\>, Oak Bark
 * \<roots:oldRoot\>, Old Root
+* \<roots:otherworldDirt\>, tile.otherworldDirt.name
+* \<roots:otherworldGrass\>, tile.otherworldGrass.name
 * \<roots:otherworldLeaf\>, Otherworld Leaf
 * \<roots:otherworldSubstance\>, Otherworld Essence
 * \<roots:pestle\>, Pestle
@@ -5936,6 +6593,7 @@ _acid\>, Hydrofluoric Acid
 * \<runesofwizardry:dust_plant\>, Plant Runic Dust
 * \<runesofwizardry:dust_plant_storage\>, Plant Infused Dust Block
 * \<runesofwizardry:dust_pouch\>, Dust Pouch
+* \<runesofwizardry:inscription\>, Blank Inscription
 * \<runesofwizardry:lavastone\>, Lavastone
 * \<runesofwizardry:lavastone_bricks\>, Lavastone Bricks
 * \<runesofwizardry:nether_paste\>, Blazing Netherrack Paste
@@ -5957,186 +6615,206 @@ _acid\>, Hydrofluoric Acid
 * \<signals:rail_configurator\>, Rail Configurator
 * \<signals:rail_network_controller\>, Rail Network Controller
 * \<signals:station_marker\>, Station Marker
+* \<spartanshields:shieldBasicBronze\>, Bronze Plated Shield
+* \<spartanshields:shieldBasicDiamond\>, Diamond Reinforced Shield
+* \<spartanshields:shieldBasicGold\>, Gold Gilded Shield
+* \<spartanshields:shieldBasicIron\>, Iron Plated Shield
+* \<spartanshields:shieldBasicSteel\>, Steel Plated Shield
+* \<spartanshields:shieldBasicStone\>, Stone Braced Shield
+* \<spartanshields:shieldBasicWood\>, Crude Wooden Shield
+* \<spartanshields:shieldRiotRF\>, Fluxed Riot Shield
 * \<spiceoflife:bookfoodjournal\>, Food Journal
 * \<spiceoflife:lunchbag\>, Lunch Bag
 * \<spiceoflife:lunchbox\>, Lunch Box
-* \<taiga:adamantite_block\>, Adamantite Block
-* \<taiga:adamantite_ingot\>, Adamantite Ingot
-* \<taiga:adamantite_nugget\>, Adamantite Nugget
-* \<taiga:adamantite_ore\>, Adamantite Ore
-* \<taiga:aegisalt_block\>, Aegisalt Block
-* \<taiga:aegisalt_ingot\>, Aegisalt Ingot
-* \<taiga:aegisalt_nugget\>, Aegisalt Nugget
-* \<taiga:anthracite_dust\>, Anthracite Dust
-* \<taiga:arcanite_block\>, Arcanite Block
-* \<taiga:arcanite_ingot\>, Arcanite Ingot
-* \<taiga:arcanite_nugget\>, Arcanite Nugget
-* \<taiga:arcanite_ore\>, Arcanite Ore
+* \<taiga:abyssum_block\>, tile.abyssum_block.name
+* \<taiga:abyssum_dust\>, item.abyssum_dust.name
+* \<taiga:abyssum_ingot\>, item.abyssum_ingot.name
+* \<taiga:abyssum_nugget\>, item.abyssum_nugget.name
+* \<taiga:abyssum_ore\>, tile.abyssum_ore.name
+* \<taiga:adamant_block\>, tile.adamant_block.name
+* \<taiga:adamant_dust\>, item.adamant_dust.name
+* \<taiga:adamant_ingot\>, item.adamant_ingot.name
+* \<taiga:adamant_nugget\>, item.adamant_nugget.name
 * \<taiga:astrium_block\>, Astrium Block
+* \<taiga:astrium_dust\>, item.astrium_dust.name
 * \<taiga:astrium_ingot\>, Astrium Ingot
 * \<taiga:astrium_nugget\>, Astrium Nugget
-* \<taiga:basalt\>, Basalt
-* \<taiga:bismuth_block\>, Bismuth Block
-* \<taiga:bismuth_ingot\>, Bismuth Ingot
-* \<taiga:bismuth_nugget\>, Bismuth Nugget
-* \<taiga:bismuth_ore\>, Bismuth Ore
-* \<taiga:bysmuid_block\>, Bysmuid Block
-* \<taiga:bysmuid_ingot\>, Bysmuid Ingot
-* \<taiga:bysmuid_nugget\>, Bysmuid Nugget
-* \<taiga:cryptogen_block\>, Cryptogen Block
-* \<taiga:cryptogen_ingot\>, Cryptogen Ingot
-* \<taiga:cryptogen_nugget\>, Cryptogen Nugget
+* \<taiga:aurorium_block\>, tile.aurorium_block.name
+* \<taiga:aurorium_dust\>, item.aurorium_dust.name
+* \<taiga:aurorium_ingot\>, item.aurorium_ingot.name
+* \<taiga:aurorium_nugget\>, item.aurorium_nugget.name
+* \<taiga:aurorium_ore\>, tile.aurorium_ore.name
+* \<taiga:basalt_block\>, tile.basalt_block.name
+* \<taiga:basalt_dust\>, item.basalt_dust.name
+* \<taiga:basalt_ingot\>, item.basalt_ingot.name
+* \<taiga:basalt_nugget\>, item.basalt_nugget.name
+* \<taiga:duranite_block\>, tile.duranite_block.name
+* \<taiga:duranite_dust\>, item.duranite_dust.name
+* \<taiga:duranite_ingot\>, item.duranite_ingot.name
+* \<taiga:duranite_nugget\>, item.duranite_nugget.name
+* \<taiga:duranite_ore\>, tile.duranite_ore.name
 * \<taiga:dyonite_block\>, Dyonite Block
+* \<taiga:dyonite_dust\>, item.dyonite_dust.name
 * \<taiga:dyonite_ingot\>, Dyonite Ingot
 * \<taiga:dyonite_nugget\>, Dyonite Nugget
-* \<taiga:energy_pearl\>, Energy Pearl
-* \<taiga:eternite_block\>, Eternite Block
-* \<taiga:eternite_ingot\>, Eternite Ingot
-* \<taiga:eternite_nugget\>, Eternite Nugget
-* \<taiga:eternite_ore\>, Eternite Ore
-* \<taiga:fractoryte_block\>, Fractoryte Block
-* \<taiga:fractoryte_ingot\>, Fractoryte Ingot
-* \<taiga:fractoryte_nugget\>, Fractoryte Nugget
-* \<taiga:fuel_brick\>, Fuelbrick
-* \<taiga:glimmer_pearl\>, Glimmerpearl
-* \<taiga:glimmercoal\>, Glimmercoal
-* \<taiga:glimmerstone_dust\>, Glimmerstone Dust
-* \<taiga:ignitite_block\>, Ignitite Block
-* \<taiga:ignitite_ingot\>, Ignitite Ingot
-* \<taiga:ignitite_nugget\>, Ignitite Nugget
-* \<taiga:ignitite_ore\>, Ignitite Ore
+* \<taiga:eezo_block\>, tile.eezo_block.name
+* \<taiga:eezo_dust\>, item.eezo_dust.name
+* \<taiga:eezo_ingot\>, item.eezo_ingot.name
+* \<taiga:eezo_nugget\>, item.eezo_nugget.name
+* \<taiga:eezo_ore\>, tile.eezo_ore.name
+* \<taiga:fractum_block\>, tile.fractum_block.name
+* \<taiga:fractum_dust\>, item.fractum_dust.name
+* \<taiga:fractum_ingot\>, item.fractum_ingot.name
+* \<taiga:fractum_nugget\>, item.fractum_nugget.name
+* \<taiga:ignitz_block\>, tile.ignitz_block.name
+* \<taiga:ignitz_dust\>, item.ignitz_dust.name
+* \<taiga:ignitz_ingot\>, item.ignitz_ingot.name
+* \<taiga:ignitz_nugget\>, item.ignitz_nugget.name
 * \<taiga:imperomite_block\>, Imperomite Block
+* \<taiga:imperomite_dust\>, item.imperomite_dust.name
 * \<taiga:imperomite_ingot\>, Imperomite Ingot
 * \<taiga:imperomite_nugget\>, Imperomite Nugget
+* \<taiga:iox_block\>, tile.iox_block.name
+* \<taiga:iox_dust\>, item.iox_dust.name
+* \<taiga:iox_ingot\>, item.iox_ingot.name
+* \<taiga:iox_nugget\>, item.iox_nugget.name
 * \<taiga:karmesine_block\>, Karmesine Block
+* \<taiga:karmesine_dust\>, item.karmesine_dust.name
 * \<taiga:karmesine_ingot\>, Karmesine Ingot
 * \<taiga:karmesine_nugget\>, Karmesine Nugget
 * \<taiga:karmesine_ore\>, Karmesine Ore
-* \<taiga:lignite\>, Lignite
-* \<taiga:lignite_ore\>, Lignite Ore
-* \<taiga:luminar_dust\>, Luminar Dust
-* \<taiga:lumixyl_block\>, Lumixyl Block
-* \<taiga:lumixyl_ingot\>, Lumixyl Ingot
-* \<taiga:lumixyl_nugget\>, Lumixyl Nugget
+* \<taiga:lumix_block\>, tile.lumix_block.name
+* \<taiga:lumix_dust\>, item.lumix_dust.name
+* \<taiga:lumix_ingot\>, item.lumix_ingot.name
+* \<taiga:lumix_nugget\>, item.lumix_nugget.name
 * \<taiga:meteorite_block\>, Meteorite Block
+* \<taiga:meteorite_dust\>, item.meteorite_dust.name
 * \<taiga:meteorite_ingot\>, Meteorite Ingot
 * \<taiga:meteorite_nugget\>, Meteorite Nugget
-* \<taiga:meteorite_ore\>, Meteorite Ore
-* \<taiga:mindorite_block\>, Mindorite Block
-* \<taiga:mindorite_ingot\>, Mindorite Ingot
-* \<taiga:mindorite_nugget\>, Mindorite Nugget
-* \<taiga:mindorite_ore\>, Mindorite Ore
-* \<taiga:molten_adamantite\>, Adamantite
-* \<taiga:molten_aegisalt\>, Aegisalt
-* \<taiga:molten_anthracite_fluid\>, Anthracite Fluid
-* \<taiga:molten_arcanite\>, Arcanite
-* \<taiga:molten_astrium\>, Astrium
-* \<taiga:molten_bismuth\>, Bismuth
-* \<taiga:molten_bysmuid\>, Bysmuid
-* \<taiga:molten_cryptogen\>, Cryptogen
-* \<taiga:molten_dyonite\>, Dyonite
-* \<taiga:molten_energy_enderium\>, Energy Enderium
-* \<taiga:molten_eternite\>, Eternite
-* \<taiga:molten_fractoryte\>, Fractoryte
-* \<taiga:molten_glimmercoal_fluid\>, Glimmercoal Fluid
-* \<taiga:molten_glimming_enderium\>, Glimming Enderium
-* \<taiga:molten_ignitite\>, Ignitite
-* \<taiga:molten_imperomite\>, Imperomite
-* \<taiga:molten_karmesine\>, Karmesine
-* \<taiga:molten_lumixyl\>, Lumixyl
-* \<taiga:molten_meteorite\>, Meteorite
-* \<taiga:molten_mindorite\>, Mindorite
-* \<taiga:molten_mythril\>, Mythril
-* \<taiga:molten_nitro_fluid\>, Nitro Fluid
-* \<taiga:molten_nitronite\>, Nitronite
-* \<taiga:molten_noctunyx\>, Noctunyx
-* \<taiga:molten_nucleum\>, Nucleum
-* \<taiga:molten_palladium\>, Palladium
-* \<taiga:molten_prometheum\>, Prometheum
-* \<taiga:molten_proxideum\>, Proxideum
-* \<taiga:molten_radiant_enderium\>, Radiant Enderium
-* \<taiga:molten_rubium\>, Rubium
-* \<taiga:molten_seismodium\>, Seismodium
-* \<taiga:molten_solarium\>, Solarium
-* \<taiga:molten_spectrum_fluid\>, Spectrum Fluid
-* \<taiga:molten_terramite\>, Terramite
-* \<taiga:molten_tiberium\>, Tiberium
-* \<taiga:molten_titanite\>, Titanite
-* \<taiga:molten_ultranite\>, Ultranite
-* \<taiga:molten_vibranium\>, Vibranium
-* \<taiga:molten_violium\>, Violium
-* \<taiga:mythril_block\>, Mythril Block
-* \<taiga:mythril_ingot\>, Mythril Ingot
-* \<taiga:mythril_nugget\>, Mythril Nugget
-* \<taiga:mythril_ore\>, Mythril Ore
-* \<taiga:nitro_brick\>, Nitro Brick
-* \<taiga:nitronite_block\>, Nitronite Block
-* \<taiga:nitronite_ingot\>, Nitronite Ingot
-* \<taiga:nitronite_nugget\>, Nitronite Nugget
-* \<taiga:noctunyx_block\>, Noctunyx Block
-* \<taiga:noctunyx_ingot\>, Noctunyx Ingot
-* \<taiga:noctunyx_nugget\>, Noctunyx Nugget
+* \<taiga:meteoritecobble_block\>, tile.meteoritecobble_block.name
+* \<taiga:molten_abyssum_fluid\>, fluid.tconstruct.abyssum_fluid.name
+* \<taiga:molten_adamant_fluid\>, fluid.tconstruct.adamant_fluid.name
+* \<taiga:molten_astrium_fluid\>, fluid.tconstruct.astrium_fluid.name
+* \<taiga:molten_aurorium_fluid\>, fluid.tconstruct.aurorium_fluid.name
+* \<taiga:molten_basalt_fluid\>, fluid.tconstruct.basalt_fluid.name
+* \<taiga:molten_duranite_fluid\>, fluid.tconstruct.duranite_fluid.name
+* \<taiga:molten_dyonite_fluid\>, fluid.tconstruct.dyonite_fluid.name
+* \<taiga:molten_eezo_fluid\>, fluid.tconstruct.eezo_fluid.name
+* \<taiga:molten_fractum_fluid\>, fluid.tconstruct.fractum_fluid.name
+* \<taiga:molten_ignitz_fluid\>, fluid.tconstruct.ignitz_fluid.name
+* \<taiga:molten_imperomite_fluid\>, fluid.tconstruct.imperomite_fluid.name
+* \<taiga:molten_iox_fluid\>, fluid.tconstruct.iox_fluid.name
+* \<taiga:molten_karmesine_fluid\>, fluid.tconstruct.karmesine_fluid.name
+* \<taiga:molten_lumix_fluid\>, fluid.tconstruct.lumix_fluid.name
+* \<taiga:molten_meteorite_fluid\>, fluid.tconstruct.meteorite_fluid.name
+* \<taiga:molten_nihilite_fluid\>, fluid.tconstruct.nihilite_fluid.name
+* \<taiga:molten_niob_fluid\>, fluid.tconstruct.niob_fluid.name
+* \<taiga:molten_nucleum_fluid\>, fluid.tconstruct.nucleum_fluid.name
+* \<taiga:molten_obsidiorite_fluid\>, fluid.tconstruct.obsidiorite_fluid.name
+* \<taiga:molten_osram_fluid\>, fluid.tconstruct.osram_fluid.name
+* \<taiga:molten_palladium_fluid\>, fluid.tconstruct.palladium_fluid.name
+* \<taiga:molten_prometheum_fluid\>, fluid.tconstruct.prometheum_fluid.name
+* \<taiga:molten_proxii_fluid\>, fluid.tconstruct.proxii_fluid.name
+* \<taiga:molten_seismum_fluid\>, fluid.tconstruct.seismum_fluid.name
+* \<taiga:molten_solarium_fluid\>, fluid.tconstruct.solarium_fluid.name
+* \<taiga:molten_tiberium_fluid\>, fluid.tconstruct.tiberium_fluid.name
+* \<taiga:molten_triberium_fluid\>, fluid.tconstruct.triberium_fluid.name
+* \<taiga:molten_tritonite_fluid\>, fluid.tconstruct.tritonite_fluid.name
+* \<taiga:molten_uru_fluid\>, fluid.tconstruct.uru_fluid.name
+* \<taiga:molten_valyrium_fluid\>, fluid.tconstruct.valyrium_fluid.name
+* \<taiga:molten_vibranium_fluid\>, fluid.tconstruct.vibranium_fluid.name
+* \<taiga:molten_violium_fluid\>, fluid.tconstruct.violium_fluid.name
+* \<taiga:molten_yrdeen_fluid\>, fluid.tconstruct.yrdeen_fluid.name
+* \<taiga:nihilite_block\>, tile.nihilite_block.name
+* \<taiga:nihilite_dust\>, item.nihilite_dust.name
+* \<taiga:nihilite_ingot\>, item.nihilite_ingot.name
+* \<taiga:nihilite_nugget\>, item.nihilite_nugget.name
+* \<taiga:niob_block\>, tile.niob_block.name
+* \<taiga:niob_dust\>, item.niob_dust.name
+* \<taiga:niob_ingot\>, item.niob_ingot.name
+* \<taiga:niob_nugget\>, item.niob_nugget.name
 * \<taiga:nucleum_block\>, Nucleum Block
+* \<taiga:nucleum_dust\>, item.nucleum_dust.name
 * \<taiga:nucleum_ingot\>, Nucleum Ingot
 * \<taiga:nucleum_nugget\>, Nucleum Nugget
+* \<taiga:obsidiorite_block\>, tile.obsidiorite_block.name
+* \<taiga:obsidiorite_dust\>, item.obsidiorite_dust.name
+* \<taiga:obsidiorite_ingot\>, item.obsidiorite_ingot.name
+* \<taiga:obsidiorite_nugget\>, item.obsidiorite_nugget.name
+* \<taiga:obsidioritecobble_block\>, tile.obsidioritecobble_block.name
+* \<taiga:osram_block\>, tile.osram_block.name
+* \<taiga:osram_dust\>, item.osram_dust.name
+* \<taiga:osram_ingot\>, item.osram_ingot.name
+* \<taiga:osram_nugget\>, item.osram_nugget.name
+* \<taiga:osram_ore\>, tile.osram_ore.name
 * \<taiga:palladium_block\>, Palladium Block
+* \<taiga:palladium_dust\>, item.palladium_dust.name
 * \<taiga:palladium_ingot\>, Palladium Ingot
 * \<taiga:palladium_nugget\>, Palladium Nugget
 * \<taiga:palladium_ore\>, Palladium Ore
 * \<taiga:prometheum_block\>, Prometheum Block
+* \<taiga:prometheum_dust\>, item.prometheum_dust.name
 * \<taiga:prometheum_ingot\>, Prometheum Ingot
 * \<taiga:prometheum_nugget\>, Prometheum Nugget
 * \<taiga:prometheum_ore\>, Prometheum Ore
-* \<taiga:proxideum_block\>, Proxideum Block
-* \<taiga:proxideum_ingot\>, Proxideum Ingot
-* \<taiga:proxideum_nugget\>, Proxideum Nugget
-* \<taiga:radiant_pearl\>, Radiant Pearl
-* \<taiga:rotten_ground\>, Rotten Ground
-* \<taiga:rubium_block\>, Rubium Block
-* \<taiga:rubium_ingot\>, Rubium Ingot
-* \<taiga:rubium_nugget\>, Rubium Nugget
-* \<taiga:rubium_ore\>, Rubium Ore
-* \<taiga:seismodium_block\>, Seismodium Block
-* \<taiga:seismodium_ingot\>, Seismodium Ingot
-* \<taiga:seismodium_nugget\>, Seismodium Nugget
-* \<taiga:slaggold_ingot\>, Slaggold Ingot
-* \<taiga:slaggold_ore\>, Slaggold Ore
-* \<taiga:slagiron_ingot\>, Slagiron Ingot
-* \<taiga:slagiron_ore\>, Slagiron Ore
+* \<taiga:proxii_block\>, tile.proxii_block.name
+* \<taiga:proxii_dust\>, item.proxii_dust.name
+* \<taiga:proxii_ingot\>, item.proxii_ingot.name
+* \<taiga:proxii_nugget\>, item.proxii_nugget.name
+* \<taiga:seismum_block\>, tile.seismum_block.name
+* \<taiga:seismum_dust\>, item.seismum_dust.name
+* \<taiga:seismum_ingot\>, item.seismum_ingot.name
+* \<taiga:seismum_nugget\>, item.seismum_nugget.name
 * \<taiga:solarium_block\>, Solarium Block
+* \<taiga:solarium_dust\>, item.solarium_dust.name
 * \<taiga:solarium_ingot\>, Solarium Ingot
 * \<taiga:solarium_nugget\>, Solarium Nugget
-* \<taiga:spectrum_dust\>, Spectrum Dust
-* \<taiga:terramite_block\>, Terramite Block
-* \<taiga:terramite_ingot\>, Terramite Ingot
-* \<taiga:terramite_nugget\>, Terramite Nugget
 * \<taiga:tiberium_block\>, Tiberium Block
+* \<taiga:tiberium_dust\>, item.tiberium_dust.name
 * \<taiga:tiberium_ingot\>, Tiberium Ingot
 * \<taiga:tiberium_nugget\>, Tiberium Nugget
 * \<taiga:tiberium_ore\>, Tiberium Ore
-* \<taiga:tiberium_shard_instable\>, Unstable Tiberium Shard
-* \<taiga:titanite_block\>, Titanite Block
-* \<taiga:titanite_ingot\>, Titanite Ingot
-* \<taiga:titanite_nugget\>, Titanite Nugget
-* \<taiga:titanite_ore\>, Titanite Ore
-* \<taiga:ultranite_block\>, Ultranite Block
-* \<taiga:ultranite_ingot\>, Ultranite Ingot
-* \<taiga:ultranite_nugget\>, Ultranite Nugget
+* \<taiga:triberium_block\>, tile.triberium_block.name
+* \<taiga:triberium_dust\>, item.triberium_dust.name
+* \<taiga:triberium_ingot\>, item.triberium_ingot.name
+* \<taiga:triberium_nugget\>, item.triberium_nugget.name
+* \<taiga:tritonite_block\>, tile.tritonite_block.name
+* \<taiga:tritonite_dust\>, item.tritonite_dust.name
+* \<taiga:tritonite_ingot\>, item.tritonite_ingot.name
+* \<taiga:tritonite_nugget\>, item.tritonite_nugget.name
+* \<taiga:uru_block\>, tile.uru_block.name
+* \<taiga:uru_dust\>, item.uru_dust.name
+* \<taiga:uru_ingot\>, item.uru_ingot.name
+* \<taiga:uru_nugget\>, item.uru_nugget.name
+* \<taiga:uru_ore\>, tile.uru_ore.name
+* \<taiga:valyrium_block\>, tile.valyrium_block.name
+* \<taiga:valyrium_dust\>, item.valyrium_dust.name
+* \<taiga:valyrium_ingot\>, item.valyrium_ingot.name
+* \<taiga:valyrium_nugget\>, item.valyrium_nugget.name
+* \<taiga:valyrium_ore\>, tile.valyrium_ore.name
 * \<taiga:vibranium_block\>, Vibranium Block
+* \<taiga:vibranium_dust\>, item.vibranium_dust.name
 * \<taiga:vibranium_ingot\>, Vibranium Ingot
 * \<taiga:vibranium_nugget\>, Vibranium Nugget
 * \<taiga:vibranium_ore\>, Vibranium Ore
 * \<taiga:violium_block\>, Violium Block
+* \<taiga:violium_dust\>, item.violium_dust.name
 * \<taiga:violium_ingot\>, Violium Ingot
 * \<taiga:violium_nugget\>, Violium Nugget
-* \<taiga:violium_ore\>, Violium Ore
+* \<taiga:yrdeen_block\>, tile.yrdeen_block.name
+* \<taiga:yrdeen_dust\>, item.yrdeen_dust.name
+* \<taiga:yrdeen_ingot\>, item.yrdeen_ingot.name
+* \<taiga:yrdeen_nugget\>, item.yrdeen_nugget.name
+* \<tconstruct:arrow\>, Arrow
 * \<tconstruct:arrow_head\>, Arrow Head
 * \<tconstruct:arrow_shaft\>, Arrow Shaft
 * \<tconstruct:axe_head\>, Axe Head
 * \<tconstruct:battlesign\>, Battlesign
 * \<tconstruct:binding\>, Binding
-* \<tconstruct:blood\>, Blood
+* \<tconstruct:blood\>, Blood.name
 * \<tconstruct:blueslime\>, Liquid Blue Slime
+* \<tconstruct:bolt\>, Bolt
+* \<tconstruct:bolt_core\>, Bolt Core
 * \<tconstruct:book\>, Materials and You
 * \<tconstruct:bow_limb\>, Bowlimb
 * \<tconstruct:bow_string\>, Bowstring
@@ -6165,6 +6843,7 @@ _acid\>, Hydrofluoric Acid
 * \<tconstruct:clear_stained_glass\>, Clear White Stained Glass
 * \<tconstruct:cleaver\>, Cleaver
 * \<tconstruct:cross_guard\>, Cross Guard
+* \<tconstruct:crossbow\>, Crossbow
 * \<tconstruct:deco_ground\>, Mud Bricks
 * \<tconstruct:deco_ground_slab\>, Mud Bricks Slab
 * \<tconstruct:dried_brick_stairs\>, Dried Bricks Stairs
@@ -6190,12 +6869,13 @@ _acid\>, Hydrofluoric Acid
 * \<tconstruct:large_plate\>, Large Plate
 * \<tconstruct:large_sword_blade\>, Large Sword Blade
 * \<tconstruct:lavawood_stairs\>, Lavawood Stairs
+* \<tconstruct:longbow\>, Longbow
 * \<tconstruct:longsword\>, Longsword
 * \<tconstruct:lumberaxe\>, Lumberaxe
 * \<tconstruct:materials\>, Seared Brick
 * \<tconstruct:mattock\>, Mattock
 * \<tconstruct:metal\>, Block of Cobalt
-* \<tconstruct:milk\>, Milk
+* \<tconstruct:milk\>, Milk.name
 * \<tconstruct:molten_alubrass\>, Molten Aluminum Brass
 * \<tconstruct:molten_aluminum\>, Molten Aluminum
 * \<tconstruct:molten_ardite\>, Molten Ardite
@@ -6207,7 +6887,7 @@ _acid\>, Hydrofluoric Acid
 * \<tconstruct:molten_dirt\>, Liquid Dirt
 * \<tconstruct:molten_electrum\>, Molten Electrum
 * \<tconstruct:molten_emerald\>, Molten Emerald
-* \<tconstruct:molten_glass\>, Molten Glass
+* \<tconstruct:molten_glass\>, Liquid Glass.name
 * \<tconstruct:molten_gold\>, Molten Gold
 * \<tconstruct:molten_iron\>, Molten Iron
 * \<tconstruct:molten_knightslime\>, Molten Knightslime
@@ -6256,6 +6936,7 @@ _acid\>, Hydrofluoric Acid
 * \<tconstruct:seared_tank\>, Seared Tank
 * \<tconstruct:shard\>, Shard
 * \<tconstruct:sharpening_kit\>, Sharpening Kit
+* \<tconstruct:shortbow\>, Shortbow
 * \<tconstruct:shovel\>, Shovel
 * \<tconstruct:shovel_head\>, Shovel Head
 * \<tconstruct:shuriken\>, Shuriken
@@ -6301,8 +6982,17 @@ _acid\>, Hydrofluoric Acid
 * \<theoneprobe:probe\>, The One Probe
 * \<theoneprobe:probe_goggles\>, The One Probe (Bauble)
 * \<theoneprobe:probenote\>, The One Probe Read Me
-* \<tinkersdefense:heatershield\>, item.heatershield.name
-* \<tinkersdefense:roundshield\>, Shield
+* \<tinkersdefense:aeonsteelingot\>, item.aeonsteelingot.name
+* \<tinkersdefense:dogbeariumingot\>, item.dogbeariumingot.name
+* \<tinkersdefense:gingerbread\>, item.gingerbread.name
+* \<tinkersdefense:greenmintIngot\>, item.greenmintIngot.name
+* \<tinkersdefense:greenmintcane\>, item.greenmintcane.name
+* \<tinkersdefense:gumdrop\>, item.gumdrop.black.name
+* \<tinkersdefense:heatershield\>, Heater Shield
+* \<tinkersdefense:queensgoldingot\>, item.queensgoldingot.name
+* \<tinkersdefense:redmintIngot\>, item.redmintIngot.name
+* \<tinkersdefense:redmintcane\>, item.redmintcane.name
+* \<tinkersdefense:roundshield\>, Buckler
 * \<tombstone:achievement_001\>, item.achievement_001.name
 * \<tombstone:achievement_002\>, item.achievement_002.name
 * \<tombstone:achievement_003\>, item.achievement_003.name
@@ -6426,6 +7116,7 @@ _acid\>, Hydrofluoric Acid
 * \<vc:module_fuel_infinite\>, Infinite Fuel Module
 * \<vc:module_inventory_large\>, Large Inventory Module
 * \<vc:module_inventory_small\>, Small Inventory Module
+* \<vc:module_speed_increase_major\>, Major Speed Boost Module
 * \<vc:module_speed_increase_minor\>, Minor Speed Boost Module
 * \<waystones:warpScroll\>, Return Scroll
 * \<waystones:warpStone\>, Warp Stone
@@ -6525,3 +7216,4 @@ _acid\>, Hydrofluoric Acid
 * \<yurtmod:yurt_wall_inner\>, Yurt Inner Wall
 * \<yurtmod:yurt_wall_outer\>, Yurt Outer Wall
 * \<yurtmod:yurt_wall_piece\>, Yurt Wall Section
+
