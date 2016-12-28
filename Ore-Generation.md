@@ -140,97 +140,79 @@ Note that iron ore does not spawn normally.
 
 ## Futurepack
 * Tin (vein)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 0.0354
+ * Motherlode Diameter: 5.3
+ * height: 36 to 60
+ * Distribution: Normal
+ * Number of Branches: 2 to 4
+ * Branch length: 71 to 214
+ * Branch diameter: 1.091
+ * Sparsity: 100%
+ * Average ores per vein: 22 (in motherlode)
 * Tin (cloud)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * Frequency: 0.0014
+ * Cloud Diameter: 50 to 120
+ * Cloud Thickness: 13.6 to 34.1
+ * height: 10 to 108
+ * Distribution: Uniform
+ * Sparsity: 10%
+ * Average ores per vein: ?
 * Zinc (vein)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * Same properties as Tin.
 * Zinc (cloud)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * Same properties as Tin.
 
 ## Immersive Engineering
 * Aluminum
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 0.025
+ * Motherlode Diameter: 5
+ * height: 40 to 85
+ * Distribution: Normal
+ * Number of Branches: 2 to 4
+ * Branch length: 60 to 180
+ * Branch diameter: 1.0
+ * Sparsity: 100%
+ * Average ores per vein: ?
 * Copper (cloud)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 0.035
+ * Motherlode Diameter: 5.3
+ * height: 36 to 68
+ * Distribution: Normal
+ * Number of Branches: 2 to 4
+ * Branch length: 45 to 135
+ * Branch diameter: 1.991
+ * Sparsity: 100%
+ * Average ores per vein: ?
 * Copper (cluster)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 1.252
+ * Motherlode Diameter: 2.966
+ * height: 42 to 62
+ * Distribution: Uniform
+ * Number of Branches: 0
+ * Branch length: 0
+ * Branch diameter: 0
+ * Sparsity: 100%
+ * Average ores per vein: 10
 * Copper (vein)
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 0.035
+ * Motherlode Diameter: 5.3
+ * height: 36 to 68
+ * Distribution: Normal
+ * Number of Branches: 2 to 4
+ * Branch length: 45 to 135
+ * Branch diameter: 1.991
+ * Sparsity: 100%
+ * Average ores per vein: ?
 * Lead/Silver - mixed vein: 70% lead and 30% silver.
- * frequency: 
- * Motherlode Diameter: 
- * height: 
- * Distribution: 
- * Number of Branches: 
- * Branch length: 
- * Branch diameter: 
- * Sparsity: 
- * Average ores per vein: 
+ * frequency: 0.022 (0.0625 in mountains)
+ * Motherlode Diameter: 4.88
+ * height: 8 to 36 (88 to 184 in mountains)
+ * Distribution: Normal (Uniform in mountains)
+ * Number of Branches: 2 to 4
+ * Branch length: 55 to 168
+ * Branch diameter: 0.965
+ * Sparsity: 100%
+ * Average ores per vein: ?
 * Nickel
  * frequency: 
  * Motherlode Diameter: 
@@ -242,7 +224,7 @@ Note that iron ore does not spawn normally.
  * Sparsity: 
  * Average ores per vein: 
 * Uranium - incredibly rare in the overworld, but more common in wasteland biomes
- * frequency: 0.000845 (1 in 1,183 chunks)
+ * frequency: 0.000845 (0.015 in WASTELAND biomes)
  * Motherlode Diameter: 
  * height: 
  * Distribution: 
