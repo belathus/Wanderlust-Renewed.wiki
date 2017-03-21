@@ -1,7 +1,7 @@
 ### Cyber Zombie
 These enhanced zombies have a 30% chance to drop cyberware components when killed. They have a 2.5% chance to drop EnderIO basic capacitors as well.
 
-### Dryads
+### Dryad
 These passive mobs have a 2.5% chance to drop a rare sapling when killed. Be careful not to summon the nature guardian.
 
 ### Fallen Knight
