@@ -1,0 +1,17 @@
+### Cyber Zombie
+These enhanced zombies have a 30% chance to drop cyberware components when killed. They have a 2.5% chance to drop EnderIO basic capacitors as well.
+
+### Dryads
+These passive mobs have a 2.5% chance to drop a rare sapling when killed. Be careful not to summon the nature guardian.
+
+### Fallen Knight
+They have an 8.5% chance to drop one of the following: skeleton rib, withered rib, and zombie heart. Each level of looting adds a 1% chance for a second/third/fourth drop.
+
+### Hell Cow
+These guys now rarely spawn in the nether. In addition to dropping diamonds and emeralds, they also drop steak 100% of the time, though the type of steak is weighted in favor of the lowest value.
+
+### Zombie
+Zombies no longer drop iron ingots. Instead, they have an 8.5% chance to drop either a copper, tin, or zinc ingot. In addition, zombies can be equipped with extra weapons and armor, such as a flint workblade, sharpened bone, and so on. As of this writing, their drops are not affected by looting.
+
+### Zombie Pigmen
+In addition to dropping gold ingots and gold nuggets, zombie pigmen will drop brass, bronze, and aluminum brass ingots and nuggets. Their drops are affected by looting. Each level of looting adds a 50% chance to get another nugget, but looting does not affect the ingot drops, which is fixed at 8.5%.
