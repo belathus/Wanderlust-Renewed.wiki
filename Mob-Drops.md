@@ -1,3 +1,5 @@
+Wanderlust Renewed adds drops to mobs via Mob Properties. The scripts for their drops are written, in general, to only account for up to Looting 3; anything higher is discarded.
+
 ### Cyber Zombie
 These enhanced zombies have a 30% chance to drop cyberware components when killed. They have a 2.5% chance to drop EnderIO basic capacitors as well.
 
@@ -14,7 +16,7 @@ These mobs will drop various stone and gem items. They'll drop higher value item
 They have an 8.5% chance to drop one of the following: skeleton rib, withered rib, and zombie heart. Each level of looting adds a 1% chance for a second/third/fourth drop.
 
 ### Hell Cow
-These guys now rarely spawn in the nether. In addition to dropping diamonds and emeralds, they also drop steak 100% of the time, though the type of steak is weighted in favor of the lowest value.
+These guys now rarely spawn in the nether. In addition to dropping diamonds and emeralds, they also drop steak 100% of the time, though the type of steak is weighted in favor of the lowest value. They also have a high chance to drop leather. Their drops are affected by looting.
 
 ### Zombie
 Zombies no longer drop iron ingots. Instead, they have an 8.5% chance to drop either a copper, tin, or zinc ingot. In addition, zombies can be equipped with extra weapons and armor, such as a flint workblade, sharpened bone, and so on. The looting enchantment adds a 1% chance per level to drop an extra ingot.
