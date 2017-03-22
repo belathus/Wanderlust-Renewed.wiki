@@ -7,6 +7,9 @@ These tiny nether monsters have a 50% chance to drop a shadow shard and an 2.5% 
 ### Dryad
 These passive mobs have a 2.5% chance to drop a rare sapling when killed. Be careful not to summon the nature guardian.
 
+### Earth Elemental
+These mobs will drop various stone and gem items. They'll drop higher value items if they have the weakness potion effect applied to them at the time of death. They have a 100% chance to drop something, though their drops heavily favor things like cobblestone. Their drops are affected by looting.
+
 ### Fallen Knight
 They have an 8.5% chance to drop one of the following: skeleton rib, withered rib, and zombie heart. Each level of looting adds a 1% chance for a second/third/fourth drop.
 
