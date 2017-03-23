@@ -1,7 +1,10 @@
 Wanderlust Renewed adds drops to mobs via Mob Properties. The scripts for their drops are written, in general, to only account for up to Looting 3; anything higher is discarded.
 
+### Cyber Skeleton
+These beefy skeletons have a 40% chance to drop cyberware components when killed and a 2.5% chance to drop EnderIO basic capacitors. These drops are not currently affected by looting. Cyber Skeletons are always equipped with an enchanted weapon, which will mostly be a bow, but on occasion they'll have a katana or a baton.
+
 ### Cyber Zombie
-These enhanced zombies have a 30% chance to drop cyberware components when killed. They have a 2.5% chance to drop EnderIO basic capacitors as well.
+These enhanced zombies have a 30% chance to drop cyberware components when killed. They have a 2.5% chance to drop EnderIO basic capacitors as well. These drops are not currently affected by looting.
 
 ### Darkling
 These tiny nether monsters have a 50% chance to drop a shadow shard and an 2.5% chance to drop a full shadow gem. These drop rates are affected by the Looting enchantment.
