@@ -96,7 +96,7 @@
 * Glacier: 94
 * Oasis: 95
 * Coral Reef: 96
-* Kelp Forest": 97
+* Kelp Forest: 97
 * Mangrove: 98
 * Origin Island: 99
 * Tropical Island: 100
