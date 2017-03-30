@@ -1,14 +1,22 @@
 ### Biome IDs
 * **AbyssalCraft**
-  * Darklands: ?
-  * Darklands Forest: ?
-  * Darklands Plains: ?
-  * Darklands Hills: ?
-  * Darklands Mountains: ?
+  * Abyssal Wastelands: `abyssal_wastelands`
+  * Coralium Infested Swamp: `coralium_infested_swamp`
+  * Darklands: `darklands`
+  * Darklands Forest: `darklands_forest`
+  * Darklands Plains: `darklands_plains`
+  * Darklands Hills: `darklands_hills`
+  * Darklands Mountains: `darklands_mountains`
+  * Dark Realm: `dark_realm`
+  * Dreadlands: `dreadlands`
+  * Dreadlands Mountains: `dreadlands_mountains`
+  * Dreadlands Forest: `dreadlands_forest`
+  * Purified Dreadlands: `purified_dreadlands`
+  * Omothol: `omothol`
 * **Integrated Dynamics**
-  * Meneglin: ?
+  * Meneglin: `biomeMeneglin`
 * **EvilCraft**
-  * Degraded: ?
+  * Degraded: `biomeDegraded`
 * **Vanilla**
   * Ocean: 0
   * Plains: 1
