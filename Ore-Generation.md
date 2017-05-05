@@ -1,3 +1,6 @@
+Also see here: https://github.com/belathus/Wanderlust-Renewed/issues/147
+
+
 Notes about the terms used here: 
 * **Frequency** is the number of times a distribution of ore spawns per chunk; a chunk being a 16x16x256 area in the Minecraft world. If this number is less than one, it represents a chance that a distribution (a "vein," if you will) will spawn. For example, a 0.10 frequency has a 10% chance to generate in a chunk, or a 1 in 10 chance. A frequency of 20 will have 20 distributions per chunk.
 * A **Motherlode** is a roughly spherical distribution of ore. Usually when a distribution contains a motherlode, you'll find a cluster of that ore at the center of the distribution with a specific diameter. Often, ores will branch from this motherlode, which will allow you to find the motherlode if you follow a distribution's branch.
