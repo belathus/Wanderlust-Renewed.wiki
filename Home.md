@@ -31,5 +31,5 @@ Welcome to the Wanderlust-Renewed wiki!
 * You can get plant fiber from breaking grass, but once you get a work blade, you can more easily get plant fiber from saplings; saplings can also be turned into sticks using an axe or hatchet
 * Another great source of plant fiber is the Nether
 * While the crafting cost of many things has been increased, the volume of materials needed for many other things has been reduced
-  * For example, it takes 20 resonating ore to make a resonating crystal instead of 30 for Deep Resonance
+  * For example, it takes 10 resonating ore to make a resonating crystal instead of 30 for Deep Resonance; in addition, the crystal produced will generally last 10 times longer
   * Other things have been buffed as well: lunch boxes from Spice of Life can hold full stacks of food instead of just 2 of each food item
