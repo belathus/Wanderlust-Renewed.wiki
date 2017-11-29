@@ -163,6 +163,28 @@ Tropical island,
 Tropical rainforest,
 
 ## LUSH
+Cherry Blossom Grove,
+Eucalyptus Forest,
+Flower Field,
+Grove,
+Lavender Fields,
+Lush Desert,
+Lush Swamp,
+Mangrove,
+Marsh,
+Meadow,
+Mystic Grove,
+Orchard,
+Overgrown Cliffs,
+Rainforest,
+Sacred Springs,
+Temperate Rainforest,
+Tropical Rainforest,
+Swamp,
+Xeric Shrubland,
+Tropical Island,
+Flower Island,
+Undergarden (nether biome)
 
 ## MAGICAL
 Cherry blossom grove,
