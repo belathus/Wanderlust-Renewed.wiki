@@ -1,5 +1,5 @@
 ### Biome Tags
-This list includes Biomes O' Plenty and AbyssalCraft biomes, and is not yet complete. This information taken from [here](https://github.com/Glitchfiend/BiomesOPlenty/blob/2ae4127f3c33166ddeff8fa4d3c9d932903b03e2/src/main/java/biomesoplenty/common/init/ModBiomes.java).
+This list includes Biomes O' Plenty and AbyssalCraft biomes, and is not yet complete. This information taken from [here](https://github.com/Glitchfiend/BiomesOPlenty/blob/2ae4127f3c33166ddeff8fa4d3c9d932903b03e2/src/main/java/biomesoplenty/common/init/ModBiomes.java) and [Minecraft Forge](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java).
 
 ## BEACH
 Gravel beach
