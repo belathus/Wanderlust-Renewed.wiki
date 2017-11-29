@@ -2,6 +2,9 @@
 This list includes Biomes O' Plenty and AbyssalCraft biomes, and is not yet complete. This information taken from [here](https://github.com/Glitchfiend/BiomesOPlenty/blob/2ae4127f3c33166ddeff8fa4d3c9d932903b03e2/src/main/java/biomesoplenty/common/init/ModBiomes.java) and [Minecraft Forge](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java).
 
 ## BEACH
+* Clay deposits are more common here.
+* Magnetite ore spawns high (average = 56 ± 16) in BEACH biomes.
+
 Beach,
 Cold Beach,
 Gravel beach,
@@ -9,6 +12,8 @@ Mushroom Island Shore,
 Stone Beach
 
 ## COLD
+* Hematite veins spawn high (average = 56 ± 16) in COLD biomes.
+
 Alps,
 Bog,
 Boreal forest,
@@ -143,7 +148,8 @@ Woodland,
 Xeric shrubland
 
 ## FOREST
-* Note: the small Astral Sorcery shrines spawn in these biomes.
+* The small Astral Sorcery shrines spawn in these biomes.
+* Apatite ore is three times more common here.
 
 Bamboo forest,
 Birch Forest,
@@ -189,6 +195,8 @@ Woodland
 
 
 ## HILLS
+* Banded iron can only be found here and in MOUNTAIN biomes.
+* Siderite ore can be found only in HILLS biomes (average = 47.5 ± 7.5).
 * Some things I find interesting here: Extreme Hills are on this list, but Extreme Hills Edge, Extreme Hills With Trees, and Mutated Extreme Hills, and Mutated Extreme Hills With Trees are not. Mutated Birch Forest is, but Mutated Birch Forest Hills is not a hill, and is instead marked as a mountain.
 
 Birch Forest Hills,
@@ -218,6 +226,8 @@ Redwood Taiga Hills,
 Taiga Hills
 
 ## HOT
+* Magnetite ore does NOT spawn low (average = 31 ± 11) in hot biomes (it will still spawn high if the biome is either a BEACH or SANDY biome).
+
 Bayou,
 Brushland,
 Desert,
@@ -292,7 +302,10 @@ Ominous woods,
 Sacred springs
 
 ## MOUNTAIN
-* Note: the large Astral Sorcery shrines spawn in these biomes.
+* The large Astral Sorcery shrines spawn here.
+* Emerald veins are more than four times more common here.
+* Aluminum, copper, gold, lead, nickel, and taconite veins spawn twice in these biomes: once low, and once high.
+* Banded iron can only be found here and in HILLS biomes.
 
 Alps,
 Crag,
@@ -318,6 +331,8 @@ Overgrown cliffs,
 Volcanic island
 
 ## OCEAN
+* Rutile and menril geodes are two to three times more common in oceans.
+
 Deep Ocean,
 Frozen Ocean,
 Ocean
@@ -341,8 +356,12 @@ Savanna Plateau,
 Shrubland,
 Steppe
 
+## RIVER
+* Clay deposits are more common here.
+
 ## SANDY
-* Note: There is a desert themed Astral Sorcery shrine that spawns in these biomes.
+* There is a desert themed Astral Sorcery shrine that spawns in these biomes.
+* Magnetite ore spawns high (average = 56 ± 16) in SANDY biomes.
 
 Desert,
 Desert Hills,
@@ -417,6 +436,8 @@ Wasteland,
 Xeric Shrubland
 
 ## SPOOKY
+* Dark ore (Evilcraft) spawns three times more frequently in these biomes.
+
 Darklands,
 Darklands Forest,
 Darklands Plains,
@@ -428,6 +449,9 @@ Mutated Roofed Forest,
 Roofed Forest
 
 ## SWAMP
+* Bog iron only spawns here (average = 62 ± 10)
+* Clay deposits are more common here.
+
 Bayou,
 Bog,
 Coralium infested swamp,
@@ -451,6 +475,8 @@ Darklands plains,
 Darklands mountains
 
 ## WASTELAND
+* Uranium ore is TEN times more common in these biomes.
+
 Crag,
 Darklands,
 Glacier,
