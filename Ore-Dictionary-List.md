@@ -1,1 +1,1 @@
-See this file: https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/oredict.txt
+See this file: https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/oredict
