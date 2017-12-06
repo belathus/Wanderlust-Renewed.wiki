@@ -1,2 +1,0 @@
-Heads up, this list is HUGE and is formatted for CraftTweaker. If you can read CraftTweaker scripts, you won't have a problem reading this file; though, finding what you're looking for is another matter.
-https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/recipes
