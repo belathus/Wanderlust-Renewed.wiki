@@ -1,1 +1,0 @@
-See: [Item List](https://github.com/belathus/Wanderlust-Renewed/blob/master/itemlist)
