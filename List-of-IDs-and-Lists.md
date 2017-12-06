@@ -1,4 +1,5 @@
 * [Biome IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Biome-IDs)
+* [Chisel Groups](https://github.com/belathus/Wanderlust-Renewed/wiki/Chisel-Groups)
 * [Dimension IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Dimension-IDs)
 * [Enchantment IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Enchantment-IDs)
 * [Fluid IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Liquid-List)
