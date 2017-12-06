@@ -1,1 +1,0 @@
-See this file: https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/oredict
