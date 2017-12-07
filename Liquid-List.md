@@ -1,170 +1,185 @@
-* \<liquid:abyssum_fluid\>, Abyssum Fluid
-* \<liquid:acidic_water\>, Acidic Water
-* \<liquid:acrylic_acid\>, Polyacrylic Acid
-* \<liquid:adamant_fluid\>, Adamant Fluid
+* \<liquid:abyssalium\>, fluid.abyssalium.name
+* \<liquid:aeonsteel\>, fluid.aeonsteel.name
 * \<liquid:aerotheum\>, Zephyrean Aerotheum
-* \<liquid:aging_bath\>, Aging Bath
 * \<liquid:alubrass\>, Molten Aluminum Brass
 * \<liquid:aluminum\>, Molten Aluminum
 * \<liquid:alumite\>, Molten Alumite
 * \<liquid:ardite\>, Molten Ardite
 * \<liquid:astralsorcery.liquidstarlight\>, Liquid Starlight
-* \<liquid:astrium_fluid\>, Astrium Fluid
-* \<liquid:aurorium_fluid\>, Aurorium Fluid
-* \<liquid:basalt_fluid\>, Basalt Fluid
 * \<liquid:bio.ethanol\>, Ethanol
 * \<liquid:biodiesel\>, Biodiesel
+* \<liquid:biofuel\>, Biofuel
 * \<liquid:biomass\>, Biomass
+* \<liquid:blacksteel\>, fluid.blacksteel.name
 * \<liquid:blood\>, Blood
 * \<liquid:bloom\>, Molten Bloom
 * \<liquid:blueslime\>, Liquid Blue Slime
-* \<liquid:botanicaladdons_elementium\>, Molten Elementium
-* \<liquid:botanicaladdons_manasteel\>, Molten Manasteel
-* \<liquid:botanicaladdons_terrasteel\>, Molten Terrasteel
-* \<liquid:botanicaladdons_thundersteel\>, Molten Thundersteel
 * \<liquid:brass\>, Molten Brass
+* \<liquid:brine\>, Brine
 * \<liquid:bronze\>, Molten Bronze
-* \<liquid:canolaoil\>, Canola Oil
-* \<liquid:casting_bath\>, Casting Bath
-* \<liquid:chloromethane\>, Chloromethane
+* \<liquid:cheese\>, fluid.cheese.name
+* \<liquid:chorusjuice\>, fluid.chorusjuice.name
 * \<liquid:clay\>, Molten Clay
-* \<liquid:cloud_seed\>, Cloud Seed
-* \<liquid:cloud_seed_concentrated\>, Concentrated Cloud Seed
-* \<liquid:coal\>, Molten Coal
+* \<liquid:coal\>, Liquifacted Coal
 * \<liquid:cobalt\>, Molten Cobalt
-* \<liquid:concrete\>, Wet Concrete
-* \<liquid:conductiveiron\>, Molten Conductive Iron
+* \<liquid:concrete\>, Liquid Concrete
+* \<liquid:concrete_black\>, Vault Concrete (black)
+* \<liquid:concrete_blue\>, Vault Concrete (blue)
+* \<liquid:concrete_brown\>, Vault Concrete (brown)
+* \<liquid:concrete_cyan\>, Vault Concrete (cyan)
+* \<liquid:concrete_gray\>, Vault Concrete (gray)
+* \<liquid:concrete_green\>, Vault Concrete (green)
+* \<liquid:concrete_light_blue\>, Vault Concrete (light_blue)
+* \<liquid:concrete_lime\>, Vault Concrete (lime)
+* \<liquid:concrete_magenta\>, Vault Concrete (magenta)
+* \<liquid:concrete_orange\>, Vault Concrete (orange)
+* \<liquid:concrete_pink\>, Vault Concrete (pink)
+* \<liquid:concrete_purple\>, Vault Concrete (purple)
+* \<liquid:concrete_red\>, Vault Concrete (red)
+* \<liquid:concrete_silver\>, Vault Concrete (silver)
+* \<liquid:concrete_white\>, Vault Concrete (white)
+* \<liquid:concrete_yellow\>, Vault Concrete (yellow)
 * \<liquid:constantan\>, Molten Constantan
 * \<liquid:copper\>, Molten Copper
 * \<liquid:creosote\>, Creosote Oil
 * \<liquid:crude_oil\>, Crude Oil
 * \<liquid:cryotheum\>, Gelid Cryotheum
-* \<liquid:crystaloil\>, Crystallized Oil
-* \<liquid:darksteel\>, Molten Dark Steel
-* \<liquid:dilithium_fluid\>, Dilithium Fluid
+* \<liquid:depthsilver\>, fluid.depthsilver.name
+* \<liquid:diesel\>, Diesel
 * \<liquid:dirt\>, Liquid Dirt
-* \<liquid:duranite_fluid\>, Duranite Fluid
-* \<liquid:dyonite_fluid\>, Dyonite Fluid
-* \<liquid:eezo_fluid\>, Eezo Fluid
-* \<liquid:electricalsteel\>, Molten Electrical Steel
+* \<liquid:dogbearium\>, fluid.dogbearium.name
+* \<liquid:dragonsbreath\>, fluid.dragonsbreath.name
+* \<liquid:dragonsteel\>, fluid.dragonsteel.name
 * \<liquid:electrum\>, Molten Electrum
+* \<liquid:elementium\>, Molten Elementium
 * \<liquid:emerald\>, Molten Emerald
-* \<liquid:empoweredoil\>, Empowered Oil
 * \<liquid:ender\>, Resonant Ender
-* \<liquid:ender_distillation\>, Dew of the Void
 * \<liquid:enderium\>, Molten Enderium
-* \<liquid:energeticalloy\>, Molten Energetic Alloy
+* \<liquid:essence\>, Essence
 * \<liquid:ethanol\>, Ethanol
 * \<liquid:evilcraftblood\>, Blood
 * \<liquid:evilcraftpoison\>, Poison
-* \<liquid:fire_water\>, Fire Water
+* \<liquid:experience\>, Essence of Knowledge
 * \<liquid:for.honey\>, Honey
-* \<liquid:fractum_fluid\>, Fractum Fluid
-* \<liquid:fuel\>, Refined Fuel
+* \<liquid:froststeel\>, fluid.froststeel.name
+* \<liquid:gallite\>, fluid.gallite.name
+* \<liquid:gasoline\>, Gasoline
 * \<liquid:glass\>, Liquid Glass
 * \<liquid:glowstone\>, Energized Glowstone
 * \<liquid:gold\>, Molten Gold
+* \<liquid:heavywater\>, Heavy Water
 * \<liquid:honey\>, Honey
-* \<liquid:hootch\>, Hootch
 * \<liquid:hot_spring_water\>, Hot Spring Water
-* \<liquid:hydrochloric_acid\>, Hydrochloric Acid
-* \<liquid:hydrofluoric_acid\>, Hydrofluoric Acid
 * \<liquid:hydrogen\>, Hydrogen
 * \<liquid:ice\>, Crushed Ice
-* \<liquid:ignitz_fluid\>, Ignitz Fluid
-* \<liquid:imperomite_fluid\>, Imperomite Fluid
-* \<liquid:iox_fluid\>, Iox Fluid
+* \<liquid:ichor\>, Ichor
+* \<liquid:if.pink_slime\>, Pink Slime
+* \<liquid:if.protein\>, Protein
+* \<liquid:invar\>, Molten Invar
 * \<liquid:iridium\>, Molten Iridium
 * \<liquid:iron\>, Molten Iron
-* \<liquid:jauxum_fluid\>, Jauxum Fluid
 * \<liquid:juice\>, Fruit Juice
-* \<liquid:karmesine_fluid\>, Karmesine Fluid
 * \<liquid:knightslime\>, Molten Knightslime
+* \<liquid:latex\>, Latex
 * \<liquid:lava\>, Lava
 * \<liquid:lead\>, Molten Lead
-* \<liquid:lifeessence\>, Life Essence
 * \<liquid:liquid_crystal\>, Resonating Crystal Liquid
-* \<liquid:liquid_essence\>, Liquid Essence
-* \<liquid:liquid_sunshine\>, Liquid Sunshine
 * \<liquid:liquidantimatter\>, Liquid Antimatter
+* \<liquid:liquidchlorine\>, Liquid Chlorine
+* \<liquid:liquidchorus\>, Liquid Chorus
 * \<liquid:liquidcoralium\>, Liquid Coralium
+* \<liquid:liquiddeuterium\>, Liquid Deuterium
 * \<liquid:liquiddna\>, Liquid DNA
-* \<liquid:lumix_fluid\>, Lumix Fluid
-* \<liquid:magma_fluid\>, Magma Fluid
+* \<liquid:liquidethene\>, Liquid Ethylene
+* \<liquid:liquidfusionfuel\>, Liquid D-T Fuel
+* \<liquid:liquidhydrogen\>, Liquid Hydrogen
+* \<liquid:liquidhydrogenchloride\>, Liquid Hydrogen Chloride
+* \<liquid:liquidlithium\>, Liquid Lithium
+* \<liquid:liquidoxygen\>, Liquid Oxygen
+* \<liquid:liquidsodium\>, Liquid Sodium
+* \<liquid:liquidsulfurdioxide\>, Liquid Sulfur Dioxide
+* \<liquid:liquidsulfurtrioxide\>, Liquid Sulfur Trioxide
+* \<liquid:liquidtritium\>, Liquid Tritium
+* \<liquid:lubricant\>, Lubricant
+* \<liquid:lumium\>, Molten Lumium
 * \<liquid:mana\>, Primal Mana
+* \<liquid:manasteel\>, Molten Manasteel
 * \<liquid:manyullyn\>, Molten Manyullyn
+* \<liquid:meat\>, Liquid Meat
 * \<liquid:menrilresin\>, Menril Resin
-* \<liquid:meteorite_fluid\>, Meteorite Fluid
 * \<liquid:milk\>, Milk
+* \<liquid:mirion\>, Molten Mirion
+* \<liquid:mist_acid\>, Acid
+* \<liquid:moltenabyssalnite\>, Molten Abyssalnite
+* \<liquid:moltendreadium\>, Molten Dreadium
+* \<liquid:moltenrefinedcoralium\>, Molten Refined Coralium
+* \<liquid:moonsilver\>, fluid.moonsilver.name
+* \<liquid:multistorage:concrete\>, Vault Concrete (deprecated, gone in 1.13)
+* \<liquid:mushroom_stew\>, Mushroom Stew
 * \<liquid:mutagen\>, Mutagen
 * \<liquid:nickel\>, Molten Nickel
-* \<liquid:nihilite_fluid\>, Nihilite Fluid
-* \<liquid:niob_fluid\>, Niob Fluid
+* \<liquid:nihilite\>, fluid.nihilite.name
 * \<liquid:nitrogen\>, Nitrogen
-* \<liquid:nitronite_fluid\>, Nitronite Fluid
-* \<liquid:nucleum_fluid\>, Nucleum Fluid
-* \<liquid:nutrient_distillation\>, Nutrient Distillation
+* \<liquid:novagold\>, fluid.novagold.name
 * \<liquid:obsidian\>, Molten Obsidian
-* \<liquid:obsidiorite_fluid\>, Obsidiorite Fluid
-* \<liquid:oil\>, Oil
-* \<liquid:osram_fluid\>, Osram Fluid
-* \<liquid:ovium_fluid\>, Ovium Fluid
+* \<liquid:oil\>, Crude Oil
+* \<liquid:orichalcum\>, fluid.orichalcum.name
 * \<liquid:oxygen\>, Oxygen
-* \<liquid:palladium_fluid\>, Palladium Fluid
+* \<liquid:pandorium\>, fluid.pandorium.name
 * \<liquid:petrotheum\>, Tectonic Petrotheum
 * \<liquid:pigiron\>, Molten Pigiron
 * \<liquid:plantoil\>, Plant Oil
 * \<liquid:platinum\>, Molten Platinum
 * \<liquid:poison\>, Poison
 * \<liquid:potion\>, Potion
-* \<liquid:prometheum_fluid\>, Prometheum Fluid
+* \<liquid:potion_lingering\>, Lingering Potion
+* \<liquid:potion_splash\>, Splash Potion
 * \<liquid:protein\>, Protein
-* \<liquid:proxii_fluid\>, Proxii Fluid
-* \<liquid:pulsatingiron\>, Molten Pulsating Iron
+* \<liquid:pureardite\>, fluid.pureardite.name
+* \<liquid:purecobalt\>, fluid.purecobalt.name
+* \<liquid:puremanyullyn\>, fluid.puremanyullyn.name
+* \<liquid:purifiedgold\>, fluid.purifiedgold.name
+* \<liquid:purifiedsilver\>, fluid.purifiedsilver.name
 * \<liquid:purpleslime\>, Liquid Purple Slime
 * \<liquid:pyrotheum\>, Blazing Pyrotheum
+* \<liquid:quartz\>, fluid.quartz.name
+* \<liquid:queensgold\>, fluid.queensgold.name
 * \<liquid:redstone\>, Destabilized Redstone
-* \<liquid:redstonealloy\>, Molten Redstone Alloy
+* \<liquid:refined_fuel\>, Refined Fuel
 * \<liquid:refined_oil\>, Naphtha
 * \<liquid:resin\>, Resin
-* \<liquid:rocket_fuel\>, Rocket Fuel
+* \<liquid:resonatingcrystal\>, fluid.resonatingcrystal.name
 * \<liquid:rocketfuel\>, Rocket Fuel
-* \<liquid:rubber\>, fluid.rubber
+* \<liquid:rosegold\>, fluid.rosegold.name
 * \<liquid:sand\>, Quicksand
+* \<liquid:sap\>, Sap
 * \<liquid:seed.oil\>, Seed Oil
-* \<liquid:seismum_fluid\>, Seismum Fluid
+* \<liquid:sewage\>, Sewage
 * \<liquid:short.mead\>, Short Mead
 * \<liquid:signalum\>, Molten Signalum
-* \<liquid:silicone\>, Silicone
 * \<liquid:silver\>, Molten Silver
-* \<liquid:smoke\>, fluid.smoke
-* \<liquid:solarium_fluid\>, Solarium Fluid
-* \<liquid:soularium\>, Molten Soularium
-* \<liquid:stagnant_water\>, fluid.stagnantWater
+* \<liquid:sinisterium\>, fluid.sinisterium.name
+* \<liquid:sludge\>, Sludge
+* \<liquid:slush\>, fluid.slush.name
+* \<liquid:solarium\>, fluid.solarium.name
 * \<liquid:steam\>, Steam
 * \<liquid:steel\>, Molten Steel
 * \<liquid:stone\>, Seared Stone
-* \<liquid:sulfuric_acid\>, Sulfuric Acid
-* \<liquid:swamp_water\>, Swamp Water
-* \<liquid:syngas\>, Syngas
-* \<liquid:tar\>, fluid.tar
-* \<liquid:terrax_fluid\>, Terrax Fluid
-* \<liquid:tiberium_fluid\>, Tiberium Fluid
+* \<liquid:sulfuricacid\>, Sulfuric Acid
+* \<liquid:sundrop\>, fluid.sundrop.name
+* \<liquid:syrup\>, Syrup
+* \<liquid:terrasteel\>, Molten Terrasteel
 * \<liquid:tin\>, Molten Tin
 * \<liquid:titanium\>, Molten Titanium
 * \<liquid:tree_oil\>, Tree Oil
-* \<liquid:triberium_fluid\>, Triberium Fluid
-* \<liquid:tritonite_fluid\>, Tritonite Fluid
 * \<liquid:uranium\>, Molten Uranium
-* \<liquid:uru_fluid\>, Uru Fluid
-* \<liquid:valyrium_fluid\>, Valyrium Fluid
-* \<liquid:vapor_of_levity\>, Vapor of Levity
-* \<liquid:vibranium_fluid\>, Vibranium Fluid
-* \<liquid:vibrantalloy\>, Molten Vibrant Alloy
-* \<liquid:violium_fluid\>, Violium Fluid
+* \<liquid:valyriansteel\>, fluid.valyriansteel.name
+* \<liquid:vibrant\>, fluid.vibrant.name
+* \<liquid:vile\>, fluid.vile.name
+* \<liquid:voidite\>, fluid.voidite.name
 * \<liquid:water\>, Water
-* \<liquid:water_condensation\>, fluid.water_condensation
-* \<liquid:xpjuice\>, Liquid XP
+* \<liquid:xpjuice\>, XP Juice
 * \<liquid:xu_demonic_metal\>, Molten Demon Metal
-* \<liquid:yrdeen_fluid\>, Yrdeen Fluid
+* \<liquid:xu_enchanted_metal\>, fluid.xu_enchanted_metal
+* \<liquid:xu_evil_metal\>, fluid.xu_evil_metal
 * \<liquid:zinc\>, Molten Zinc
