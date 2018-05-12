@@ -3,6 +3,7 @@
 * [Modified mob drops](https://github.com/belathus/Wanderlust-Renewed/wiki/Mob-Drops)
 * [The Planets](https://github.com/belathus/Wanderlust-Renewed/wiki/Planets)
 * [Dungeons](https://github.com/belathus/Wanderlust-Renewed/wiki/Special-Dungeons)
+* [Loot](https://github.com/belathus/Wanderlust-Renewed/wiki/Loot)
 <!--
 * []()
 * []()
