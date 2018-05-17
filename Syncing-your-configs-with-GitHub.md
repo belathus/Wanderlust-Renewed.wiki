@@ -4,7 +4,7 @@ You can do this for your client, too. That way you're always bleeding-edge when 
 
 Download [GitHub Desktop](https://desktop.github.com/).
 
-Now, you're going to want to clone this repository. [There is a guide](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-to-github-desktop/). Once you clone the repository, it will download the whole repository into the folder you specify. Even if you point it right at your minecraft directory, it will create a new subdirectory named after the repository; Wanderlust-Renewed in this case. That's fine.
+Now, you're going to want to clone this repository. [There is a guide](https://help.github.com/articles/cloning-a-repository/). Once you clone the repository, it will download the whole repository into the folder you specify. Even if you point it right at your minecraft directory, it will create a new subdirectory named after the repository; Wanderlust-Renewed in this case. That's fine.
 
 Now, open up that folder. Make sure you can view hidden folders and files, because you want to move that hidden file to your Minecraft directory. Specifically, the hidden directory, ".git", is the one you want to move.
 
