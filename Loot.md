@@ -17,7 +17,55 @@ Almost all loot tables are split into common, uncommon, rare, and ultra-rare lis
 Some chests will have guaranteed spawns, such as the Key chest in the Twilight Forest's dark tower, which will always contain a tower key.
 
 ### Common Items
+Each chest selects 3 to 7 items from this list.
+* **apple** (35) - 1 to 3.
+* **coal** (35) - 3 to 8.
+* **gold nugget** (25) - 1 to 3.
+* **ice** (25) - 1 to 6. Unique to Igloo chests
+* **packed ice** (25) - 1 to 6. Unique to Igloo chests
+* **melon seeds** (10) - 2 to 4.
+* **pumpkin seeds** (10) - 2 to 4.
+* **beetroot seeds** (10) - 2 to 4.
+* **duck tape** (3) - Dungeon Tactics.
+* **magic tether** (3) - Dungeon Tactics.
+* **heart in a jar** (3) - Dungeon Tactics.
+* **Constellation Paper** (5) - Astral Sorcery.
 
+### Uncommon Items
+This list usually includes ingots, gems, and other useful crafting components. Each chest contains 2 to 4 items selected from this list.
+* **Zinc** (100)
+* **Tin** (100)
+* **Copper** (100)
+* **Aluminum** (40)
+* **Lead** (20)
+* **Silver** (30)
+* **Nickel** (10)
+* **Gold** (30)
+* **Diamond** (10)
+* **Emerald** (20)
+* **Redstone** (50)
+* **Lapis** (50)
+* **Treated Wood** (25) - Immersive Engineering
+* **Aquamarine** (100) - Astral Sorcery
+* **Novice Spell Book** (55) - Electroblob's Wizardry
+* **Apprentice Spell Book** (15) - Electroblob's Wizardry
+* **Advanced Spell Book** (5) - Electroblob's Wizardry
+
+### Rare Items
+Each chest selects only one item from this list.
+* **Golden Apple** (8) Only one.
+* **Notch Apple** (1) Only one.
+* **Obsidian** (5) - 3 to 7.
+* **Marble** (15) - 32 to 64. Astral Sorcery.
+* **Electrode Blueprint** (5) - Immersive Engineering
+* **EnderIO alloy ingot** (63) - this can be any of the alloys (electrical steel, energetic alloy, vibrant alloy, and so on), but the harder the alloy is to make, the rarer it is. No matter which alloy spawns, you only get one ingot. These only spawn in the village blacksmith's chest.
+* **EnderIO gear** (64) - This can be a wooden gear, stone gear, bimetal gear, energized gear, or vibrant gear. Naturally, the higher tier gears are much rarer than the lower tier gears. You only get one gear. These do not spawn in the Twilight Forest.
+* **Wand Upgrade** (20) - All 8 types of upgrades, or either an apprentice or advanced wand upgrade (sum of all weights).
+
+### Uber-Rare Items
+There is a 25% chance per chest that you'll get one of these.
+* **Tool** (?) - This is a huge list of tools. You only get one, and it can be anything from a flint hatchet to a diamond pickaxe. It is heavily weighted towards flint, though the flint tools are removed from higher-tier chests. Additionally, higher-tier chests have a higher chance that the tool will be enchanted, and typically higher enchantment levels. As an example of how it is weighted, you are 40 times more likely to get a flint tool than a diamond one. Tools can also include a yeta wrench, nature's compass, Electroblob's Wizardry wand, Evilcraft blood extractor, scribing tools, a chisel, and a few other things.
+* **Master Spell** (1) - These will not be found in surface chests, and will be made more common in later chests.
 
 ## Lost Cities
 To enter the Lost Cities, you'll need at least 2 blocks of diamonds. Place the blocks of diamond underneath a bed, and surround the bed with mob heads. You'll want to bring at least 2 more blocks of diamond, another bed, and plenty of heads to make a similar structure in the Lost Cities so that you can make your way back.
