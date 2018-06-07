@@ -18,38 +18,56 @@ Some chests will have guaranteed spawns, such as the Key chest in the Twilight F
 
 ### Common Items
 Each chest selects 3 to 7 items from this list.
-* **apple** (35) - 1 to 3.
-* **coal** (35) - 3 to 8.
-* **gold nugget** (25) - 1 to 3.
+* **poppy** (10) - 1 to 4.
+* **dandelion** (10) - 1 to 4.
+* **wheat seeds** (10) - 1 to 4.
+* **feather** (10) - 1 to 3.
+* **flint** (10) - 1 to 2.
+* **cactus** (10) - 1 to 2.
+* **sand** (10) - 1 to 4.
+* **flower pot** (10) - Only 1.
+* **wooden planks** (10) - 1 to 4.
+* **brown mushroom** (10) - 1 to 4.
+* **red mushroom** (10) - 1 to 4.
+* **wheat** (10) - 1 to 4.
+* **string** (10) - 1 to 4.
+* **stick** (10) - 1 to 4.
+* **carrot** (10) - 1 to 4.
+* **melon seeds** (5) - 1 to 4.
+* **pumpkin seeds** (5) - 1 to 4.
+* **beetroot seeds** (5) - 1 to 4.
+* **coal** (30) - 3 to 8.
+* **identification scroll (ebwizardry)** (30) - 1 to 3.
+* **return scroll (waystones)** (8) - 1 to 4.
+* **warp scroll (waystones)** (4) - 1 to 4.
+* **duck tape (dungeon tactics)** (3)
+* **magic tether (dungeon tactics)** (3)
+* **heart in a jar (dungeon tactics)** (3) - 1 to 4.
+* **Constellation Paper (astral sorcery)** (5) - Has a much higher frequency in marble shrines.
+
+The following are specific to certain loot tables:
 * **ice** (25) - 1 to 6. Unique to Igloo chests
 * **packed ice** (25) - 1 to 6. Unique to Igloo chests
-* **melon seeds** (10) - 2 to 4.
-* **pumpkin seeds** (10) - 2 to 4.
-* **beetroot seeds** (10) - 2 to 4.
-* **duck tape** (3) - Dungeon Tactics.
-* **magic tether** (3) - Dungeon Tactics.
-* **heart in a jar** (3) - Dungeon Tactics.
-* **Constellation Paper** (5) - Astral Sorcery.
 
 ### Uncommon Items
 This list usually includes ingots, gems, and other useful crafting components. Each chest contains 2 to 4 items selected from this list.
-* **Zinc** (100)
-* **Tin** (100)
-* **Copper** (100)
-* **Aluminum** (40)
-* **Lead** (20)
-* **Silver** (30)
-* **Nickel** (10)
-* **Gold** (30)
-* **Diamond** (10)
-* **Emerald** (20)
-* **Redstone** (50)
-* **Lapis** (50)
-* **Treated Wood** (25) - Immersive Engineering
-* **Aquamarine** (100) - Astral Sorcery
-* **Novice Spell Book** (55) - Electroblob's Wizardry
-* **Apprentice Spell Book** (15) - Electroblob's Wizardry
-* **Advanced Spell Book** (5) - Electroblob's Wizardry
+* **Zinc** (10)
+* **Tin** (10)
+* **Copper** (15)
+* **Aluminum** (5)
+* **Lead** (6)
+* **Silver** (7)
+* **Nickel** (3)
+* **Gold** (10)
+* **Diamond** (3)
+* **Emerald** (3)
+* **Redstone** (14)
+* **Lapis** (11)
+* **Treated Wood** (8) - Immersive Engineering
+* **Aquamarine** (10) - Astral Sorcery
+* **Novice Spell Book** (10) - Electroblob's Wizardry
+* **Apprentice Spell Book** (4) - Electroblob's Wizardry
+* **Advanced Spell Book** (1) - Electroblob's Wizardry
 
 ### Rare Items
 Each chest selects only one item from this list.
@@ -57,7 +75,7 @@ Each chest selects only one item from this list.
 * **Notch Apple** (1) Only one.
 * **Obsidian** (5) - 3 to 7.
 * **Marble** (15) - 32 to 64. Astral Sorcery.
-* **Electrode Blueprint** (5) - Immersive Engineering
+* **Electrode Blueprint** (5) - Immersive Engineering. Other blueprints are also available with a weight of 1 each.
 * **EnderIO alloy ingot** (63) - this can be any of the alloys (electrical steel, energetic alloy, vibrant alloy, and so on), but the harder the alloy is to make, the rarer it is. No matter which alloy spawns, you only get one ingot. These only spawn in the village blacksmith's chest.
 * **EnderIO gear** (64) - This can be a wooden gear, stone gear, bimetal gear, energized gear, or vibrant gear. Naturally, the higher tier gears are much rarer than the lower tier gears. You only get one gear. These do not spawn in the Twilight Forest.
 * **Wand Upgrade** (20) - All 8 types of upgrades, or either an apprentice or advanced wand upgrade (sum of all weights).
