@@ -1,5 +1,5 @@
 ### Biome IDs
-* **AbyssalCraft**
+<!--* **AbyssalCraft**
   * Abyssal Wastelands: `abyssal_wastelands`
   * Coralium Infested Swamp: `coralium_infested_swamp`
   * Darklands: `darklands`
@@ -14,7 +14,7 @@
   * Purified Dreadlands: `purified_dreadlands`
   * Omothol: `omothol`
 * **Integrated Dynamics**
-  * Meneglin: `biomeMeneglin`
+  * Meneglin: `biomeMeneglin`-->
 * **EvilCraft**
   * Degraded: `biomeDegraded`
 * **Vanilla**
@@ -122,16 +122,26 @@
   * Tropical Island: 100
   * Volcanic Island: 101
   * Flower Island: 102
+  * White Beach: 103
+  * Mountain: 104
+  * Alps Foothills: 105
+  * Corrupted Sands: 106 -- nether biome
+  * Fungi Forest: 107
+  * Phantasmagoric Inferno: 108 -- nether biome
+  * Undergarden: 110 -- nether biome
+  * Visceral Heap: 111 -- nether biome
+  * Pasture: 112
 * **Advanced Rocketry**
-  * Alien Forest: 103
-  * Crystal Chasms: 104
-  * Deep Swamp: 105
-  * Hot Dry Biome: 106
-  * Marsh: 107
-  * Moon: 108
-  * Ocean Spires: 109
-  * Space: 110
-  * Storm Lands: 111
+  * Alien Forest: 109
+  * Crystal Chasms: 113
+  * Deep Swamp: 114
+  * Hot Dry Biome: 115
+  * Marsh: 116
+  * Moon: 117
+  * Ocean Spires: 118
+  * Dark Moon: 119
+  * Space: 120
+  * Storm Lands: 121
 * **Ars Magica 2**
   * Witchwood Forest: 112
 * **Rockhounding Surface**
