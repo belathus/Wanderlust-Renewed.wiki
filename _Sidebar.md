@@ -4,6 +4,7 @@
 * [The Planets](https://github.com/belathus/Wanderlust-Renewed/wiki/Planets)
 * [Dungeons](https://github.com/belathus/Wanderlust-Renewed/wiki/Special-Dungeons)
 * [Loot](https://github.com/belathus/Wanderlust-Renewed/wiki/Loot)
+* [Getting through the Stone Age](https://github.com/belathus/Wanderlust-Renewed/wiki/Getting-Through-the-Stone-Age)
 <!--
 * []()
 * []()
