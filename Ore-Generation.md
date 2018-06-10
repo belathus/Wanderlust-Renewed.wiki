@@ -129,7 +129,7 @@ Note that iron ore does not spawn normally.
   * Sparsity: 10%
   * Average ores per vein: ?
 
-## Futurepack
+## ContentTweaker
 * Tin (vein)
   * frequency: 0.0354
   * Motherlode Diameter: 5.3
