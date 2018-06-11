@@ -6,6 +6,7 @@
   * [The Furnace](#the-furnace)
     * [Drying Rack](#drying-rack)
     * [Charcoal Pit](#charcoal-pit)
+  * [Making Alloys](#making-alloys)
 * [Life and Death](#life-and-death)
 
 In order to get through the stone age, you'll need some basics: tools, food, and some method to process ores.
@@ -68,7 +69,30 @@ Once you have a furnace, you'll be able to turn copper ore, tin ore, and zinc or
 #### Making Alloys
 The next step to escaping the stone age is to turn copper, tin, and zinc into an alloy. There are a few ways to do this.
 
-The first is to find all the materials you need to make grout, which eventually can be made into a smeltery.
+##### The Smeltery
+The first is the smeltery, and to build a smeltery, you'll need to make grout. Grout requires you to find a variety of materials, and you'll need a mortar. The materials you need are listed below:
+* **Limestone Slack**
+Limestone is commonly found nearly anywhere, but if limestone itself is lacking, you can use ferrocalcite as well, which is a dark stone commonly found in the nether.
+* **Mud**
+This material is incredibly common in swamps, but you can also make it from digging up moist farmland.
+* **Ash**
+You'll sometimes get ash by cooking on a hibachi or using a firebow to light torches. However, you're probably going to need a lot of ash, and the best way to get lots of ash would by lighting log piles on fire. This works similarly to making charcoal, [listed above](#charcoal-pit), except you do not bury the log stacks. Left to burn in the open air will cause the log stacks to eventually burn into a pile of ash.
+* **Silty Dirt**
+This special type of dirt is incredibly common in certain biomes (NOTE: if you are not playing a Biomes o' Plenty world type, the silty dirt instead generates as large clumps underground. As such, none of the advice about biomes will apply.) The best way to find these biomes is by making or finding a Nature's Compass. This compass can be used to direct you to the nearest biome you specify. Look for the following biomes to find silty dirt:
+  * Cherry blossom grove
+  * Lavender fields
+  * Prairie
+  * Snowy forest
+  * Tundra
+* **Binder Composite**
+This is a mixture of gravel, clay, and sand.
+* **Bone Meal**
+You gather this the usual way: by killing skeletons. Incidentally, other creatures may also drop bones, making gathering this particular ingredient relatively simple. Furthermore, you can also find bone structures in the world, which can be broken down into bone meal.
+* **Clay, terraclay, cinisclay, or muck**
+All of the above materials are a form of clay. Cinisclay is far more common in the nether than in the overworld, though it can be found in both. Muck is more commonly found in swamps.
+* **Earthwax** - 
+This is a relatively rare clump that can sometimes be found on or near the surface. Once you find earthwax, you usually 
+find a lot of it. Be sure to bring a bag.
 
 ### Life and Death
 If your health drops to zero, you die. So avoid that. In the event that you fail to do that, you'll leave behind a corpse along with all of your gear. Your next incarnation will able to return to your corpse to reacquire your gear, so at least there is that. Thankfully, this is a game, so death isn't permanent. But it is rather inconvenient.
