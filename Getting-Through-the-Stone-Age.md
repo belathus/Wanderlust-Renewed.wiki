@@ -2,6 +2,7 @@
 * [Acquiring Ore](#acquiring-ore)
   * [Copper](#copper)
   * [Tin and Zinc](#tin-and-zinc)
+  * [Redstone and Lapis](#redstone-and-lapis)
 * [Processing Ore](#processing-ore)
   * [The Furnace](#the-furnace)
     * [Drying Rack](#drying-rack)
@@ -50,6 +51,13 @@ Copper is found in many types of formations. It is one of the more common ores y
 Both tin and zinc are found in very similar distributions. They have the same frequency, and they both spawn as veins and clouds. Unlike copper, neither of these ores are found as clusters.
 
 You'll need to find tin to make bronze, and zinc to make brass.
+
+#### Redstone and Lapis
+Redstone and lapis are found as tall vertical veins. These veins usually originate near bedrock and can extend almost all the way up to the surface. This means that you can find bits of lapis and redstone on the surface, and when you do, it is a hint that there is more underneath.
+
+The vertical veins encourage you to dig down. Never dig straight down.
+
+Lapis ore's vertical veins are nearly identical to redstone veins, but there are a few minor differences. Lapis veins are found about half as frequently as redstone, and the origin of the vein is slightly higher, meaning you are more likely to find it on the surface.
 
 ### Processing Ore
 Ore processing is a bit different in this world than what you might be used to. For one, the furnace is not easy to craft. Neither is the smeltery, for that matter. Very important note: **THE SMELTERY DOES NOT DOUBLE ORE**. Another very important note: **NEITHER THE SMELTERY, THE QUARTZ GRINDSTONE, NOR THE FURNACE CAN PROCESS IRON ORE OF ANY TYPE**.
