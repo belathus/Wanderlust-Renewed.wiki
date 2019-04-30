@@ -2,6 +2,7 @@
 * [Chisel Groups](https://github.com/belathus/Wanderlust-Renewed/wiki/Chisel-Groups)
 * [Dimension IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Dimension-IDs)
 * [Enchantment IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Enchantment-IDs)
+* [Entities](https://github.com/belathus/Wanderlust-Renewed/wiki/Entities)
 * [Fluid IDs](https://github.com/belathus/Wanderlust-Renewed/wiki/Liquid-List)
 * [Item IDs](https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/itemlist)
 * [Oredictionary List](https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/oredict)
