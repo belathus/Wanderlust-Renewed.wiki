@@ -7,3 +7,4 @@
 * [Item IDs](https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/itemlist)
 * [Oredictionary List](https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/oredict)
 * [Recipe List](https://raw.githubusercontent.com/belathus/Wanderlust-Renewed/master/recipes)
+* [Thaumcraft Aspects](https://github.com/belathus/Wanderlust-Renewed/wiki/Thaumcraft-Aspects)
