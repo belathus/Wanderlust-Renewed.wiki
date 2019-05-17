@@ -22,9 +22,9 @@ This is a list of all aspects.
  - mortuus
  - motus
  - ordo
- - potentia
  - perditio
  - permutatio
+ - potentia
  - praecantatio
  - praemunio
  - sensus
