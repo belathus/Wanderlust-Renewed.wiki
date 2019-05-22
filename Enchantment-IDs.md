@@ -1,4 +1,6 @@
-* Minecraft
+The following are all collapsible lists of enchantment IDs. Simply click on them to expand them.
+<details><summary>Minecraft's Enchantments</summary>
+
   * **\<enchantment:minecraft:sweeping\>** - Sweeping Edge I (at level 1, max level 3, treasure: no, enchant id 22)
   * **\<enchantment:minecraft:thorns\>** - Thorns I (at level 1, max level 3, treasure: no, enchant id 7)
   * **\<enchantment:minecraft:frost_walker\>** - Frost Walker I (at level 1, max level 2, treasure: yes, enchant id 9)
@@ -29,15 +31,22 @@
   * **\<enchantment:minecraft:bane_of_arthropods\>** - Bane of Arthropods I (at level 1, max level 5, treasure: no, enchant id 18)
   * **\<enchantment:minecraft:fire_protection\>** - Fire Protection I (at level 1, max level 4, treasure: no, enchant id 1)
   * **\<enchantment:minecraft:power\>** - Power I (at level 1, max level 5, treasure: no, enchant id 48)
-* Advanced Rocketry
+
+</details><details><summary>Advanced Rocketry's Enchantments</summary>
+
   * **\<enchantment:advancedrocketry:spacebreathing\>** - Airtight Seal (at level 1, max level 1, treasure: no, enchant id 76)
-* Astral Sorcery
+</details><details><summary>Astral Sorcery's Enchantments</summary>
+
   * **\<enchantment:astralsorcery:enchantment.as.nightvision\>** - Night Vision (at level 1, max level 1, treasure: no, enchant id 103)
   * **\<enchantment:astralsorcery:enchantment.as.smelting\>** - Scorching Heat (at level 1, max level 1, treasure: no, enchant id 104)
-* Bibliocraft
+
+</details><details><summary>Bibliocraft's Enchantments</summary>
+
   * **\<enchantment:bibliocraft:bibliocraft.deathcompassench\>** - Eternal Compass (at level 1, max level 1, treasure: no, enchant id 77)
   * **\<enchantment:bibliocraft:bibliocraft.readingench\>** - Reading (at level 1, max level 1, treasure: no, enchant id 78)
-* COFH Core
+
+</details><details><summary>COFHCore's Enchantments</summary>
+
   * **\<enchantment:cofhcore:leech\>** - enchantment.cofhcore.leech I (at level 1, max level 4, treasure: no, enchant id 97)
   * **\<enchantment:cofhcore:smashing\>** - enchantment.cofhcore.smashing (at level 1, max level 1, treasure: no, enchant id 99)
   * **\<enchantment:cofhcore:insight\>** - enchantment.cofhcore.insight I (at level 1, max level 3, treasure: no, enchant id 96)
@@ -46,7 +55,9 @@
   * **\<enchantment:cofhcore:vorpal\>** - enchantment.cofhcore.vorpal I (at level 1, max level 3, treasure: no, enchant id 102)
   * **\<enchantment:cofhcore:smelting\>** - enchantment.cofhcore.smelting (at level 1, max level 1, treasure: no, enchant id 100)
   * **\<enchantment:cofhcore:holding\>** - enchantment.cofhcore.holding I (at level 1, max level 4, treasure: no, enchant id 95)
-* Dungeon Tactics
+
+</details><details><summary>Dungeon Tactics's Enchantments</summary>
+
   * **\<enchantment:dungeontactics:disorient\>** - Disorient (at level 1, max level 1, treasure: no, enchant id 40)
   * **\<enchantment:dungeontactics:lifesteal\>** - Life Steal I (at level 1, max level 2, treasure: no, enchant id 26)
   * **\<enchantment:dungeontactics:satiate\>** - Satiate (at level 1, max level 1, treasure: no, enchant id 30)
@@ -91,31 +102,57 @@
   * **\<enchantment:dungeontactics:magicmissile\>** - Magic Missile (at level 1, max level 1, treasure: no, enchant id 44)
   * **\<enchantment:dungeontactics:poison_bark\>** - Bark I (at level 1, max level 3, treasure: no, enchant id 67)
   * **\<enchantment:dungeontactics:trinket_invisibility\>** - Ghostly (at level 1, max level 1, treasure: no, enchant id 64)
-* Electroblob's Wizardry
+
+</details><details><summary>Electroblob's Wizardry's Enchantments</summary>
+
   * **\<enchantment:ebwizardry:flaming_weapon\>** - Fire Imbuement I (at level 1, max level 4, treasure: no, enchant id 88)
   * **\<enchantment:ebwizardry:freezing_weapon\>** - Frost Imbuement I (at level 1, max level 4, treasure: no, enchant id 89)
   * **\<enchantment:ebwizardry:magic_bow\>** - Imbuement I (at level 1, max level 4, treasure: no, enchant id 87)
   * **\<enchantment:ebwizardry:magic_sword\>** - Imbuement I (at level 1, max level 4, treasure: no, enchant id 86)
-* EnderCore
+
+</details><details><summary>EnderCore's Enchantments</summary>
+
   * **\<enchantment:endercore:autosmelt\>** - Auto-Smelt (at level 1, max level 1, treasure: no, enchant id 79)
   * **\<enchantment:endercore:xpboost\>** - XP Boost I (at level 1, max level 3, treasure: no, enchant id 80)
-* EnderIO
+
+</details><details><summary>EnderIO's Enchantments</summary>
+
   * **\<enchantment:enderio:repellent\>** - Repellent I (at level 1, max level 4, treasure: no, enchant id 81)
   * **\<enchantment:enderio:shimmer\>** - Shimmer (at level 1, max level 1, treasure: no, enchant id 82)
   * **\<enchantment:enderio:soulbound\>** - Soulbound (at level 1, max level 1, treasure: no, enchant id 84)
   * **\<enchantment:enderio:witherarrow\>** - Withering (at level 1, max level 1, treasure: no, enchant id 85)
   * **\<enchantment:enderio:witherweapon\>** - Decay (at level 1, max level 1, treasure: no, enchant id 83)
-* Evilcraft
+
+</details><details><summary>Evilcraft's Enchantments</summary>
+
   * **\<enchantment:evilcraft:breaking\>** - Curse of Breaking I (at level 1, max level 3, treasure: no, enchant id 91)
   * **\<enchantment:evilcraft:life_stealing\>** - Life Stealing I (at level 1, max level 3, treasure: no, enchant id 92)
   * **\<enchantment:evilcraft:poison_tip\>** - Poison Tip I (at level 1, max level 3, treasure: no, enchant id 93)
   * **\<enchantment:evilcraft:unusing\>** - Unusing (at level 1, max level 1, treasure: no, enchant id 90)
   * **\<enchantment:evilcraft:vengeance\>** - Curse of Vengeance I (at level 1, max level 3, treasure: no, enchant id 94)
-* Natural Pledge
+
+</details><details><summary>Natural Pledge's Enchantments</summary>
+
   * **\<enchantment:naturalpledge:heavy\>** - Crushing I (at level 1, max level 5, treasure: no, enchant id 105)
   * **\<enchantment:naturalpledge:light\>** - Streamlined I (at level 1, max level 5, treasure: no, enchant id 106)
-* Random Things
+
+</details><details><summary>Random Things' Enchantments</summary>
+
   * **\<enchantment:randomthings:magnetic\>** - Magnetic (at level 1, max level 1, treasure: no, enchant id 75)
-* Vanilla Tweaks
+
+</details><details><summary>Vanilla Tweaks' Enchantments</summary>
+
   * **\<enchantment:vtweaks:imperishable\>** - Imperishable (at level 1, max level 1, treasure: no, enchant id 108)
   * **\<enchantment:vtweaks:lumbering\>** - Lumbering (at level 1, max level 1, treasure: no, enchant id 107)
+</p>
+</details>
+
+----
+
+### Duplicate Enchantments
+We do have a number of enchantments that have duplicate effects. I'll list them below.
+* Extra XP: Insight, XP Boost.
+* Life Steal: \<enchantment:dungeontactics:lifesteal\>, \<enchantment:evilcraft:life_stealing\>, ~~\<enchantment:cofhcore:leech\>~~
+* Prevent tools from breaking: \<enchantment:vtweaks:imperishable\>, \<enchantment:evilcraft:unusing\>
+* Soulbound: \<enchantment:cofhcore:soulbound\>, \<enchantment:enderio:soulbound\>, the Random Thing's specter anchor (which isn't an enchantment)
+* Autosmelting: \<enchantment:astralsorcery:enchantment.as.smelting\>, \<enchantment:cofhcore:smelting\>, \<enchantment:dungeontactics:smelting\>, \<enchantment:endercore:autosmelt\>
