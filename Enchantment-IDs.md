@@ -151,8 +151,8 @@ The following are all collapsible lists of enchantment IDs. Simply click on them
 
 ### Duplicate Enchantments
 We do have a number of enchantments that have duplicate effects. I'll list them below.
-* Extra XP: Insight, XP Boost.
+* Extra XP: ~~\<enchantment:cofhcore:insight\>~~, \<enchantment:endercore:xpboost\>
 * Life Steal: \<enchantment:dungeontactics:lifesteal\>, \<enchantment:evilcraft:life_stealing\>, ~~\<enchantment:cofhcore:leech\>~~
-* Prevent tools from breaking: \<enchantment:vtweaks:imperishable\>, \<enchantment:evilcraft:unusing\>
-* Soulbound: \<enchantment:cofhcore:soulbound\>, \<enchantment:enderio:soulbound\>, the Random Thing's specter anchor (which isn't an enchantment)
-* Autosmelting: \<enchantment:astralsorcery:enchantment.as.smelting\>, \<enchantment:cofhcore:smelting\>, \<enchantment:dungeontactics:smelting\>, \<enchantment:endercore:autosmelt\>
+* Prevent tools from breaking: ~~\<enchantment:vtweaks:imperishable\>~~, \<enchantment:evilcraft:unusing\>
+* Soulbound: ~~\<enchantment:cofhcore:soulbound\>~~, ~~\<enchantment:enderio:soulbound\>~~, the Random Thing's specter anchor (which isn't an enchantment)
+* Autosmelting: \<enchantment:astralsorcery:enchantment.as.smelting\>, ~~\<enchantment:cofhcore:smelting\>~~, \<enchantment:dungeontactics:smelting\>, ~~\<enchantment:endercore:autosmelt\>~~
