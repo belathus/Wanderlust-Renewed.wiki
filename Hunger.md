@@ -11,6 +11,6 @@ Various things in this modpack can affect hunger and exhaustion. First, I'll go 
   * Attacking: +0.1 per attack landed
   * Taking damage: +0.1 per distinct instance of damage being received
   * Jumping while sprinting: +0.2 per jump
-* Hunger caps at 10.
+  * The hunger potion effect increases exhaustion by +0.1 per second per level. Eating rotten flesh causes Hunger 1 for 30 seconds (3.0 exhaustion), and eating raw puffer fish causes Hunger 3 for 15 seconds (4.5 exhaustion).
 
 Mods can have various effects on hunger. For example, the metabolic generator from Cyberware reduces hunger by 1 point per second when generating energy, or the Bigger Stomach effect from Astral Sorcery decreases exhaustion by 0.01 per tick (or 0.2 per second).
