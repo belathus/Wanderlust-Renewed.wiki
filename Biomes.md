@@ -13,6 +13,7 @@ Stone Beach
 
 ## COLD
 * Hematite veins spawn high (average = 56 ± 16) in COLD biomes.
+* Tanzanite is found in cold biomes below y=32.
 
 Alps,
 Bog,
@@ -117,6 +118,8 @@ Wetland,
 Woodland
 
 ## DRY
+* Ruby is found in dry biomes.
+
 Alps,
 Brushland,
 Chapparel,
@@ -150,6 +153,7 @@ Xeric shrubland
 ## FOREST
 * The small Astral Sorcery shrines spawn in these biomes.
 * Apatite ore is three times more common here.
+* Amber is found in forest biomes below y=32.
 
 Bamboo forest,
 Birch Forest,
@@ -269,6 +273,8 @@ Tropical island,
 Tropical rainforest,
 
 ## LUSH
+* Topaz is found in lush biomes below y=32.
+
 Cherry Blossom Grove,
 Eucalyptus Forest,
 Flower Field,
@@ -332,6 +338,7 @@ Volcanic island
 
 ## OCEAN
 * Rutile and menril geodes are two to three times more common in oceans.
+* Sapphire ore is found in ocean biomes below y=32.
 
 Deep Ocean,
 Frozen Ocean,
@@ -339,6 +346,7 @@ Ocean
 
 ## PLAINS
 * Note: the small Astral Sorcery shrines spawn in these biomes.
+* Peridot ore is found in plains biomes below y=32.
 
 Chaparral,
 Darklands plains,
@@ -451,6 +459,7 @@ Roofed Forest
 ## SWAMP
 * Bog iron only spawns here (average = 62 ± 10)
 * Clay deposits are more common here.
+* Malachite ore is found in swamp biomes below y=32.
 
 Bayou,
 Bog,
